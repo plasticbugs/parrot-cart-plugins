@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.dkong",
   "name": "Donkey Kong",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "by": "Parrot Cart",
   "description": "Emulator for the 1981 barrel-dodging arcade game",
   "repo": "plasticbugs/parrot-plugin-dkong",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-dkong/blob/v0.1.4/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-dkong/blob/v0.1.5/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-dkong/tree/v0.1.4",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-dkong/blob/v0.1.4/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-dkong/tree/v0.1.5",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-dkong/blob/v0.1.5/README.md",
   "release": {
-    "tag": "v0.1.4",
-    "url": "https://github.com/plasticbugs/parrot-plugin-dkong/releases/tag/v0.1.4",
-    "published": "2026-11-24"
+    "tag": "v0.1.5",
+    "url": "https://github.com/plasticbugs/parrot-plugin-dkong/releases/tag/v0.1.5",
+    "published": "2026-11-28"
   },
   "download": {
     "name": "DKONG.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-dkong/releases/download/v0.1.4/DKONG.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-dkong/releases/download/v0.1.5/DKONG.CVP",
     "size": 276330,
-    "sha256": "a9d453d4b1d4f68b235c82145010a57f69c69cb92b2ea467ee2151b012ed598e"
+    "sha256": "3febdfbfc07c523469a6dab35e8c556c7fce1441643bb9752f5baf155a5899da"
   },
   "image": {
     "size": 272896,
-    "sha256": "d58433652d1ba9b0f91d73f13c6cc769b5ec80133630cd17427ba94251e7b8b8",
+    "sha256": "f65da3af6eb3ef86ee43fb11f3be82acb4e73016b4999b2bd16bf23251a4a945",
     "kind": "sram"
   },
   "readme": {
@@ -56,14 +56,14 @@
       "file": "README.md",
       "size": 3757,
       "sha256": "a56314a12804beb482911f9f4666f963d891f64ee91c513b670f372becec9ec5",
-      "url": "https://github.com/plasticbugs/parrot-plugin-dkong/blob/v0.1.4/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-dkong/blob/v0.1.5/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1258,
-      "sha256": "e2d065f5e40865e38c285d0a7d6cd417cc78fb2000a72db9da4659eeaae974a5"
+      "size": 1257,
+      "sha256": "e2737334494a77ef85e761f580d2b20c013e53f7a72ce984c64e566e3a6e56f5"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.5",
+      "url": "https://github.com/plasticbugs/parrot-plugin-dkong/releases/tag/v0.1.5",
+      "published": "2026-11-28",
+      "version": "0.1.5",
+      "notes": "Fixes stray tiles and wrong border colours on consoles without the Super Game Module. The cart now answers the console on time while the emulator is busy."
+    },
     {
       "tag": "v0.1.4",
       "url": "https://github.com/plasticbugs/parrot-plugin-dkong/releases/tag/v0.1.4",
@@ -95,7 +102,7 @@
     }
   ],
   "added": "2026-11-22",
-  "updated": "2026-11-23",
+  "updated": "2026-11-28",
   "submission": null,
   "credits": "The arcade emulation is a port of MAME 0.288's code, under the BSD-3-Clause license. Its authors are:; Couriersud, for the Donkey Kong driver, its sound board and the latches.; K.Wilkins, Couriersud and Derrick Renaud, for the discrete sound circuits.; Curt Coder and Carl, for the 8257 DMA controll\u2026"
 }

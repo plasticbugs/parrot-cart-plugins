@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.texteditor",
   "name": "Text Editor",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "by": "Parrot Cart",
   "description": "Plain text editor for a USB keyboard",
   "repo": "plasticbugs/parrot-plugin-texteditor",
@@ -28,24 +28,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-texteditor/blob/v0.1.4/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-texteditor/blob/v0.1.5/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-texteditor/tree/v0.1.4",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-texteditor/blob/v0.1.4/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-texteditor/tree/v0.1.5",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-texteditor/blob/v0.1.5/README.md",
   "release": {
-    "tag": "v0.1.4",
-    "url": "https://github.com/plasticbugs/parrot-plugin-texteditor/releases/tag/v0.1.4",
-    "published": "2026-11-24"
+    "tag": "v0.1.5",
+    "url": "https://github.com/plasticbugs/parrot-plugin-texteditor/releases/tag/v0.1.5",
+    "published": "2026-11-29"
   },
   "download": {
     "name": "TEXTEDIT.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-texteditor/releases/download/v0.1.4/TEXTEDIT.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-texteditor/releases/download/v0.1.5/TEXTEDIT.CVP",
     "size": 131443,
-    "sha256": "e8524bcb8e98b5561537e388280206b195ce7ed0232da97a2943d5c69e44fe6e"
+    "sha256": "1d51feb784aafa775f5d844872c7e3cda27fdc424b009f21e080e82ff8e4351f"
   },
   "image": {
     "size": 128512,
-    "sha256": "1945c023ce05938c8eaecc421db3af833fbee956a3b67accdf6c613e0acaa416",
+    "sha256": "320ed6d4c205850d536d1f8031205d4124252ef2ad0af31d01f75fad10806bdf",
     "kind": "sram"
   },
   "readme": {
@@ -59,7 +59,7 @@
       "file": "README.md",
       "size": 3181,
       "sha256": "7048d6ccf2c9aa11cf8a7f384174db1e6037465b82ab3f10c00fa844c06f2fe5",
-      "url": "https://github.com/plasticbugs/parrot-plugin-texteditor/blob/v0.1.4/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-texteditor/blob/v0.1.5/README.md"
     }
   },
   "screenshots": [
@@ -80,6 +80,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.5",
+      "url": "https://github.com/plasticbugs/parrot-plugin-texteditor/releases/tag/v0.1.5",
+      "published": "2026-11-29",
+      "version": "0.1.5",
+      "notes": "Fixes stray tiles and wrong border colours on consoles without the Super Game Module. The cart now answers the console on time while the plugin is busy."
+    },
     {
       "tag": "v0.1.4",
       "url": "https://github.com/plasticbugs/parrot-plugin-texteditor/releases/tag/v0.1.4",
@@ -103,7 +110,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-11-23",
+  "updated": "2026-11-28",
   "submission": null,
   "credits": "The 6x8 font was drawn for the Parrot Cart SDK.; TinyUSB by Ha Thach, under the MIT license. The source is at https://github.com/hathach/tinyusb; The plugin itself is by Parrot Cart."
 }

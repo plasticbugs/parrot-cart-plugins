@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.startrek",
   "name": "Star Trek",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 vector-based starship arcade game",
   "repo": "plasticbugs/parrot-plugin-startrek",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-startrek/blob/v0.1.2/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-startrek/blob/v0.1.3/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-startrek/tree/v0.1.2",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-startrek/blob/v0.1.2/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-startrek/tree/v0.1.3",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-startrek/blob/v0.1.3/README.md",
   "release": {
-    "tag": "v0.1.2",
-    "url": "https://github.com/plasticbugs/parrot-plugin-startrek/releases/tag/v0.1.2",
-    "published": "2026-11-24"
+    "tag": "v0.1.3",
+    "url": "https://github.com/plasticbugs/parrot-plugin-startrek/releases/tag/v0.1.3",
+    "published": "2026-11-29"
   },
   "download": {
     "name": "STARTREK.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-startrek/releases/download/v0.1.2/STARTREK.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-startrek/releases/download/v0.1.3/STARTREK.CVP",
     "size": 253373,
-    "sha256": "a43c102f3574377e07166fdb90eb2c10dbdb173deb09689cc6b196e3c40e5c30"
+    "sha256": "e4c2933c8e5639cc71b823a929a48e41685507a711a1a6d3959e8540d80b9479"
   },
   "image": {
     "size": 249600,
-    "sha256": "1646acfead4c7ed05f8f2d2bbd47db2022550b7a980d49f1288092fe9c91d13f",
+    "sha256": "c633cb3e91a333dc333ced0f832c42677ee589dad0e12a29a90dc04ad3a9bd24",
     "kind": "sram"
   },
   "readme": {
@@ -56,14 +56,14 @@
       "file": "README.md",
       "size": 4342,
       "sha256": "f08cefeb65b4bcb4c449bad411a09502295dd7029fdb5d2ddde91a60045b5d8a",
-      "url": "https://github.com/plasticbugs/parrot-plugin-startrek/blob/v0.1.2/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-startrek/blob/v0.1.3/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1281,
-      "sha256": "50865d6bb68d2936a21f995fd0deaf4e48bac6a149e02ff2419ad4c9fb118b05"
+      "size": 1282,
+      "sha256": "1d4fa8b0dc0917475e6554702537dde78619d57ba621a6e4763b8d52815f6052"
     },
     {
       "file": "screenshot-2.png",
@@ -73,6 +73,13 @@
   ],
   "history": [
     {
+      "tag": "v0.1.3",
+      "url": "https://github.com/plasticbugs/parrot-plugin-startrek/releases/tag/v0.1.3",
+      "published": "2026-11-29",
+      "version": "0.1.3",
+      "notes": "Fixes stray tiles and wrong border colours on consoles without the Super Game Module. The cart now answers the console on time while the emulator is busy."
+    },
+    {
       "tag": "v0.1.2",
       "url": "https://github.com/plasticbugs/parrot-plugin-startrek/releases/tag/v0.1.2",
       "published": "2026-11-24",
@@ -81,7 +88,7 @@
     }
   ],
   "added": "2026-11-23",
-  "updated": "2026-11-23",
+  "updated": "2026-11-28",
   "submission": null,
   "credits": "Parts of this plugin are ports of MAME's code, or were checked against it. That code is under the BSD-3-Clause license, and its authors are:; Aaron Giles, for the Sega G80 vector driver, its vector generator, its security chip, the Universal Sound Board and the speech board.; Olivier Galibert, for\u2026"
 }

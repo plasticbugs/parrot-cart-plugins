@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.psgsynth",
   "name": "PSG Synth",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "by": "Parrot Cart",
   "description": "Synth for USB MIDI keyboards",
   "repo": "plasticbugs/parrot-plugin-psgsynth",
@@ -25,38 +25,38 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/blob/v1.0.1/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/blob/v1.0.3/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/tree/v1.0.1",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/blob/v1.0.1/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/tree/v1.0.3",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/blob/v1.0.3/README.md",
   "release": {
-    "tag": "v1.0.1",
-    "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/releases/tag/v1.0.1",
-    "published": "2026-11-24"
+    "tag": "v1.0.3",
+    "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/releases/tag/v1.0.3",
+    "published": "2026-11-29"
   },
   "download": {
     "name": "PSGSYNTH.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/releases/download/v1.0.1/PSGSYNTH.CVP",
-    "size": 108359,
-    "sha256": "c0a3ba8576f438fdfcd9b457a35461f92943fbc402551046cd9b2c4a7079a988"
+    "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/releases/download/v1.0.3/PSGSYNTH.CVP",
+    "size": 108684,
+    "sha256": "d47de6b9dca91efe712734fd956cec351f1d01c329d99a90445bbdb9942cfbf8"
   },
   "image": {
-    "size": 105728,
-    "sha256": "74646b05484ed5c5c93a7cff7a0bd7275ff8dcd5054e921eeb33ec12caa743a2",
+    "size": 105984,
+    "sha256": "c1e9d014af3fc9111bf55166b3196fa091133abedb2ec3154cc56ffa7771a436",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2119,
-      "sha256": "e20b93a9f7042b1ad747c7fd6cdb63a683be840d9c06990c392a1ac26c678cbb",
-      "lines": 102
+      "size": 2188,
+      "sha256": "fe2655e33b5a0e0fd7814cf6e5db19f2b94c14096cf814f8c62542b67055eae2",
+      "lines": 105
     },
     "web": {
       "file": "README.md",
-      "size": 2819,
-      "sha256": "bab678bb2eff09a6c7eb138ae33c03e6b7c6228592b0308aac0f455c719f640f",
-      "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/blob/v1.0.1/README.md"
+      "size": 2883,
+      "sha256": "5beb122454d0ca86dd0f3da93e2b155bce9207f651284eb465bcb4c379b15daa",
+      "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/blob/v1.0.3/README.md"
     }
   },
   "screenshots": [
@@ -67,16 +67,23 @@
     },
     {
       "file": "screenshot-2.png",
-      "size": 1224,
-      "sha256": "b0555b36f35bac34628faa0a9a89ada7e1a6f3231a150b345e08d1a7a8ff69b3"
+      "size": 1299,
+      "sha256": "4b3055ccf14c4c48a4950ba9c79dd95ac14815ed34e57890a371325e0184e95c"
     },
     {
       "file": "screenshot-3.png",
-      "size": 462,
-      "sha256": "353b2673f58a7a4888c699d50421eb67321edccef216a59ebb4fe08443cc33fa"
+      "size": 411,
+      "sha256": "bdf5bd6d89110aa1d9ba6f17c36b2535346493736d6b092821fea50691083785"
     }
   ],
   "history": [
+    {
+      "tag": "v1.0.3",
+      "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/releases/tag/v1.0.3",
+      "published": "2026-11-29",
+      "version": "1.0.3",
+      "notes": "Hold both fire buttons and * on controller 1 for 2 seconds to go back to the menu. RESET still works too.\n\nIt also fixes wrong border colours and stray tiles on consoles without the Super Game Module. The cart now answers the console on time while the plugin is busy."
+    },
     {
       "tag": "v1.0.1",
       "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/releases/tag/v1.0.1",
@@ -93,7 +100,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-11-24",
+  "updated": "2026-11-28",
   "submission": null,
   "credits": "TinyUSB by Ha Thach, under the MIT license. The source is at https://github.com/hathach/tinyusb; The plugin itself is by Parrot Cart."
 }

@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.lua",
   "name": "Lua",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "by": "Parrot Cart",
   "description": "Write and run Lua programs on the console",
   "repo": "plasticbugs/parrot-plugin-lua",
@@ -29,24 +29,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-lua/blob/v0.1.5/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-lua/blob/v0.1.6/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-lua/tree/v0.1.5",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-lua/blob/v0.1.5/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-lua/tree/v0.1.6",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-lua/blob/v0.1.6/README.md",
   "release": {
-    "tag": "v0.1.5",
-    "url": "https://github.com/plasticbugs/parrot-plugin-lua/releases/tag/v0.1.5",
-    "published": "2026-11-24"
+    "tag": "v0.1.6",
+    "url": "https://github.com/plasticbugs/parrot-plugin-lua/releases/tag/v0.1.6",
+    "published": "2026-11-29"
   },
   "download": {
     "name": "LUA.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-lua/releases/download/v0.1.5/LUA.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-lua/releases/download/v0.1.6/LUA.CVP",
     "size": 259478,
-    "sha256": "0b0f405291281cb1eebe63d12350eaddd7358f0822585ceac97015cbca7d5362"
+    "sha256": "42e62a4ad9580f724758776489a3b321f6797dbc47127d098107d38416202c34"
   },
   "image": {
     "size": 256768,
-    "sha256": "6dc235d29ebf7f1a864a470617e84793392aacce1047e8bb52aa298392fa437d",
+    "sha256": "33a0a25e823fbcf108b629b66eca8b78e410ed56461c047447c94c7cee5d6c0d",
     "kind": "sram"
   },
   "readme": {
@@ -60,7 +60,7 @@
       "file": "README.md",
       "size": 3619,
       "sha256": "3de8cc7697a15b45e62b5c0d6cee391f06228ceb51f0fc78a8995f8cae14a155",
-      "url": "https://github.com/plasticbugs/parrot-plugin-lua/blob/v0.1.5/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-lua/blob/v0.1.6/README.md"
     }
   },
   "screenshots": [
@@ -81,6 +81,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.6",
+      "url": "https://github.com/plasticbugs/parrot-plugin-lua/releases/tag/v0.1.6",
+      "published": "2026-11-29",
+      "version": "0.1.6",
+      "notes": "Fixes stray tiles and wrong border colours on consoles without the Super Game Module. The cart now answers the console on time while the plugin is busy."
+    },
     {
       "tag": "v0.1.5",
       "url": "https://github.com/plasticbugs/parrot-plugin-lua/releases/tag/v0.1.5",
@@ -104,7 +111,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-11-23",
+  "updated": "2026-11-28",
   "submission": null,
   "credits": "Lua 5.4.8, by Roberto Ierusalimschy, Luiz Henrique de Figueiredo and Waldemar Celes at PUC-Rio, MIT:; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by Ha Thach and contributors, MIT:; Raspberry Pi Pico SDK, BSD 3-Clause: Source"
 }

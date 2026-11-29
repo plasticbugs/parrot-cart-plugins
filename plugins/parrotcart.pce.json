@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.pce",
   "name": "PC Engine",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "by": "Parrot Cart",
   "description": "Emulator for PC Engine and TurboGrafx-16 HuCard games",
   "repo": "plasticbugs/parrot-plugin-pcengine",
@@ -28,24 +28,24 @@
   "license": {
     "spdx": "GPL-3.0",
     "name": "GNU General Public License v3.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/blob/v0.1.3/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/blob/v0.1.4/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-pcengine/tree/v0.1.3",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-pcengine/blob/v0.1.3/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-pcengine/tree/v0.1.4",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-pcengine/blob/v0.1.4/README.md",
   "release": {
-    "tag": "v0.1.3",
-    "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/releases/tag/v0.1.3",
-    "published": "2026-11-24"
+    "tag": "v0.1.4",
+    "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/releases/tag/v0.1.4",
+    "published": "2026-11-29"
   },
   "download": {
     "name": "PCE.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/releases/download/v0.1.3/PCE.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/releases/download/v0.1.4/PCE.CVP",
     "size": 169292,
-    "sha256": "9a277c8e2692ffb0ce42d0cb21e48942fb8be620df7efb018ca3503a812ed241"
+    "sha256": "9c20d91b260b4a6a61e5da9b3274fc482a265a9bd06113948ae03532ac559754"
   },
   "image": {
     "size": 165632,
-    "sha256": "5a5d1a266ce0532eb4e59d15897f8c37af21d014315b6c3dce87bccddecaf66e",
+    "sha256": "63cf4f4934ae8266e92c177437c68b08c717e6d28fd67c59916fc29ece273337",
     "kind": "sram"
   },
   "readme": {
@@ -59,14 +59,14 @@
       "file": "README.md",
       "size": 3804,
       "sha256": "70644fcc46945af593fed22a54b18896c6293ef46221b33948b96d1caa802a46",
-      "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/blob/v0.1.3/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/blob/v0.1.4/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1153,
-      "sha256": "2871f556c12dc16ea381f0f3aa50b70f4f8c37a74456c4f6e91c0a8272c0146a"
+      "size": 1455,
+      "sha256": "7cc2aa1906fd85b72156e3927916b864c2a083e259fd126d5deb46f86570cdfb"
     },
     {
       "file": "screenshot-2.png",
@@ -75,6 +75,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.4",
+      "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/releases/tag/v0.1.4",
+      "published": "2026-11-29",
+      "version": "0.1.4",
+      "notes": "Changes since 0.1.3:\n\n- Fixes stray tiles and wrong border colours on consoles without the Super Game Module. The cart now answers the console on time while the emulator is busy."
+    },
     {
       "tag": "v0.1.3",
       "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/releases/tag/v0.1.3",
@@ -91,7 +98,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-11-24",
+  "updated": "2026-11-28",
   "submission": null,
   "credits": "PCE-GO by Alex Duchesne, from retro-go, under the GPL-2.0. It comes from HuExpress, Hu-Go! and Bero's PCE emulator.; This copy of PCE-GO is from pico-pcePlus, under the GPL-3.0. The source is at; TinyUSB by Ha Thach, under the MIT license. The source is at; The plugin itself is by Parrot Cart, unde\u2026"
 }

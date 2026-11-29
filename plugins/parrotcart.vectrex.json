@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.vectrex",
   "name": "Vectrex",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "by": "Parrot Cart",
   "description": "Emulator for the vector-based home console",
   "repo": "plasticbugs/parrot-plugin-vectrex",
@@ -29,24 +29,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/blob/v0.1.7/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/blob/v0.1.8/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-vectrex/tree/v0.1.7",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-vectrex/blob/v0.1.7/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-vectrex/tree/v0.1.8",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-vectrex/blob/v0.1.8/README.md",
   "release": {
-    "tag": "v0.1.7",
-    "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/releases/tag/v0.1.7",
-    "published": "2026-11-24"
+    "tag": "v0.1.8",
+    "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/releases/tag/v0.1.8",
+    "published": "2026-11-29"
   },
   "download": {
     "name": "VECTREX.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/releases/download/v0.1.7/VECTREX.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/releases/download/v0.1.8/VECTREX.CVP",
     "size": 177341,
-    "sha256": "3e69a7fd0fc1c908471b9489119bd758ef6b7f1ff7172f3f158c60714d5555ae"
+    "sha256": "dce506a06c805bc7d1940cc0ef3053030c3e97e170860d7221b6ad81936c30de"
   },
   "image": {
     "size": 174336,
-    "sha256": "51d6f82ab7f077070721d4e1b0228db79791ca2691d7b2b8f3806b94a5f8551a",
+    "sha256": "0c0f55e4b1fd02703e6314859c860b33e5a182aff09252418aec8382b684d169",
     "kind": "sram"
   },
   "readme": {
@@ -60,14 +60,14 @@
       "file": "README.md",
       "size": 3181,
       "sha256": "bb8dac492685bc1c63cd93b32e82e6fced12d8c8e5dd277b2e0f85183ab09b2f",
-      "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/blob/v0.1.7/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/blob/v0.1.8/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1141,
-      "sha256": "bcaae1e637537d729a80de325777556ae7f1b8bc73af6c8205d959c80f6989c4"
+      "size": 1267,
+      "sha256": "c2e6fb626afd7291191c946752f8a7ad96413a3a1ab72f4e9f28a1961907fb49"
     },
     {
       "file": "screenshot-2.png",
@@ -76,6 +76,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.8",
+      "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/releases/tag/v0.1.8",
+      "published": "2026-11-29",
+      "version": "0.1.8",
+      "notes": "Changes since 0.1.7:\n\n- Fixes stray tiles and wrong border colours on consoles without the Super Game Module. The cart now answers the console on time while the emulator is busy."
+    },
     {
       "tag": "v0.1.7",
       "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/releases/tag/v0.1.7",
@@ -92,7 +99,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-11-24",
+  "updated": "2026-11-28",
   "submission": null,
   "credits": "The Vectrex's VIA, beam and cartridge follow MAME's Vectrex driver by Mathis Rosenhauer and others. BSD-3-Clause. Source: https://github.com/mamedev/mame; The 6809 was written for the cart's Star Wars plugin and checked against MAME's.; MAME's licence text is in the plugin's source.; TinyUSB by Ha\u2026"
 }

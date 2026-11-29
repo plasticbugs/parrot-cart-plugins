@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.scumm",
   "name": "SCUMM",
-  "version": "0.2.15",
+  "version": "0.2.16",
   "by": "Parrot Cart",
   "description": "Engine for classic point-and-click adventure games",
   "repo": "plasticbugs/parrot-plugin-scumm",
@@ -28,24 +28,24 @@
   "license": {
     "spdx": "GPL-3.0",
     "name": "GNU General Public License v3.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-scumm/blob/v0.2.15/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-scumm/blob/v0.2.16/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-scumm/tree/v0.2.15",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-scumm/blob/v0.2.15/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-scumm/tree/v0.2.16",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-scumm/blob/v0.2.16/README.md",
   "release": {
-    "tag": "v0.2.15",
-    "url": "https://github.com/plasticbugs/parrot-plugin-scumm/releases/tag/v0.2.15",
-    "published": "2026-11-24"
+    "tag": "v0.2.16",
+    "url": "https://github.com/plasticbugs/parrot-plugin-scumm/releases/tag/v0.2.16",
+    "published": "2026-11-29"
   },
   "download": {
     "name": "SCUMM.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-scumm/releases/download/v0.2.15/SCUMM.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-scumm/releases/download/v0.2.16/SCUMM.CVP",
     "size": 1006568,
-    "sha256": "f1332104be7100553e9897c92aafadb2925268f370be937282d4122708d3a48f"
+    "sha256": "a8b8bb528a1fba1d43f8cd5c2fab63cad5e61296b5b9c00d4f111844a8d42b66"
   },
   "image": {
     "size": 1002240,
-    "sha256": "c9ca4ca54f7805597859a43236f167b87f54220a9c62b43cfafc3828f94634ab",
+    "sha256": "0462e7498b0500a5e1df8a93c9d60d3cac5f7407bb2aaea6d919baf0b83258e0",
     "kind": "xip"
   },
   "readme": {
@@ -59,14 +59,14 @@
       "file": "README.md",
       "size": 7100,
       "sha256": "056facb29565684747587a1c1cadebb515ba3f8648cfdf2d5cebcc9716f59400",
-      "url": "https://github.com/plasticbugs/parrot-plugin-scumm/blob/v0.2.15/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-scumm/blob/v0.2.16/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1352,
-      "sha256": "44c5d8246b81edf7c5569cfe957f94f1b75168a9eff205015c7aafe56b75479e"
+      "size": 1353,
+      "sha256": "686a9d6e219851b4db0b9d5130662bcdb9f274c8289d6cf2c08a74a0e73a1f89"
     },
     {
       "file": "screenshot-2.png",
@@ -75,6 +75,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.2.16",
+      "url": "https://github.com/plasticbugs/parrot-plugin-scumm/releases/tag/v0.2.16",
+      "published": "2026-11-29",
+      "version": "0.2.16",
+      "notes": "- Fixes stray tiles and wrong border colours on consoles without the Super Game Module. The cart now answers the console on time while the game is busy."
+    },
     {
       "tag": "v0.2.15",
       "url": "https://github.com/plasticbugs/parrot-plugin-scumm/releases/tag/v0.2.15",
@@ -98,7 +105,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-11-23",
+  "updated": "2026-11-28",
   "submission": null,
   "credits": "frank-quest by Mikhail Matveev, a port of ScummVM to the RP2350, under the GPL-3.0. The source is at https://github.com/rh1tech/frank-quest; The engine is Cabal, a community fork of ScummVM, by the ScummVM and Cabal authors, under the GPL-2.0-or-later. The source is at https://github.com/project-ca\u2026"
 }

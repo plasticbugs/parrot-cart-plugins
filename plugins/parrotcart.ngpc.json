@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.ngpc",
   "name": "Neo Geo Pocket Color",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "by": "Parrot Cart",
   "description": "Emulator for Neo Geo Pocket and Neo Geo Pocket Color",
   "repo": "plasticbugs/parrot-plugin-ngpc",
@@ -29,24 +29,24 @@
   "license": {
     "spdx": "GPL-2.0",
     "name": "GNU General Public License v2.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-ngpc/blob/v0.1.1/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-ngpc/blob/v0.1.2/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-ngpc/tree/v0.1.1",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-ngpc/blob/v0.1.1/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-ngpc/tree/v0.1.2",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-ngpc/blob/v0.1.2/README.md",
   "release": {
-    "tag": "v0.1.1",
-    "url": "https://github.com/plasticbugs/parrot-plugin-ngpc/releases/tag/v0.1.1",
-    "published": "2026-11-28"
+    "tag": "v0.1.2",
+    "url": "https://github.com/plasticbugs/parrot-plugin-ngpc/releases/tag/v0.1.2",
+    "published": "2026-11-29"
   },
   "download": {
     "name": "NGPC.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-ngpc/releases/download/v0.1.1/NGPC.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-ngpc/releases/download/v0.1.2/NGPC.CVP",
     "size": 231302,
-    "sha256": "9d6dde249dd0858cf70e198eb4ef6351aa50c7bed7915f7d8c79993573b16069"
+    "sha256": "03de64b259ae6d6dc95ac9c4fe6d0bedf93d41ce655d4357b702cafa12ca7c32"
   },
   "image": {
     "size": 227072,
-    "sha256": "5c2971efb316beee7926facaaf779ebcb5246dc942675a4d936aa3e0810dd7d9",
+    "sha256": "f03009f1dfb418bc30da21b9244cb52092a7fdcc9d9ee74d4e8e18975d099684",
     "kind": "sram"
   },
   "readme": {
@@ -60,14 +60,14 @@
       "file": "README.md",
       "size": 3615,
       "sha256": "bef4643f477a020c2cb948e2406a5eff5b3fbce3c33d4096594231004128c3f5",
-      "url": "https://github.com/plasticbugs/parrot-plugin-ngpc/blob/v0.1.1/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-ngpc/blob/v0.1.2/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1425,
-      "sha256": "7d952d4f953ec1a1c4357603e729a817b0e876da23f67aa511063d13f3cea1d2"
+      "size": 1518,
+      "sha256": "a558b56bfeff88da6214b4716d5db8193b67ab3d294c83e8e2b3407e5473fc09"
     },
     {
       "file": "screenshot-2.png",
@@ -77,6 +77,13 @@
   ],
   "history": [
     {
+      "tag": "v0.1.2",
+      "url": "https://github.com/plasticbugs/parrot-plugin-ngpc/releases/tag/v0.1.2",
+      "published": "2026-11-29",
+      "version": "0.1.2",
+      "notes": "Changes since 0.1.1:\n\n- Fixes stray tiles and wrong border colours on consoles without the Super Game Module. The cart now answers the console on time while the emulator is busy."
+    },
+    {
       "tag": "v0.1.1",
       "url": "https://github.com/plasticbugs/parrot-plugin-ngpc/releases/tag/v0.1.1",
       "published": "2026-11-28",
@@ -85,7 +92,7 @@
     }
   ],
   "added": "2026-11-27",
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "submission": null,
   "credits": "NeoPop 0.71 by neopopuk, GPL-2.0-or-later, as ported to the Raspberry Pi Pico by xrip:; The picture encoder from the Parrot Cart NES plugin, LGPL-2.1:; The colour matching uses the Oklab colour space by Bj\u00f6rn Ottosson:; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; Tin\u2026"
 }

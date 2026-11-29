@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.msx",
   "name": "MSX",
-  "version": "0.1.2",
+  "version": "0.1.4",
   "by": "Parrot Cart",
   "description": "Emulator for MSX1 cartridge games",
   "repo": "plasticbugs/parrot-plugin-msx",
@@ -32,24 +32,24 @@
   "license": {
     "spdx": "GPL-3.0",
     "name": "GNU General Public License v3.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-msx/blob/v0.1.2/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-msx/blob/v0.1.4/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-msx/tree/v0.1.2",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-msx/blob/v0.1.2/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-msx/tree/v0.1.4",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-msx/blob/v0.1.4/README.md",
   "release": {
-    "tag": "v0.1.2",
-    "url": "https://github.com/plasticbugs/parrot-plugin-msx/releases/tag/v0.1.2",
-    "published": "2026-11-24"
+    "tag": "v0.1.4",
+    "url": "https://github.com/plasticbugs/parrot-plugin-msx/releases/tag/v0.1.4",
+    "published": "2026-11-29"
   },
   "download": {
     "name": "MSX.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-msx/releases/download/v0.1.2/MSX.CVP",
-    "size": 248750,
-    "sha256": "07b365e21fbba267525876732c83a087f5ee165e00f29b60c681d75dec5d30d6"
+    "url": "https://github.com/plasticbugs/parrot-plugin-msx/releases/download/v0.1.4/MSX.CVP",
+    "size": 249518,
+    "sha256": "a3554b1574b7c161698385f92d5266d6999f6fd7ba6b89fd42d906f778dcf40d"
   },
   "image": {
-    "size": 243200,
-    "sha256": "364c03983f9c96bbb8b2a35dc1fed5d7f0cab0f9015f60746944996e3526a615",
+    "size": 243968,
+    "sha256": "8b12dc0fda5dfe0856b52ad7663ad9821e146d7af9153ab0916c5e3a734a086c",
     "kind": "sram"
   },
   "readme": {
@@ -63,7 +63,7 @@
       "file": "README.md",
       "size": 6165,
       "sha256": "dd91e7b13ecd55a5ba944abc93c5907cad58a1d014e1cf6c96d6ce741b4e1924",
-      "url": "https://github.com/plasticbugs/parrot-plugin-msx/blob/v0.1.2/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-msx/blob/v0.1.4/README.md"
     }
   },
   "screenshots": [
@@ -85,6 +85,13 @@
   ],
   "history": [
     {
+      "tag": "v0.1.4",
+      "url": "https://github.com/plasticbugs/parrot-plugin-msx/releases/tag/v0.1.4",
+      "published": "2026-11-29",
+      "version": "0.1.4",
+      "notes": "Changes since 0.1.2:\n\n- Fixed stray garbage tiles. Now and then the console read a byte of a frame's picture wrong off the cart, and that tile stayed wrong until the game drew it again. The cart now serves the console with the same bus loop as the other emulators, which waits for two matching reads of the address before it answers.\n- Anything the console still gets wrong is put right within about a second. Each frame the cart sends a slice of the picture again, along with one of the video chip's settings.\n- The note after RESET has three more counts at the end, like `MSX 60/s 0L 4.2ms p0 s0 h0`. They show how often the bus loop caught a bad read.\n- Fixed stray tiles and wrong border colours on consoles without the Super Game Module. The cart now answers the console on time while the emulator is busy."
+    },
+    {
       "tag": "v0.1.2",
       "url": "https://github.com/plasticbugs/parrot-plugin-msx/releases/tag/v0.1.2",
       "published": "2026-11-24",
@@ -100,7 +107,7 @@
     }
   ],
   "added": "2026-11-19",
-  "updated": "2026-11-24",
+  "updated": "2026-11-28",
   "submission": null,
   "credits": "The Z80 core by Juergen Buchmueller, from MAME, free for non-commercial use. It came by way of pico-smsplus by Frank Hoedemakers, under the GPL-3.0. The source is at https://github.com/PicoPlus-devel/pico-smsplus; C-BIOS 0.29 by the C-BIOS team, under a BSD license. Its notice is below. The source\u2026"
 }

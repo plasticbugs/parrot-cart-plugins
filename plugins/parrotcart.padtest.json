@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.padtest",
   "name": "Pad Test",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "by": "Parrot Cart",
   "description": "Tester for USB gamepads",
   "repo": "plasticbugs/parrot-plugin-padtest",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-padtest/blob/v0.1.6/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-padtest/blob/v0.1.7/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-padtest/tree/v0.1.6",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-padtest/blob/v0.1.6/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-padtest/tree/v0.1.7",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-padtest/blob/v0.1.7/README.md",
   "release": {
-    "tag": "v0.1.6",
-    "url": "https://github.com/plasticbugs/parrot-plugin-padtest/releases/tag/v0.1.6",
-    "published": "2026-11-24"
+    "tag": "v0.1.7",
+    "url": "https://github.com/plasticbugs/parrot-plugin-padtest/releases/tag/v0.1.7",
+    "published": "2026-11-29"
   },
   "download": {
     "name": "PADTEST.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-padtest/releases/download/v0.1.6/PADTEST.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-padtest/releases/download/v0.1.7/PADTEST.CVP",
     "size": 101342,
-    "sha256": "5ad1d7f424c10025fdbb86b30943a72e36e7c689f4101cfcfa6fe7e6e8600f47"
+    "sha256": "61e9c8bbc1164aef23c20e910965b569180c7e31d5580a1b73c6f166928aced8"
   },
   "image": {
     "size": 99072,
-    "sha256": "106be36fdbb827cbc73dbe2b22bbdea3b7bb037f2b98a17192b97861ab88c270",
+    "sha256": "6c02ea2745dd1045da40db076c46b1fe3cda7e4c4482a57e83550cbd5d3cb6cf",
     "kind": "sram"
   },
   "readme": {
@@ -56,22 +56,29 @@
       "file": "README.md",
       "size": 2503,
       "sha256": "1404554fd9532d3452e5272054eb51cf018c5c6f725b3379db8a9ee3d8beb674",
-      "url": "https://github.com/plasticbugs/parrot-plugin-padtest/blob/v0.1.6/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-padtest/blob/v0.1.7/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1188,
-      "sha256": "058f9e9f4773608cebfe9b579d916a6d9ae97b4f818438563fa34fab19781382"
+      "size": 1264,
+      "sha256": "0823331f60b85c70447d8d2e2ddcd2f54f7f9cb35ff8194c972cde76206a3a6c"
     },
     {
       "file": "screenshot-2.png",
-      "size": 460,
-      "sha256": "0b843e772816c9c4b1793c7e9adc5fd632e417e4853d01b998df9ec0f00e049c"
+      "size": 416,
+      "sha256": "4c7233177e9d85874bbc57dd76b5c9812e9c6df4058d3138a60429ae541e377d"
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.7",
+      "url": "https://github.com/plasticbugs/parrot-plugin-padtest/releases/tag/v0.1.7",
+      "published": "2026-11-29",
+      "version": "0.1.7",
+      "notes": "Changes since 0.1.6:\n\n- Fixes stray tiles and wrong border colours on consoles without the Super Game Module. The cart now answers the console on time while the plugin is busy."
+    },
     {
       "tag": "v0.1.6",
       "url": "https://github.com/plasticbugs/parrot-plugin-padtest/releases/tag/v0.1.6",
@@ -88,7 +95,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-11-24",
+  "updated": "2026-11-28",
   "submission": null,
   "credits": "TinyUSB by Ha Thach, under the MIT license. The source is at https://github.com/hathach/tinyusb; The plugin itself is by Parrot Cart."
 }

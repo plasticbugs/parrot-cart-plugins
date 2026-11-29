@@ -13,8 +13,8 @@ SETUP
 
 Copy PSGSYNTH.CVP into the
 /PLUGINS folder on the card.
-Start PSG Synth from the
-Plugins page in the menu.
+Start PSG Synth from Apps on
+the menu's Home page.
 
 The cart can't power a
 keyboard. Plug the keyboard
@@ -49,7 +49,10 @@ controller:
   left to change the tempo by
   10.
 - Press RESET on the console
-  to go back to the menu.
+  to go back to the menu, or
+  hold both fire buttons and *
+  on controller 1 for 2
+  seconds.
 
 On the MIDI keyboard:
 
