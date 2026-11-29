@@ -157,5 +157,6 @@ source is linked next to its
 download.
 
 Ms. Pac-Man is a trademark of
-Bandai Namco. This plugin
+its owner. This plugin isn't
+made or approved by them. It
 contains none of the game.

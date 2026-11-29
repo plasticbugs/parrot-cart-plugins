@@ -156,5 +156,7 @@ source is linked next to its
 download.
 
 Robotron: 2084 is a trademark
-of its owners. This plugin
-contains none of the game.
+of its owner. This plugin
+isn't made or approved by
+them. It contains none of the
+game.

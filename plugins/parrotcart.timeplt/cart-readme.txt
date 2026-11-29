@@ -118,5 +118,6 @@ source is linked next to its
 download.
 
 Time Pilot is a trademark of
-Konami. This plugin contains
-none of the game.
+its owner. This plugin isn't
+made or approved by them. It
+contains none of the game.

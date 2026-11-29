@@ -132,5 +132,7 @@ download.
 
 Star Wars and The Empire
 Strikes Back are trademarks of
-Lucasfilm Ltd. This plugin
-contains none of the game.
+their owners. This plugin
+isn't made or approved by
+them. It contains none of the
+game.

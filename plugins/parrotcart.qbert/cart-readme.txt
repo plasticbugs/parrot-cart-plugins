@@ -151,5 +151,6 @@ source is linked next to its
 download.
 
 Q*bert is a trademark of its
-owners. This plugin contains
-none of the game.
+owner. This plugin isn't made
+or approved by them. It
+contains none of the game.

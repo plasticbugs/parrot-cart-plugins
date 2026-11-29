@@ -148,11 +148,10 @@ here:
 https://github.com/plasticbugs
 /parrot-plugin-mappy
 
-Mappy is a trademark of Bandai
-Namco. Parrot Cart isn't
-connected with them. This
-plugin doesn't include any
-game ROMs.
+Mappy is a trademark of its
+owner. This plugin isn't made
+or approved by them. It
+doesn't include any game ROMs.
 
 BUILD IT YOURSELF
 

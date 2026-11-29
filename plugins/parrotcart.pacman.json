@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.pacman",
   "name": "Pac-Man",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "by": "Parrot Cart",
   "description": "Emulator for the 1980 maze arcade game",
   "repo": "plasticbugs/parrot-plugin-pacman",
@@ -25,20 +25,20 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-pacman/blob/v0.1.8/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-pacman/blob/v0.1.9/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-pacman/tree/v0.1.8",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-pacman/blob/v0.1.8/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-pacman/tree/v0.1.9",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-pacman/blob/v0.1.9/README.md",
   "release": {
-    "tag": "v0.1.8",
-    "url": "https://github.com/plasticbugs/parrot-plugin-pacman/releases/tag/v0.1.8",
-    "published": "2026-11-28"
+    "tag": "v0.1.9",
+    "url": "https://github.com/plasticbugs/parrot-plugin-pacman/releases/tag/v0.1.9",
+    "published": "2026-11-29"
   },
   "download": {
     "name": "PACMAN.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-pacman/releases/download/v0.1.8/PACMAN.CVP",
-    "size": 250349,
-    "sha256": "c02d1b49e6dcd6ee4cbab42c2041e2a859cd984ff3c17a30e9cb7f5c9fd75f33"
+    "url": "https://github.com/plasticbugs/parrot-plugin-pacman/releases/download/v0.1.9/PACMAN.CVP",
+    "size": 250381,
+    "sha256": "57cccc18f224026c57122ed7f98d7feaaba8cdfbc59dee5e7856a820e1ec3d9e"
   },
   "image": {
     "size": 247040,
@@ -48,22 +48,22 @@
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2797,
-      "sha256": "80dc579fd37deb31c1e131011bd6ce550245c348e65ae5c42f59cabf84b1805f",
-      "lines": 135
+      "size": 2829,
+      "sha256": "8f04cf7e4c379cdffda8f4a7baeab396018cbea407bbe66cbe41cefff87b2f20",
+      "lines": 136
     },
     "web": {
       "file": "README.md",
-      "size": 3629,
-      "sha256": "297d89342a4286d712ce5d210ba177a96c9a3fa46e3e7a50053fae7ea96c963b",
-      "url": "https://github.com/plasticbugs/parrot-plugin-pacman/blob/v0.1.8/README.md"
+      "size": 3622,
+      "sha256": "1e63e6466bcedb1d7deb37ced1668ee5d7ce16298d394a8aff4c9d7f667140fb",
+      "url": "https://github.com/plasticbugs/parrot-plugin-pacman/blob/v0.1.9/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
       "size": 1260,
-      "sha256": "b661f69c1a17444622044df48a49722d90b15481072e579adb8a612d9091263e"
+      "sha256": "60fa79c41e8cf8f770dd9f81cfb21d61ce0344fc22aaf3a486834e030e145ab3"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.9",
+      "url": "https://github.com/plasticbugs/parrot-plugin-pacman/releases/tag/v0.1.9",
+      "published": "2026-11-29",
+      "version": "0.1.9",
+      "notes": "Only the README inside the plugin changed: its trademark line.\n\nSource: https://github.com/plasticbugs/parrot-plugin-pacman/tree/v0.1.9"
+    },
     {
       "tag": "v0.1.8",
       "url": "https://github.com/plasticbugs/parrot-plugin-pacman/releases/tag/v0.1.8",
@@ -102,7 +109,7 @@
     }
   ],
   "added": "2026-11-22",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "submission": null,
   "credits": "The arcade emulation is a port of MAME 0.288's code, under the BSD-3-Clause license. Its authors are:; Nicola Salmoria and Stephane Humbert, for the Pac-Man driver.; Nicola Salmoria and Aaron Giles, for the Namco sound chip.; Aaron Giles, for MAME's scheduler and the watchdog.; Juergen Buchmueller\u2026"
 }

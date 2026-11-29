@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.dlair",
   "name": "Dragon's Lair",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "by": "Parrot Cart",
   "description": "Emulator for the 1983 laserdisc arcade game",
   "repo": "plasticbugs/parrot-plugin-dlair",
@@ -25,20 +25,20 @@
   "license": {
     "spdx": "GPL-3.0",
     "name": "GNU General Public License v3.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-dlair/blob/v0.1.9/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-dlair/blob/v0.1.10/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-dlair/tree/v0.1.9",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-dlair/blob/v0.1.9/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-dlair/tree/v0.1.10",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-dlair/blob/v0.1.10/README.md",
   "release": {
-    "tag": "v0.1.9",
-    "url": "https://github.com/plasticbugs/parrot-plugin-dlair/releases/tag/v0.1.9",
-    "published": "2026-11-28"
+    "tag": "v0.1.10",
+    "url": "https://github.com/plasticbugs/parrot-plugin-dlair/releases/tag/v0.1.10",
+    "published": "2026-11-29"
   },
   "download": {
     "name": "DLAIR.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-dlair/releases/download/v0.1.9/DLAIR.CVP",
-    "size": 188653,
-    "sha256": "a1d3d814efc560e44a99dc226fc91c81a673809490852206702d94e0f4dc57a2"
+    "url": "https://github.com/plasticbugs/parrot-plugin-dlair/releases/download/v0.1.10/DLAIR.CVP",
+    "size": 188687,
+    "sha256": "dcb95a3bbf8f6d8077b4ddf3f2d3cb8e1023b26fb141eca9d173a1fcbd6dc252"
   },
   "image": {
     "size": 185600,
@@ -48,22 +48,22 @@
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2541,
-      "sha256": "2ae9b37add238e89207724e05c1235e8a9599a9b269edeed2532b466c41d0bb1",
-      "lines": 120
+      "size": 2575,
+      "sha256": "d9648a419702bb98886644649fa3258028c16ab0a1d9c90aa65181b17de104e4",
+      "lines": 122
     },
     "web": {
       "file": "README.md",
-      "size": 4115,
-      "sha256": "161b260b5c80f59423ed3f2051c6444396b751699f59723878f895fe83a0a5a4",
-      "url": "https://github.com/plasticbugs/parrot-plugin-dlair/blob/v0.1.9/README.md"
+      "size": 4104,
+      "sha256": "9180d0c2f77e968d0b48b36e1266ddddd145d91edbe37d8a51a1ae3a22def63c",
+      "url": "https://github.com/plasticbugs/parrot-plugin-dlair/blob/v0.1.10/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1260,
-      "sha256": "add312cdcf7aea1ed7b175a15f56ff23859316acbcda8bea4bb4558aeb618ec0"
+      "size": 1272,
+      "sha256": "3c17fdd0a869ebe958aae587a14d9f04cab32c58bcc542f7432b84cc93025a03"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.10",
+      "url": "https://github.com/plasticbugs/parrot-plugin-dlair/releases/tag/v0.1.10",
+      "published": "2026-11-29",
+      "version": "0.1.10",
+      "notes": "Only the README inside the plugin changed: its trademark line.\n\nSource: https://github.com/plasticbugs/parrot-plugin-dlair/tree/v0.1.10"
+    },
     {
       "tag": "v0.1.9",
       "url": "https://github.com/plasticbugs/parrot-plugin-dlair/releases/tag/v0.1.9",
@@ -102,7 +109,7 @@
     }
   ],
   "added": "2026-11-22",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "submission": null,
   "credits": "The arcade board and the laserdisc player are ports of MAME's code, which is under the BSD-3-Clause license. Its authors are:; Aaron Giles, for the Dragon's Lair driver and the laserdisc player.; Ryan Holtz, for the LD-V1000 player.; Juergen Buchmueller and Andrei Holub, for the Z80 CPU. The Z80 an\u2026"
 }

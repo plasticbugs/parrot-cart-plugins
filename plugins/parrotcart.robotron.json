@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.robotron",
   "name": "Robotron: 2084",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 twin-stick arcade shooter",
   "repo": "plasticbugs/parrot-plugin-robotron",
@@ -25,20 +25,20 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-robotron/blob/v0.1.3/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-robotron/blob/v0.1.4/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-robotron/tree/v0.1.3",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-robotron/blob/v0.1.3/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-robotron/tree/v0.1.4",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-robotron/blob/v0.1.4/README.md",
   "release": {
-    "tag": "v0.1.3",
-    "url": "https://github.com/plasticbugs/parrot-plugin-robotron/releases/tag/v0.1.3",
+    "tag": "v0.1.4",
+    "url": "https://github.com/plasticbugs/parrot-plugin-robotron/releases/tag/v0.1.4",
     "published": "2026-11-29"
   },
   "download": {
     "name": "ROBOTRON.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-robotron/releases/download/v0.1.3/ROBOTRON.CVP",
-    "size": 167265,
-    "sha256": "b7496dec93a20e580114ae24e7d9db3f21cf06611d28296e02b992c1282ea419"
+    "url": "https://github.com/plasticbugs/parrot-plugin-robotron/releases/download/v0.1.4/ROBOTRON.CVP",
+    "size": 167299,
+    "sha256": "fdf2c4536f6749394b8829a5db413fc874ace346c081ea03f29f279d1f98c7cd"
   },
   "image": {
     "size": 163328,
@@ -48,22 +48,22 @@
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3425,
-      "sha256": "52926e66c2df5c8e26b71be9dd76e13ecb49aa4a0edde886741282ae166a0b8a",
-      "lines": 160
+      "size": 3459,
+      "sha256": "425d661c77021035c6df89ff08458b6853ea06b5c097177b094e0b09ac868df6",
+      "lines": 162
     },
     "web": {
       "file": "README.md",
-      "size": 4699,
-      "sha256": "17d8553fedbf2bed8c341dab9681ab326b7ea09b0f2b239621ac8d117277e19d",
-      "url": "https://github.com/plasticbugs/parrot-plugin-robotron/blob/v0.1.3/README.md"
+      "size": 4694,
+      "sha256": "d3b953a81ad42ee60e8d2c23eab7fe0aa87063ca40388a2053117eccacea0f26",
+      "url": "https://github.com/plasticbugs/parrot-plugin-robotron/blob/v0.1.4/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
       "size": 1286,
-      "sha256": "7f3d0fba6442873294b2f87f096429f0a89c96b8ae1dc9880a8079bd78f1dc0b"
+      "sha256": "eac1f4a0e91842c375cff03bcc1387ee80270b7347b69a12b0b99fa47a8aeb57"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.4",
+      "url": "https://github.com/plasticbugs/parrot-plugin-robotron/releases/tag/v0.1.4",
+      "published": "2026-11-29",
+      "version": "0.1.4",
+      "notes": "Only the README inside the plugin changed: its trademark line.\n\nSource: https://github.com/plasticbugs/parrot-plugin-robotron/tree/v0.1.4"
+    },
     {
       "tag": "v0.1.3",
       "url": "https://github.com/plasticbugs/parrot-plugin-robotron/releases/tag/v0.1.3",
@@ -88,7 +95,7 @@
     }
   ],
   "added": "2026-11-23",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "submission": null,
   "credits": "Parts of this plugin are ports of MAME's code, or were checked against it. That code is under the BSD-3-Clause license, and its authors are:; Aaron Giles, for the Williams driver, its blitter and video, the 6800 CPU family (which plays the sound) and MAME's screen timing.; Nathan Woods, for the 680\u2026"
 }

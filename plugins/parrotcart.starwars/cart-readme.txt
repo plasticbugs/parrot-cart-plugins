@@ -134,5 +134,6 @@ source is linked next to its
 download.
 
 Star Wars is a trademark of
-Lucasfilm Ltd. This plugin
+its owner. This plugin isn't
+made or approved by them. It
 contains none of the game.

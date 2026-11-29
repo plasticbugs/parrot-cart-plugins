@@ -81,10 +81,12 @@ CREDITS
   https://github.com/raspberry
   pi/pico-sdk
 
-Donkey Kong Jr. is Nintendo's.
-The plugin contains none of
-the game. It reads your ROM
-set from the card each time it
+Donkey Kong Jr. is a trademark
+of its owner. This plugin
+isn't made or approved by
+them. It contains none of the
+game and reads your ROM set
+from the card each time it
 starts.
 
 Source:

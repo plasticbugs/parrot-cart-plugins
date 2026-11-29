@@ -140,4 +140,6 @@ download.
 
 Cloak & Dagger is a trademark
 of its owner. This plugin
-contains none of the game.
+isn't made or approved by
+them. It contains none of the
+game.

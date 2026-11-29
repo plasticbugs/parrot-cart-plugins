@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.esb",
   "name": "Empire Strikes Back",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "by": "Parrot Cart",
   "description": "Emulator for the vector-based arcade sequel",
   "repo": "plasticbugs/parrot-plugin-esb",
@@ -25,20 +25,20 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-esb/blob/v0.1.9/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-esb/blob/v0.1.10/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-esb/tree/v0.1.9",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-esb/blob/v0.1.9/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-esb/tree/v0.1.10",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-esb/blob/v0.1.10/README.md",
   "release": {
-    "tag": "v0.1.9",
-    "url": "https://github.com/plasticbugs/parrot-plugin-esb/releases/tag/v0.1.9",
-    "published": "2026-11-28"
+    "tag": "v0.1.10",
+    "url": "https://github.com/plasticbugs/parrot-plugin-esb/releases/tag/v0.1.10",
+    "published": "2026-11-29"
   },
   "download": {
     "name": "ESB.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-esb/releases/download/v0.1.9/ESB.CVP",
-    "size": 203350,
-    "sha256": "65bbc80432d22e549daec51b6060e9f6a4cbce3c7cbda266637cd0f931180766"
+    "url": "https://github.com/plasticbugs/parrot-plugin-esb/releases/download/v0.1.10/ESB.CVP",
+    "size": 203384,
+    "sha256": "f350bc55400cc906958f34b6e5fca34025c541258fa7553717e9b1168e12b66d"
   },
   "image": {
     "size": 199936,
@@ -48,22 +48,22 @@
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2902,
-      "sha256": "92b6f086687ce7f34868a0ff2030f7f27322e1a586bfa62cb86d89ace50bd5f7",
-      "lines": 136
+      "size": 2936,
+      "sha256": "e3a12b012acbc2c38703981eaf2d022083a39aced0b586845533525f252c7a25",
+      "lines": 138
     },
     "web": {
       "file": "README.md",
-      "size": 3706,
-      "sha256": "139596f224091e3f778ab239757cfc21c377fd1b95bdef075e71a1bd0ea78618",
-      "url": "https://github.com/plasticbugs/parrot-plugin-esb/blob/v0.1.9/README.md"
+      "size": 3701,
+      "sha256": "194c20b34154df867708593d3f7361c0097cba8d3a9c500e01c01b63516a6ffa",
+      "url": "https://github.com/plasticbugs/parrot-plugin-esb/blob/v0.1.10/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1282,
-      "sha256": "c4d7e9379add5487b55bd9a6344961bc3701ae0974ef4ae3e19b62cf0ae9ee14"
+      "size": 1291,
+      "sha256": "f8f214f9e7b7355c52e7bf3ded7f0545d5671591abe7d1aece9aa356f974f589"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.10",
+      "url": "https://github.com/plasticbugs/parrot-plugin-esb/releases/tag/v0.1.10",
+      "published": "2026-11-29",
+      "version": "0.1.10",
+      "notes": "Only the README inside the plugin changed: its trademark line.\n\nSource: https://github.com/plasticbugs/parrot-plugin-esb/tree/v0.1.10"
+    },
     {
       "tag": "v0.1.9",
       "url": "https://github.com/plasticbugs/parrot-plugin-esb/releases/tag/v0.1.9",
@@ -102,7 +109,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "submission": null,
   "credits": "Parts of this plugin are ports of MAME's code, or were checked against it. That code is under the BSD-3-Clause license, and its authors are:; Steve Baines and Frank Palazzolo, for the Star Wars driver and the matrix processor.; Aaron Giles, for the slapstic chip.; Mathis Rosenhauer, for the vector\u2026"
 }

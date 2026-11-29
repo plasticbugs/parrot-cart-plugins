@@ -144,5 +144,6 @@ source is linked next to its
 download.
 
 Star Trek is a trademark of
-CBS Studios. This plugin
+its owner. This plugin isn't
+made or approved by them. It
 contains none of the game.

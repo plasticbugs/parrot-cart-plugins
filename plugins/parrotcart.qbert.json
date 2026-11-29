@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.qbert",
   "name": "Q*bert",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 pyramid-hopping arcade game",
   "repo": "plasticbugs/parrot-plugin-qbert",
@@ -25,20 +25,20 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-qbert/blob/v0.1.9/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-qbert/blob/v0.1.10/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-qbert/tree/v0.1.9",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-qbert/blob/v0.1.9/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-qbert/tree/v0.1.10",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-qbert/blob/v0.1.10/README.md",
   "release": {
-    "tag": "v0.1.9",
-    "url": "https://github.com/plasticbugs/parrot-plugin-qbert/releases/tag/v0.1.9",
+    "tag": "v0.1.10",
+    "url": "https://github.com/plasticbugs/parrot-plugin-qbert/releases/tag/v0.1.10",
     "published": "2026-11-29"
   },
   "download": {
     "name": "QBERT.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-qbert/releases/download/v0.1.9/QBERT.CVP",
-    "size": 241608,
-    "sha256": "da6fed3dfdaf9fb3e714a921164b28c434aa8335ccd66ba24b964003e3f1254e"
+    "url": "https://github.com/plasticbugs/parrot-plugin-qbert/releases/download/v0.1.10/QBERT.CVP",
+    "size": 241642,
+    "sha256": "07cd7c8d84afa7ada9f15d5d7bc44ccd24cd4b335b04ac7e2e6f876893d04e60"
   },
   "image": {
     "size": 237824,
@@ -48,22 +48,22 @@
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3272,
-      "sha256": "02e17d29964d086f17f5826b9fc0da00b28a9f0da9aa77564139ff7df9f12526",
-      "lines": 155
+      "size": 3306,
+      "sha256": "119c9af264697b947b7b4c2148ac63d48c6e5334b919720f4f16cfdc2f0833d3",
+      "lines": 156
     },
     "web": {
       "file": "README.md",
-      "size": 4117,
-      "sha256": "46f2921ab9f984e30717427a7075ce1366ecdc3878d47fac0fc17e3f80a9417f",
-      "url": "https://github.com/plasticbugs/parrot-plugin-qbert/blob/v0.1.9/README.md"
+      "size": 4095,
+      "sha256": "286db907f9fae515f4505dd18599b27707ce281ffc5ec14256e5c45a3f54978c",
+      "url": "https://github.com/plasticbugs/parrot-plugin-qbert/blob/v0.1.10/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1241,
-      "sha256": "02523d6bce80dd04f24a6be78f13ee03094bede45a9d9d492d68261dd69dffee"
+      "size": 1258,
+      "sha256": "126915b38006e7073f16561e3cd3d72c890f0c5d21c0a8da131f71eb937c7ddd"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.10",
+      "url": "https://github.com/plasticbugs/parrot-plugin-qbert/releases/tag/v0.1.10",
+      "published": "2026-11-29",
+      "version": "0.1.10",
+      "notes": "Only the README inside the plugin changed: its trademark line.\n\nSource: https://github.com/plasticbugs/parrot-plugin-qbert/tree/v0.1.10"
+    },
     {
       "tag": "v0.1.9",
       "url": "https://github.com/plasticbugs/parrot-plugin-qbert/releases/tag/v0.1.9",
@@ -102,7 +109,7 @@
     }
   ],
   "added": "2026-11-22",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "submission": null,
   "credits": "The arcade emulation is a port of MAME 0.288's code, under the BSD-3-Clause license. Its authors are:; Fabrice Frances, Nicola Salmoria and Aaron Giles, for the Gottlieb driver.; Aaron Giles, for the Gottlieb sound board, MAME's scheduler and the watchdog.; Carl, for the 8088 CPU.; Olivier Galibert\u2026"
 }

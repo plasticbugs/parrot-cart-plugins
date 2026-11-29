@@ -530,8 +530,8 @@ source_code = "Source code on GitHub"
 # The small print at the bottom
 font_credit = "The TV screens use the cart menu's font, Empty Windows Unboxed by VEXED, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
 # The second line of small print: the games' and machines' names that the
-# plugins use, and whose they are
-trademarks = "Donkey Kong, Donkey Kong Jr., NES and Game Boy are trademarks of Nintendo. Pac-Man, Ms. Pac-Man, Pole Position and Mappy are trademarks of Bandai Namco. Master System and Game Gear are trademarks of Sega. Neo Geo Pocket Color is a trademark of SNK. Star Wars and The Empire Strikes Back are trademarks of Lucasfilm Ltd. Star Trek is a trademark of CBS Studios Inc. Time Pilot is a trademark of Konami, Mr. Do! of Universal, Q*bert of Sony Pictures Entertainment, and Dragon's Lair of Bluth Group, Ltd. Cloak & Dagger, Robotron: 2084, Dig Dug, Galaga, Mr. Do's Castle, Asteroids Deluxe, Popeye, Jungle King, Mario Bros., Atari 7800, Odyssey 2, Videopac, ColecoVision, MSX, PC Engine, TurboGrafx-16, Vectrex and MT-32 are trademarks of their owners. Parrot Cart isn't made or approved by any of them."
+# plugins use. Name no owner: owners change, and a wrong name is a claim.
+trademarks = "Donkey Kong, Donkey Kong Jr., Pac-Man, Ms. Pac-Man, Pole Position, Mappy, Dig Dug, Galaga, Time Pilot, Mr. Do!, Mr. Do's Castle, Q*bert, Dragon's Lair, Cloak & Dagger, Robotron: 2084, Asteroids Deluxe, Popeye, Jungle King, Mario Bros., Star Wars, The Empire Strikes Back, Star Trek, NES, Game Boy, Master System, Game Gear, Neo Geo Pocket Color, Atari 7800, Odyssey 2, Videopac, ColecoVision, MSX, PC Engine, TurboGrafx-16, Vectrex and MT-32 are trademarks of their owners. Parrot Cart isn't made or approved by any of them."
 
 
 # ==== Our replies on GitHub ====================================================

@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.polepos",
   "name": "Pole Position",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 racing arcade game",
   "repo": "plasticbugs/parrot-plugin-polepos",
@@ -25,20 +25,20 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-polepos/blob/v0.1.5/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-polepos/blob/v0.1.6/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-polepos/tree/v0.1.5",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-polepos/blob/v0.1.5/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-polepos/tree/v0.1.6",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-polepos/blob/v0.1.6/README.md",
   "release": {
-    "tag": "v0.1.5",
-    "url": "https://github.com/plasticbugs/parrot-plugin-polepos/releases/tag/v0.1.5",
+    "tag": "v0.1.6",
+    "url": "https://github.com/plasticbugs/parrot-plugin-polepos/releases/tag/v0.1.6",
     "published": "2026-11-29"
   },
   "download": {
     "name": "POLEPOS.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-polepos/releases/download/v0.1.5/POLEPOS.CVP",
-    "size": 369797,
-    "sha256": "d8f33a207c6c730f384f2c957b76b414d39ed98b79a2c3e5789f9cfa859ee118"
+    "url": "https://github.com/plasticbugs/parrot-plugin-polepos/releases/download/v0.1.6/POLEPOS.CVP",
+    "size": 369829,
+    "sha256": "e0ae7c31e69beec4905c7843cdfd8e4f9421a053be5dcdf42de114adf868993d"
   },
   "image": {
     "size": 365824,
@@ -48,22 +48,22 @@
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3461,
-      "sha256": "a7b0aae0256de5b3042ae5656280d2c9bdc77c5fee4a379c07446fd6bb82e005",
-      "lines": 159
+      "size": 3493,
+      "sha256": "5c7ab6ae12a452e92d3f6459885f8306e5edda594e09e2fa22ec7ed99ff57f0c",
+      "lines": 161
     },
     "web": {
       "file": "README.md",
-      "size": 4269,
-      "sha256": "3f368c905696e53264f4ca5166026c2807e0011c56e67e4b2fde9090deee96b3",
-      "url": "https://github.com/plasticbugs/parrot-plugin-polepos/blob/v0.1.5/README.md"
+      "size": 4262,
+      "sha256": "2fee09ac1f5d9dd79b8649e1ca350a15b2f888d0f1e51885448212d8443e0a60",
+      "url": "https://github.com/plasticbugs/parrot-plugin-polepos/blob/v0.1.6/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1285,
-      "sha256": "cf4655d5859386327a440dc553934ab6fb522fa0a8cc18672581cdf5dc15de61"
+      "size": 1280,
+      "sha256": "6c4b8606b4e3a766069e8add5fd22287a74777d4bd301340dd0a7084f98197a9"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.6",
+      "url": "https://github.com/plasticbugs/parrot-plugin-polepos/releases/tag/v0.1.6",
+      "published": "2026-11-29",
+      "version": "0.1.6",
+      "notes": "Only the README inside the plugin changed: its trademark line.\n\nSource: https://github.com/plasticbugs/parrot-plugin-polepos/tree/v0.1.6"
+    },
     {
       "tag": "v0.1.5",
       "url": "https://github.com/plasticbugs/parrot-plugin-polepos/releases/tag/v0.1.5",
@@ -102,7 +109,7 @@
     }
   ],
   "added": "2026-11-22",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "submission": null,
   "credits": "The arcade emulation is a port of MAME 0.288's code, under the BSD-3-Clause license. Its authors are:; Ernesto Corvi, Juergen Buchmueller, Alex Pasadyn, Aaron Giles and Nicola Salmoria, for the Pole Position driver.; Juergen Buchmueller and Ernesto Corvi, for the Z8000 CPU.; Ernesto Corvi, for the\u2026"
 }

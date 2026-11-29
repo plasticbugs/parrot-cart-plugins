@@ -130,6 +130,7 @@ Cart, and it's free. Its
 source is linked next to its
 download.
 
-Pac-Man is a trademark of
-Bandai Namco. This plugin
+Pac-Man is a trademark of its
+owner. This plugin isn't made
+or approved by them. It
 contains none of the game.

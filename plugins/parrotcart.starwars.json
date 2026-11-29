@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.starwars",
   "name": "Star Wars",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "by": "Parrot Cart",
   "description": "Emulator for the vector-based arcade game",
   "repo": "plasticbugs/parrot-plugin-starwars",
@@ -25,20 +25,20 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-starwars/blob/v0.1.10/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-starwars/blob/v0.1.11/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-starwars/tree/v0.1.10",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-starwars/blob/v0.1.10/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-starwars/tree/v0.1.11",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-starwars/blob/v0.1.11/README.md",
   "release": {
-    "tag": "v0.1.10",
-    "url": "https://github.com/plasticbugs/parrot-plugin-starwars/releases/tag/v0.1.10",
-    "published": "2026-11-28"
+    "tag": "v0.1.11",
+    "url": "https://github.com/plasticbugs/parrot-plugin-starwars/releases/tag/v0.1.11",
+    "published": "2026-11-29"
   },
   "download": {
     "name": "STARWARS.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-starwars/releases/download/v0.1.10/STARWARS.CVP",
-    "size": 185476,
-    "sha256": "6bfba01767b8dfbdfc2ae8f511b052ae258959196cb96be979ad3348654d32c3"
+    "url": "https://github.com/plasticbugs/parrot-plugin-starwars/releases/download/v0.1.11/STARWARS.CVP",
+    "size": 185507,
+    "sha256": "742733a8f8b2383436f45dad27ad4de14fbe0fdd6084ca41f9fe9624e26a0ef5"
   },
   "image": {
     "size": 182016,
@@ -48,22 +48,22 @@
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2948,
-      "sha256": "1ce8c66b967bf9f095bfc6e7a63ec327b08120330afccd19670e610bd01b385e",
-      "lines": 138
+      "size": 2979,
+      "sha256": "c8d041cc81aa38b6a5b1376170ad0d68803e8724c78b64be34a6613ffc9c3d2e",
+      "lines": 139
     },
     "web": {
       "file": "README.md",
-      "size": 3771,
-      "sha256": "b28fdd26070a193224e5f557d23c22507e6f1b5557fc6ec9d54110fe03e9e87e",
-      "url": "https://github.com/plasticbugs/parrot-plugin-starwars/blob/v0.1.10/README.md"
+      "size": 3763,
+      "sha256": "b192865776d8557856d326932e2b9f594b310541273f9f5f52715e23ba3c0358",
+      "url": "https://github.com/plasticbugs/parrot-plugin-starwars/blob/v0.1.11/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1305,
-      "sha256": "29a0373e70a9e6e48981ac8d1e2324ea79a4c897d6d0d39f2c4b403d3fec522e"
+      "size": 1295,
+      "sha256": "b5c2cc00d1e724b656ebb37c3932f2025d69cd1cb57be2320682a35c6046137d"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.11",
+      "url": "https://github.com/plasticbugs/parrot-plugin-starwars/releases/tag/v0.1.11",
+      "published": "2026-11-29",
+      "version": "0.1.11",
+      "notes": "Only the README inside the plugin changed: its trademark line.\n\nSource: https://github.com/plasticbugs/parrot-plugin-starwars/tree/v0.1.11"
+    },
     {
       "tag": "v0.1.10",
       "url": "https://github.com/plasticbugs/parrot-plugin-starwars/releases/tag/v0.1.10",
@@ -109,7 +116,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "submission": null,
   "credits": "Parts of this plugin are ports of MAME's code, or were checked against it. That code is under the BSD-3-Clause license, and its authors are:; Steve Baines and Frank Palazzolo, for the Star Wars driver and the matrix processor.; Mathis Rosenhauer, for the vector generator, with thanks to Eric Smith,\u2026"
 }

@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.mappy",
   "name": "Mappy",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "by": "Parrot Cart",
   "description": "Emulator for the 1983 police mouse arcade game",
   "repo": "plasticbugs/parrot-plugin-mappy",
@@ -25,20 +25,20 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mappy/blob/v0.1.3/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-mappy/blob/v0.1.4/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-mappy/tree/v0.1.3",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mappy/blob/v0.1.3/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-mappy/tree/v0.1.4",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mappy/blob/v0.1.4/README.md",
   "release": {
-    "tag": "v0.1.3",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mappy/releases/tag/v0.1.3",
-    "published": "2026-11-28"
+    "tag": "v0.1.4",
+    "url": "https://github.com/plasticbugs/parrot-plugin-mappy/releases/tag/v0.1.4",
+    "published": "2026-11-29"
   },
   "download": {
     "name": "MAPPY.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mappy/releases/download/v0.1.3/MAPPY.CVP",
-    "size": 194201,
-    "sha256": "18a0fc4f2999dca38903d056ce5b2ed0921caf098e1b4f7e7db73535e316d19d"
+    "url": "https://github.com/plasticbugs/parrot-plugin-mappy/releases/download/v0.1.4/MAPPY.CVP",
+    "size": 194194,
+    "sha256": "ec02afa16b8ccfa8da6940759cc2a17dc07a7f9dc3d11cf96a282cdd52cd0d85"
   },
   "image": {
     "size": 189696,
@@ -48,22 +48,22 @@
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3993,
-      "sha256": "68912277ef176d6d0c65d880140e12093024b33287e5a650548fdd0b9050e0a3",
-      "lines": 187
+      "size": 3986,
+      "sha256": "6c211434ad0a078e2a89b929d2a5ddc74c6dfbaa538c536b8bf2e9d62221a98a",
+      "lines": 186
     },
     "web": {
       "file": "README.md",
-      "size": 4010,
-      "sha256": "7d66a9fee86bc591d61a81452a83e79c9cd72d7180b50c75c159abe4c3144af7",
-      "url": "https://github.com/plasticbugs/parrot-plugin-mappy/blob/v0.1.3/README.md"
+      "size": 4003,
+      "sha256": "75c231309542c24f7bb5628c550a7409b697ceec1ae6878c5b5ebd1fe15e437b",
+      "url": "https://github.com/plasticbugs/parrot-plugin-mappy/blob/v0.1.4/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1231,
-      "sha256": "a35c19ba7aa6ccc43b66af0089e01facf84e14ff41fb94f2bc62a735394d3c26"
+      "size": 1234,
+      "sha256": "8090142360e4b16415b8e457a26479e7beb55c9b9f22819c4d2a9a20863fa3e0"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.4",
+      "url": "https://github.com/plasticbugs/parrot-plugin-mappy/releases/tag/v0.1.4",
+      "published": "2026-11-29",
+      "version": "0.1.4",
+      "notes": "Only the README inside the plugin changed: its trademark line.\n\nSource: https://github.com/plasticbugs/parrot-plugin-mappy/tree/v0.1.4"
+    },
     {
       "tag": "v0.1.3",
       "url": "https://github.com/plasticbugs/parrot-plugin-mappy/releases/tag/v0.1.3",
@@ -88,7 +95,7 @@
     }
   ],
   "added": "2026-11-23",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "submission": null,
   "credits": "Parts of this plugin are ports of MAME's code, or were checked against it. That code is under the BSD-3-Clause license, and its authors are:; Nicola Salmoria, for the Mappy driver, its video and the Namco I/O chips.; Nicola Salmoria and Aaron Giles, for the Namco sound chip.; Nathan Woods, for the\u2026"
 }
