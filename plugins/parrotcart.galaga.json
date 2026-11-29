@@ -1,0 +1,82 @@
+{
+  "schema": 2,
+  "id": "parrotcart.galaga",
+  "name": "Galaga",
+  "version": "0.1.2",
+  "by": "Parrot Cart",
+  "description": "Emulator for the 1981 space arcade shooter",
+  "repo": "plasticbugs/parrot-plugin-galaga",
+  "repo_id": 1476889754,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/GALAGA",
+  "opens": [],
+  "uses": [
+    "usb-host"
+  ],
+  "tags": [
+    "arcade"
+  ],
+  "works_with": [
+    "gamepad"
+  ],
+  "icon": "10103854d6921000",
+  "file_icon": "0000000000000000",
+  "license": {
+    "spdx": "BSD-3-Clause",
+    "name": "BSD 3-Clause \"New\" or \"Revised\" License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-galaga/blob/v0.1.2/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-galaga/tree/v0.1.2",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-galaga/blob/v0.1.2/README.md",
+  "release": {
+    "tag": "v0.1.2",
+    "url": "https://github.com/plasticbugs/parrot-plugin-galaga/releases/tag/v0.1.2",
+    "published": "2026-11-29"
+  },
+  "download": {
+    "name": "GALAGA.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-galaga/releases/download/v0.1.2/GALAGA.CVP",
+    "size": 264432,
+    "sha256": "fc89dbfa3eeb6900dc7a56c04aa9011fc9493ddb277ae95bbdc36d0489039722"
+  },
+  "image": {
+    "size": 261888,
+    "sha256": "35be3a11f4aab35079d5f812ca0fecc61d9984b853a179f74ae3b77cc6cdc80d",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 2032,
+      "sha256": "1da2669f1c21a9edc3a3502af1fe65210bac89dcd72e97a95e3b1f6a449805d1",
+      "lines": 94
+    },
+    "web": {
+      "file": "README.md",
+      "size": 6239,
+      "sha256": "07358b8ad457e67af7ed4771854ddc17266be6bca5545cb70f59acad35d67990",
+      "url": "https://github.com/plasticbugs/parrot-plugin-galaga/blob/v0.1.2/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 1164,
+      "sha256": "42ed812c1e75b4bbac724ba572d952fce50f79ed7b91eb019ad3d4bb433be4f9"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.2",
+      "url": "https://github.com/plasticbugs/parrot-plugin-galaga/releases/tag/v0.1.2",
+      "published": "2026-11-29",
+      "version": "0.1.2",
+      "notes": "The first release.\n\n- Galaga from your own MAME 0.288 set, with `51xx.bin` and `54xx.bin`. Put `galaga.zip` in `/GALAGA` on the card and the plugin in `/PLUGINS/ARCADE`.\n- The board runs as MAME runs it: its three Z80s, its custom chips and its sound. One or two players can play, with the console's controllers or USB pads on a powered hub.\n- The play area is scaled to 3/4. The scores, credits and the ships in reserve are on the left at the arcade's size, and the stage badges are on the right.\n- The picture changes up to 30 times a second. If the console reads something wrong off the cart, the picture puts itself right within a few seconds.\n\nIt's made with MAME 0.288's Galaga driver and chips (BSD 3-Clause), the Parrot Cart plugin template and SDK (MIT), TinyUSB (MIT) and the Raspberry Pi Pico SDK (BSD 3-Clause). The README and THIRD-PARTY.md have the full credits. The plugin has no ROMs in it.\n\nSource: https://github.com/plasticbugs/parrot-plugin-galaga/tree/v0.1.2"
+    }
+  ],
+  "added": "2026-11-29",
+  "updated": "2026-11-29",
+  "submission": null,
+  "credits": "MAME 0.288, BSD 3-Clause: the Galaga driver (Nicola Salmoria), the 06XX and 51XX (Mike Harris, Aaron Giles), the 54XX (Aaron Giles), the starfield (Robert Hildinger), the sound circuit (Derrick Renaud, K.Wilkins), the MB88 (Ernesto Corvi), the WSG (Nicola Salmoria, Aaron Giles), the Z80 (Juergen Bu\u2026"
+}

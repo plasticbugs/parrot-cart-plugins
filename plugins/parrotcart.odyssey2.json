@@ -1,0 +1,90 @@
+{
+  "schema": 2,
+  "id": "parrotcart.odyssey2",
+  "name": "Odyssey 2",
+  "version": "0.1.0",
+  "by": "Parrot Cart",
+  "description": "Emulator for Odyssey 2 and Videopac games",
+  "repo": "plasticbugs/parrot-plugin-odyssey2",
+  "repo_id": 1476898924,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/ODYSSEY2",
+  "opens": [
+    ".bin"
+  ],
+  "uses": [
+    "usb-host"
+  ],
+  "tags": [
+    "consoles"
+  ],
+  "works_with": [
+    "gamepad",
+    "keyboard"
+  ],
+  "icon": "00eea2aea8ee0000",
+  "file_icon": "007cc6c6fefe5400",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/blob/v0.1.0/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/tree/v0.1.0",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/blob/v0.1.0/README.md",
+  "release": {
+    "tag": "v0.1.0",
+    "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/releases/tag/v0.1.0",
+    "published": "2026-11-29"
+  },
+  "download": {
+    "name": "ODYSSEY2.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/releases/download/v0.1.0/ODYSSEY2.CVP",
+    "size": 152295,
+    "sha256": "0e72b8d98028cb126d54846127c8c965c510fcb3328d1458e5ae9af6b05f45e1"
+  },
+  "image": {
+    "size": 147968,
+    "sha256": "5e22a9f8ee2159d60b861b1cac2b02fc4e66487d9131a6c6870a4061acb4eb82",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 3815,
+      "sha256": "2bb4fd35884e80754f4cd175221135b8871c8cec5d78286c2434240014f565bb",
+      "lines": 176
+    },
+    "web": {
+      "file": "README.md",
+      "size": 3762,
+      "sha256": "2fc9fd243cd1a25758e6315f0467788bd5f2b5e7cf9993009def584e21612210",
+      "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/blob/v0.1.0/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 1314,
+      "sha256": "edc50592b5c52acee244d7ecde071d28df5cfe5d2cc4740bcdb1b7497d9f38a9"
+    },
+    {
+      "file": "screenshot-2.png",
+      "size": 1304,
+      "sha256": "ec2c8736ebb2de5aa34d8ca1f1867e1bd4f15fecc4146ce0bf974b3a2383f66d"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.0",
+      "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/releases/tag/v0.1.0",
+      "published": "2026-11-29",
+      "version": "0.1.0",
+      "notes": "The first release.\n\n- Odyssey 2 and Videopac games as `.bin` files. Press A on one in the menu to play it.\n- It needs the Odyssey 2 BIOS, `o2rom.bin` (1K), in `/ODYSSEY2` on the card. MAME's `odyssey2.zip` and the French C52 BIOS work too.\n- The stick and fire buttons are the joystick, the keypad is the number keys and ENTER, and `*` puts the Odyssey 2's keyboard on the screen.\n- A USB keyboard and USB pads work on a powered hub.\n- Games that talk play without the speech, and Videopac+ (G7400) games don't run.\n\nIt's made with O2EM (Daniel Boris, Andre de la Rocha and Arlindo M. de Oliveira) and O2EM 2 (LABBE Corentin) under the Clarified Artistic License, as pico-pacPlus ports them to the RP2350. The 8244's sound follows MAME's i8244 (BSD 3-Clause). It also uses the Parrot Cart plugin template and SDK (MIT), TinyUSB (MIT) and the Raspberry Pi Pico SDK (BSD 3-Clause). The plugin's code is MIT. `vendor/o2em/VENDORED.md` lists the changes to O2EM, and the README and THIRD-PARTY.md have the full credits. The plugin has no BIOS or games in it.\n\nSource: https://github.com/plasticbugs/parrot-plugin-odyssey2/tree/v0.1.0"
+    }
+  ],
+  "added": "2026-11-29",
+  "updated": "2026-11-29",
+  "submission": null,
+  "credits": "O2EM, by Daniel Boris, Andre de la Rocha and Arlindo M. de Oliveira, and O2EM 2, by LABBE Corentin, Clarified Artistic License:; pico-pacPlus, the RP2350 port of O2EM 2 that this copy comes from (changes listed in vendor/o2em/VENDORED.md):; The 8244's sound follows MAME's i8244, by Wilbert Pol and\u2026"
+}

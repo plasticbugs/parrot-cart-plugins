@@ -1,0 +1,82 @@
+{
+  "schema": 2,
+  "id": "parrotcart.mario",
+  "name": "Mario Bros.",
+  "version": "0.1.0",
+  "by": "Parrot Cart",
+  "description": "Emulator for the 1983 two-player platform arcade game",
+  "repo": "plasticbugs/parrot-plugin-mario",
+  "repo_id": 1476906200,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/MARIO",
+  "opens": [],
+  "uses": [
+    "usb-host"
+  ],
+  "tags": [
+    "arcade"
+  ],
+  "works_with": [
+    "gamepad"
+  ],
+  "icon": "007e7e3c3c3c3c00",
+  "file_icon": "0000000000000000",
+  "license": {
+    "spdx": "BSD-3-Clause",
+    "name": "BSD 3-Clause \"New\" or \"Revised\" License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-mario/blob/v0.1.0/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-mario/tree/v0.1.0",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mario/blob/v0.1.0/README.md",
+  "release": {
+    "tag": "v0.1.0",
+    "url": "https://github.com/plasticbugs/parrot-plugin-mario/releases/tag/v0.1.0",
+    "published": "2026-11-29"
+  },
+  "download": {
+    "name": "MARIO.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-mario/releases/download/v0.1.0/MARIO.CVP",
+    "size": 275683,
+    "sha256": "55ea4d165dca557576d1b31c19202ef66f3e1a4f4144b7585763b9a0b7a282c5"
+  },
+  "image": {
+    "size": 272384,
+    "sha256": "37a0dc068d081830184a001f5300274d7a13923bbb423cabf4bd5b92236cd9f4",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 2787,
+      "sha256": "5c0b2f03176ee2a94b0d4e02d0ceb07b4b6f2f03258c44036d523b7b48eea87b",
+      "lines": 131
+    },
+    "web": {
+      "file": "README.md",
+      "size": 2758,
+      "sha256": "56087065fd7a87b499b01ceb0e58b27f054558e417d1705164c0f6667d733284",
+      "url": "https://github.com/plasticbugs/parrot-plugin-mario/blob/v0.1.0/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 1253,
+      "sha256": "c6656ecedfa424ba97021e0b7b7ded2281564065eab67157210dc82b665ae138"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.0",
+      "url": "https://github.com/plasticbugs/parrot-plugin-mario/releases/tag/v0.1.0",
+      "published": "2026-11-29",
+      "version": "0.1.0",
+      "notes": "The first release.\n\n- Mario Bros. runs as MAME 0.288 runs it, from MAME's `mario.zip` on the card. Put it in `/MARIO` and the plugin in `/PLUGINS/ARCADE`.\n- Two players can play at once, with the console's controllers or USB pads on a powered hub. Controller 2 is Luigi.\n- The picture is squeezed from 224 lines to 192, with the score line at full size. The sound board's sounds play through the console as samples.\n\nIt's made with MAME 0.288's Mario Bros. driver and chips (BSD 3-Clause), the Parrot Cart plugin template and SDK (MIT), TinyUSB (MIT) and the Raspberry Pi Pico SDK (BSD 3-Clause). The README and THIRD-PARTY.md have the full credits. The plugin has no ROMs in it.\n\nSource: https://github.com/plasticbugs/parrot-plugin-mario/tree/v0.1.0"
+    }
+  ],
+  "added": "2026-11-29",
+  "updated": "2026-11-29",
+  "submission": null,
+  "credits": "MAME 0.288, BSD-3-Clause: the Mario Bros. driver by Mirko Buffoni and Couriersud, its sound netlist by Couriersud, the Z80 by Juergen Buchmueller and Andrei I. Holub, the MCS-48 by Dan Boris, Mirko Buffoni, Aaron Giles and Couriersud, the Z80 DMA by Couriersud, and the scheduler by Aaron Giles.; Pa\u2026"
+}

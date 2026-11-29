@@ -1,0 +1,89 @@
+{
+  "schema": 2,
+  "id": "parrotcart.atari7800",
+  "name": "Atari 7800",
+  "version": "0.1.0",
+  "by": "Parrot Cart",
+  "description": "Emulator for the Atari 7800 home console",
+  "repo": "plasticbugs/parrot-plugin-atari7800",
+  "repo_id": 1476891863,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/A7800",
+  "opens": [
+    ".a78"
+  ],
+  "uses": [
+    "usb-host"
+  ],
+  "tags": [
+    "consoles"
+  ],
+  "works_with": [
+    "gamepad"
+  ],
+  "icon": "007edd8bdfe7c300",
+  "file_icon": "f88c86828282fe00",
+  "license": {
+    "spdx": "BSD-3-Clause",
+    "name": "BSD 3-Clause \"New\" or \"Revised\" License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-atari7800/blob/v0.1.0/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-atari7800/tree/v0.1.0",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-atari7800/blob/v0.1.0/README.md",
+  "release": {
+    "tag": "v0.1.0",
+    "url": "https://github.com/plasticbugs/parrot-plugin-atari7800/releases/tag/v0.1.0",
+    "published": "2026-11-29"
+  },
+  "download": {
+    "name": "A7800.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-atari7800/releases/download/v0.1.0/A7800.CVP",
+    "size": 221934,
+    "sha256": "1590a2b929f92a94f751b215e69367e3de94c3a28e030f2c8a7a14324f48559f"
+  },
+  "image": {
+    "size": 217856,
+    "sha256": "d3f04f026910391e7962b0b8c2fb978a7afbac92f443d944558cd414ba565ad0",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 3566,
+      "sha256": "081ff69e6ab37eef6e6630ae5be10e46cc0c4408cc5764ae77bed2b0105fb8e0",
+      "lines": 161
+    },
+    "web": {
+      "file": "README.md",
+      "size": 3485,
+      "sha256": "adc20d3b0c5457c2424774aa25f85617b1f40e463abacf0776ad916a4afe9c95",
+      "url": "https://github.com/plasticbugs/parrot-plugin-atari7800/blob/v0.1.0/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 674,
+      "sha256": "63da37ac2a27b47ce730e44d92fe762cf82375f8b02b18a7349bfcb7b38f4537"
+    },
+    {
+      "file": "screenshot-2.png",
+      "size": 523,
+      "sha256": "e1f05d02f9299d91a40d7a99f500238c6b633f3a457b05f49038809ae84795a9"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.0",
+      "url": "https://github.com/plasticbugs/parrot-plugin-atari7800/releases/tag/v0.1.0",
+      "published": "2026-11-29",
+      "version": "0.1.0",
+      "notes": "The first release.\n\n- Atari 7800 games as `.a78` files of up to 144 KB, anywhere on the card. Press A on one in the menu to play it.\n- You don't need the 7800 BIOS. With MAME's `7800.u7` in `/A7800`, games start through it as on a real 7800.\n- Play with the console's controllers or USB pads on a powered hub. Controller 2 or a second pad is player 2, or the second stick in a game that has one.\n- The picture is squeezed from 320 x 224 to 256 x 192 in the console's 15 colors, up to 30 times a second. The game runs at full speed.\n- The TIA's and the POKEY's voices play on the console's sound chip. Sampled speech doesn't play.\n- There's no XM module, High Score Cartridge, light gun, paddle or trackball. Carts with a POKEY at $0450 and Versaboard carts don't run.\n- It runs the cart at 200 MHz.\n\nIt's made with MAME 0.288's a7800 driver (BSD 3-Clause), MAME's a7800 software list (CC0), the Parrot Cart plugin template and SDK (MIT), TinyUSB (MIT) and the Raspberry Pi Pico SDK (BSD 3-Clause). The README and THIRD-PARTY.md have the full credits. The plugin has no BIOS or games in it.\n\nSource: https://github.com/plasticbugs/parrot-plugin-atari7800/tree/v0.1.0"
+    }
+  ],
+  "added": "2026-11-29",
+  "updated": "2026-11-29",
+  "submission": null,
+  "credits": "The Atari 7800 is MAME 0.288's a7800 driver in C, BSD 3-Clause: a7800.cpp and maria.cpp by Dan Boris, Fabio Priuli, Mike Saarna and Robert Tuccitto, the cart slot by Fabio Priuli, the 6502 by Olivier Galibert, the 6532 by Curt Coder, and parts of the POKEY by Brad Oliver, Eric Smith and Juergen Buc\u2026"
+}

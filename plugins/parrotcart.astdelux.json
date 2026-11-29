@@ -1,0 +1,82 @@
+{
+  "schema": 2,
+  "id": "parrotcart.astdelux",
+  "name": "Asteroids Deluxe",
+  "version": "0.1.1",
+  "by": "Parrot Cart",
+  "description": "Emulator for the 1980 vector-based asteroid arcade game",
+  "repo": "plasticbugs/parrot-plugin-astdelux",
+  "repo_id": 1476900728,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/ASTDELUX",
+  "opens": [],
+  "uses": [
+    "usb-host"
+  ],
+  "tags": [
+    "arcade"
+  ],
+  "works_with": [
+    "gamepad"
+  ],
+  "icon": "708c824282641900",
+  "file_icon": "0000000000000000",
+  "license": {
+    "spdx": "BSD-3-Clause",
+    "name": "BSD 3-Clause \"New\" or \"Revised\" License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/blob/v0.1.1/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-astdelux/tree/v0.1.1",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-astdelux/blob/v0.1.1/README.md",
+  "release": {
+    "tag": "v0.1.1",
+    "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/releases/tag/v0.1.1",
+    "published": "2026-11-29"
+  },
+  "download": {
+    "name": "ASTDELUX.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/releases/download/v0.1.1/ASTDELUX.CVP",
+    "size": 257956,
+    "sha256": "c3f249f8128f00bfce31534d70741f5b304cef14b91c9b4976ae8319ced7e286"
+  },
+  "image": {
+    "size": 254720,
+    "sha256": "7b71a42e64d9c0c7a99fddedd28250f759a93e7c21c1e8882b75119f5f6442f4",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 2724,
+      "sha256": "bb96892715895409282c9a59f72802c01765727fd6054d06b61a7a945cf8a6e2",
+      "lines": 123
+    },
+    "web": {
+      "file": "README.md",
+      "size": 4451,
+      "sha256": "dda38e0255bb99164be755f77e854c955cbcaa5cb2606f80dabdc1cfb63dc035",
+      "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/blob/v0.1.1/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 2103,
+      "sha256": "1a35805e2ce6c9f502086bf2cac49ca8a003d8dee5f600856324c8380c0cf7a2"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/releases/tag/v0.1.1",
+      "published": "2026-11-29",
+      "version": "0.1.1",
+      "notes": "The first release.\n\n- Asteroids Deluxe from your own MAME set. Put `astdelux.zip` (rev 3) in `/ASTDELUX` on the card and the plugin in `/PLUGINS/ARCADE`.\n- It runs the arcade game's program with its sound, and draws the vector picture on the TV in cyan.\n- One or two players take turns, with the console's controllers or USB pads on a powered hub.\n- The high scores are kept on the card, in the same file MAME uses.\n- It runs the cart at 200 MHz.\n\nIt's made with MAME 0.288's Asteroids Deluxe driver and chips (BSD 3-Clause), the Parrot Cart plugin template and SDK (MIT), TinyUSB (MIT) and the Raspberry Pi Pico SDK (BSD 3-Clause). The README and THIRD-PARTY.md have the full credits. The plugin has no ROMs in it.\n\nSource: https://github.com/plasticbugs/parrot-plugin-astdelux/tree/v0.1.1"
+    }
+  ],
+  "added": "2026-11-29",
+  "updated": "2026-11-29",
+  "submission": null,
+  "credits": "Asteroids Deluxe's machine, from MAME 0.288's asteroid.cpp (Brad Oliver, Bernd Wiebelt, Allard van der Bas), its sound from asteroida.cpp (K.Wilkins) and its EAROM from er2055.cpp (Aaron Giles), BSD 3-Clause:; The 6502 (Olivier Galibert), POKEY (Brad Oliver, Eric Smith, Juergen Buchmueller), vector\u2026"
+}

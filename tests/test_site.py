@@ -317,7 +317,9 @@ class Browse(unittest.TestCase):
         self.assertTrue(fold.startswith(' class="facet__fold" data-fold><summary>'))      # no "open"
         self.assertIn(f'<span class="facet__more">File types ({len(opens) - 1})</span>', fold)
         self.assertIn('data-ticked="{count} ticked"', self.page)
-        self.assertIn('<span class="facet__name">MIDI out to a computer</span><span class="facet__n">1</span>', self.page)
+        n_midi_out = sum("midi-out" in e.get("works_with", []) for e in self.entries)
+        self.assertIn(f'<span class="facet__name">MIDI out to a computer</span><span class="facet__n">{n_midi_out}</span>',
+                      self.page)
         # the words the script puts on the page keep their placeholders
         self.assertIn('data-count-page="{first} to {last} of {count} plugins"', self.page)
         self.assertIn('data-list="Plugins, page {page} of {pages}"', self.page)

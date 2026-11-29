@@ -1,0 +1,96 @@
+{
+  "schema": 2,
+  "id": "parrotcart.psgtracker",
+  "name": "PSG Tracker",
+  "version": "0.1.1",
+  "by": "Parrot Cart",
+  "description": "Step sequencer for the console's sound chip",
+  "repo": "plasticbugs/parrot-plugin-psgtracker",
+  "repo_id": 1476908465,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/PSGTRACK",
+  "opens": [],
+  "uses": [
+    "usb-host",
+    "usb-device"
+  ],
+  "tags": [
+    "music"
+  ],
+  "works_with": [
+    "gamepad",
+    "keyboard",
+    "midi-in",
+    "midi-out"
+  ],
+  "icon": "003c6e7e7a323000",
+  "file_icon": "0000000000000000",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/blob/v0.1.1/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/tree/v0.1.1",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/blob/v0.1.1/README.md",
+  "release": {
+    "tag": "v0.1.1",
+    "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/releases/tag/v0.1.1",
+    "published": "2026-11-29"
+  },
+  "download": {
+    "name": "PSGTRACK.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/releases/download/v0.1.1/PSGTRACK.CVP",
+    "size": 178913,
+    "sha256": "131912857550d1298394b74bca7c58ebd88a32e2fa4ff012148a50ea0b92af41"
+  },
+  "image": {
+    "size": 168448,
+    "sha256": "51a55177bb38ed20f98eee9667bcd6176d53484effbcab19945f9acc98838dbb",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 9953,
+      "sha256": "16926b688569d131f4a9ff2aa441e83ab338e8fb70fb3464d25fd6470b902c6f",
+      "lines": 451
+    },
+    "web": {
+      "file": "README.md",
+      "size": 9642,
+      "sha256": "a64a147d09cee303afa408415f5aea2a33ce3f977b9d8ff0fa4dd106832bb6e7",
+      "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/blob/v0.1.1/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 2119,
+      "sha256": "ed96762ea945ac3c0e0fa5c954e1796601b2e5cce522de72215727f6b6486afa"
+    },
+    {
+      "file": "screenshot-2.png",
+      "size": 2213,
+      "sha256": "eb05c6b8d7116785a682b5339288783b9b9db7d8344a1aa5dd06f23b0b169d6d"
+    },
+    {
+      "file": "screenshot-3.png",
+      "size": 2193,
+      "sha256": "52cefa797936dd8ea9eff5e17a64b009787dee5d583beaefaebcad93cbf5e0da"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/releases/tag/v0.1.1",
+      "published": "2026-11-29",
+      "version": "0.1.1",
+      "notes": "The first release.\n\n- 16 sounds made on the console's sound chip: 8 drums and 8 melodic sounds, each with two settings\n- 16 patterns of 16 steps, with settings, a note and an effect for each step, and a chain of up to 64 patterns\n- 16 effects to hold while it plays, and to write into the pattern\n- Tempo presets, fine tempo and swing\n- 16 projects on the card, each saved separately\n- Two songs to start from, Feather Run in slot 2 and Parrot Bop in slot 3, and a beat in slot 1\n- On a computer's USB port it's a MIDI device that sends clock and notes and can follow the computer's clock. On a powered hub it takes a keyboard, game pads and a MIDI keyboard.\n\nThe plugin makes every sound from the chip's tones and noise, with no samples. It's made with the Parrot Cart plugin template and SDK (MIT), TinyUSB (MIT) and the Raspberry Pi Pico SDK (BSD 3-Clause). The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-psgtracker/tree/v0.1.1"
+    }
+  ],
+  "added": "2026-11-29",
+  "updated": "2026-11-29",
+  "submission": null,
+  "credits": "Every sound is made by this plugin's own code, from the chip's tones and noise. There are no samples. The screen art and the icon are its own too.; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by Ha Thach and contributors, MIT:; Raspberry Pi Pico SDK, BSD 3-C\u2026"
+}

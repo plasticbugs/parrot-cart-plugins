@@ -1,0 +1,123 @@
+ASTEROIDS DELUXE
+
+Atari's Asteroids Deluxe
+(1980) on the ColecoVision. It
+runs the arcade game's own
+program from your MAME set,
+with its sound, and draws its
+vector picture on the TV in
+cyan, like the arcade's
+screen.
+
+CONTROLS
+
+- Stick left and right: turn
+- Stick up, or the right fire
+  button: thrust
+- Left fire button: fire
+- Stick down, or 0 on the
+  keypad: shield
+- * or #: coin
+- 1 or 2: start a game for one
+  or two players
+- RESET, or both fire buttons
+  and * held for 2 seconds:
+  back to the cart's menu
+
+Two players take turns, as on
+the arcade machine.
+
+A USB game pad works too: the
+d-pad or left stick turns,
+thrusts (up) and shields
+(down), B fires, A thrusts, X,
+Y and the shoulder buttons
+shield, - is a coin and +
+starts a game. Two pads can be
+plugged in at once, so each
+player can have one. Pads need
+a powered USB hub between them
+and the cart.
+
+WHAT IT NEEDS
+
+- MAME's astdelux.zip
+  (Asteroids Deluxe, rev 3).
+  Put it in /ASTDELUX on the
+  card, as it is. The ROM
+  files can also go in
+  /ASTDELUX unzipped. If any
+  are missing, the plugin says
+  which.
+- The high scores are kept in
+  /ASTDELUX/EAROM. It's the
+  same file as MAME's
+  nvram/astdelux/earom, so you
+  can copy it between the two.
+- The DIP switches are MAME's
+  defaults: English, lives
+  2-4, 1 coin 1 credit, easy,
+  a bonus ship at 10000.
+
+NEXT TO THE ARCADE
+
+- The picture is 240 by 181
+  pixels in one colour, so the
+  lines are stepped, and the
+  dim and bright lines look
+  the same.
+- The small text (the high
+  score at the top, BONUS AT
+  and the copyright) is drawn
+  twice its size, so it can be
+  read on a TV.
+- The shots are 2 by 2 pixels.
+
+CREDITS
+
+- Asteroids Deluxe's machine,
+  from MAME 0.288's
+  asteroid.cpp (Brad Oliver,
+  Bernd Wiebelt, Allard van
+  der Bas), its sound from
+  asteroid_a.cpp (K.Wilkins)
+  and its EAROM from
+  er2055.cpp (Aaron Giles),
+  BSD 3-Clause:
+  https://github.com/mamedev/m
+  ame
+- The 6502 (Olivier Galibert),
+  POKEY (Brad Oliver, Eric
+  Smith, Juergen Buchmueller),
+  vector generator (Mathis
+  Rosenhauer), discrete sound
+  (K.Wilkins, Couriersud,
+  Derrick Renaud, Frank
+  Palazzolo) and scheduler
+  (Aaron Giles), from MAME
+  0.288, BSD 3-Clause:
+  https://github.com/mamedev/m
+  ame
+- Parrot Cart plugin template
+  and SDK, by the Parrot Cart
+  contributors, MIT:
+  https://github.com/plasticbu
+  gs/parrot-plugin-template
+- TinyUSB, by Ha Thach and
+  contributors, MIT:
+  https://github.com/hathach/t
+  inyusb
+- Raspberry Pi Pico SDK, BSD
+  3-Clause:
+  https://github.com/raspberry
+  pi/pico-sdk
+
+Asteroids Deluxe is Atari's.
+This plugin has none of its
+ROMs: you need your own.
+
+LICENSE
+
+BSD 3-Clause. Source:
+https://github.com/plasticbugs
+/parrot-plugin-astdelux

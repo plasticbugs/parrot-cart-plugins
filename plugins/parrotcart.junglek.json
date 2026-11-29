@@ -1,0 +1,82 @@
+{
+  "schema": 2,
+  "id": "parrotcart.junglek",
+  "name": "Jungle King",
+  "version": "0.1.1",
+  "by": "Parrot Cart",
+  "description": "Emulator for the 1982 vine-swinging arcade game",
+  "repo": "plasticbugs/parrot-plugin-junglek",
+  "repo_id": 1476904631,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/JUNGLEK",
+  "opens": [],
+  "uses": [
+    "usb-host"
+  ],
+  "tags": [
+    "arcade"
+  ],
+  "works_with": [
+    "gamepad"
+  ],
+  "icon": "006cd69218183c00",
+  "file_icon": "0000000000000000",
+  "license": {
+    "spdx": "BSD-3-Clause",
+    "name": "BSD 3-Clause \"New\" or \"Revised\" License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-junglek/blob/v0.1.1/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-junglek/tree/v0.1.1",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-junglek/blob/v0.1.1/README.md",
+  "release": {
+    "tag": "v0.1.1",
+    "url": "https://github.com/plasticbugs/parrot-plugin-junglek/releases/tag/v0.1.1",
+    "published": "2026-11-29"
+  },
+  "download": {
+    "name": "JUNGLEK.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-junglek/releases/download/v0.1.1/JUNGLEK.CVP",
+    "size": 247476,
+    "sha256": "541782ce7d51ede8dfda4a7639f47a8b45c402c2a90425515eb872cd9930a567"
+  },
+  "image": {
+    "size": 243200,
+    "sha256": "b7a90f385ae762d40b514e84e3cde2e176f9f9482b5f820acd2f9ef4d1e38cd1",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 3764,
+      "sha256": "85d0cd8dfd9305801320af77ca519be6c7d6a5daf096b8552f38ff1f67bd7b9c",
+      "lines": 170
+    },
+    "web": {
+      "file": "README.md",
+      "size": 3713,
+      "sha256": "f9a37b8f37a7eaae71307079e5abf40af3bbdcf2c19894c568023c36d7ab729a",
+      "url": "https://github.com/plasticbugs/parrot-plugin-junglek/blob/v0.1.1/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 914,
+      "sha256": "a12ed9fdbbc5f486d829226e2656ff73f8aae14f53b8a9d379a816755d1c6837"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-junglek/releases/tag/v0.1.1",
+      "published": "2026-11-29",
+      "version": "0.1.1",
+      "notes": "The first release.\n\n- Jungle King from your own MAME 0.288 set. Put `junglek.zip` in `/JUNGLEK` on the card and the plugin in `/PLUGINS/ARCADE`.\n- The board runs on the cart with its sound and picture as MAME has them. One or two players take turns, with the console's controller or a USB pad on a powered hub.\n- The stick moves, either fire button jumps, `*` or `#` puts in a coin, and 1 or 2 starts.\n- The picture is squeezed from 224 lines to 192 and redrawn about 12 times a second, while the game and its sound run at full speed.\n\nIt's made with MAME 0.288's Taito SJ driver and chips (BSD 3-Clause), the Parrot Cart plugin template and SDK (MIT), TinyUSB (MIT) and the Raspberry Pi Pico SDK (BSD 3-Clause). The README and THIRD-PARTY.md have the full credits. The plugin has no ROMs in it.\n\nSource: https://github.com/plasticbugs/parrot-plugin-junglek/tree/v0.1.1"
+    }
+  ],
+  "added": "2026-11-29",
+  "updated": "2026-11-29",
+  "submission": null,
+  "credits": "MAME 0.288's Taito SJ driver (taitosj.cpp, taitosjm.cpp, taitosjv.cpp), by Nicola Salmoria, BSD 3-Clause:; MAME 0.288's Z80, by Juergen Buchmueller and Andrei I. Holub, BSD 3-Clause, as the kit's lib/z80:; MAME 0.288's AY-3-8910, by Couriersud, BSD 3-Clause, as the kit's lib/ay8910:; MAME 0.288's s\u2026"
+}

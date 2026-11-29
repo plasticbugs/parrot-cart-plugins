@@ -1,0 +1,102 @@
+MR. DO'S CASTLE
+
+Universal's 1983 arcade game,
+played from your own MAME ROM
+set.
+
+CONTROLS
+
+- Stick or d-pad: move. The
+  stick has four ways, as on
+  the arcade's.
+- Either fire button: the
+  hammer (any face button on a
+  USB pad)
+- Keypad * or #: a coin (the
+  pad's minus button)
+- Keypad 1: start a one-player
+  game (the pad's plus button)
+- Keypad 2: start a two-player
+  game
+- Either controller plays. In
+  a two-player game the
+  players take turns, as on
+  the upright cabinet.
+- RESET, or both fire buttons
+  and * held for 2 seconds:
+  back to the cart's menu
+
+WHAT IT NEEDS
+
+- The docastle set from MAME
+  0.288 (Mr. Do's Castle, set
+  1), as docastle.zip or its
+  11 files, in /DOCASTLE on
+  the card. The screen says
+  which file is missing.
+- The plugin goes in
+  /PLUGINS/ARCADE with the
+  other arcade games.
+- It runs the cart at 200 MHz.
+- For a USB game pad, a
+  powered USB hub between it
+  and the cart.
+
+THE PICTURE
+
+The arcade's screen stands up,
+so the play field sits on the
+left at its full width,
+squeezed a little to fit the
+TV's height. The scores,
+EXTRA, lives and scene number
+are in a column on the right
+at their own size. The top of
+the sky above the castle isn't
+shown.
+
+Mr. Do and the monsters are
+the console's sprites, so
+their colours don't run into
+the walls. The console shows
+four sprites on a line, so
+when more share a floor, the
+extra ones are drawn into the
+picture.
+
+CREDITS
+
+- MAME 0.288: the docastle
+  driver (Brad Oliver, Nicola
+  Salmoria and others), the
+  HD6845S, the SN76489A, the
+  TMS1025, the input merger,
+  the screen's timing, the Z80
+  (Juergen Buchmueller, Andrei
+  I. Holub) and the scheduler
+  (Aaron Giles), BSD 3-Clause:
+  https://github.com/mamedev/m
+  ame
+- Parrot Cart plugin template
+  and SDK, by the Parrot Cart
+  contributors, MIT:
+  https://github.com/plasticbu
+  gs/parrot-plugin-template
+- TinyUSB, by Ha Thach and
+  contributors, MIT:
+  https://github.com/hathach/t
+  inyusb
+- Raspberry Pi Pico SDK, BSD
+  3-Clause:
+  https://github.com/raspberry
+  pi/pico-sdk
+
+LICENSE
+
+BSD 3-Clause. See LICENSE, and
+THIRD-PARTY.md for the parts
+from other projects.
+
+Source:
+https://github.com/plasticbugs
+/parrot-plugin-docastle

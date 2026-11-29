@@ -1,0 +1,82 @@
+{
+  "schema": 2,
+  "id": "parrotcart.popeye",
+  "name": "Popeye",
+  "version": "0.1.1",
+  "by": "Parrot Cart",
+  "description": "Emulator for the 1982 heart-catching arcade game",
+  "repo": "plasticbugs/parrot-plugin-popeye",
+  "repo_id": 1476902735,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/POPEYE",
+  "opens": [],
+  "uses": [
+    "usb-host"
+  ],
+  "tags": [
+    "arcade"
+  ],
+  "works_with": [
+    "gamepad"
+  ],
+  "icon": "007edd8bdfe7c300",
+  "file_icon": "0000000000000000",
+  "license": {
+    "spdx": "BSD-3-Clause",
+    "name": "BSD 3-Clause \"New\" or \"Revised\" License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-popeye/blob/v0.1.1/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-popeye/tree/v0.1.1",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-popeye/blob/v0.1.1/README.md",
+  "release": {
+    "tag": "v0.1.1",
+    "url": "https://github.com/plasticbugs/parrot-plugin-popeye/releases/tag/v0.1.1",
+    "published": "2026-11-29"
+  },
+  "download": {
+    "name": "POPEYE.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-popeye/releases/download/v0.1.1/POPEYE.CVP",
+    "size": 250271,
+    "sha256": "4a2638282e4607dd05a12f69de417a2dbc58c4ac977064fca78a4860b0d17ad0"
+  },
+  "image": {
+    "size": 246016,
+    "sha256": "c9503b726669b77528588bbb9bb2b70be172b031bb5be43e08c009a71ad4d6ff",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 3743,
+      "sha256": "aaa09fde36c6c0b65b3f26bbe017384e76684cf1e158346eb771b129ec6933d9",
+      "lines": 175
+    },
+    "web": {
+      "file": "README.md",
+      "size": 3760,
+      "sha256": "eb94be229abe58c856d6b5d352dc94e8ce0d6e839f130b54c016813eda3df69e",
+      "url": "https://github.com/plasticbugs/parrot-plugin-popeye/blob/v0.1.1/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 1280,
+      "sha256": "b0de40bdeef7c244cbf29f27d064d0a904f1363637c7be4162a52f0884ad49d7"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-popeye/releases/tag/v0.1.1",
+      "published": "2026-11-29",
+      "version": "0.1.1",
+      "notes": "The first release.\n\n- Popeye from your own MAME 0.288 set. Put `popeye.zip` in `/POPEYE` on the card and the plugin in `/PLUGINS/ARCADE`.\n- It runs the arcade board's program, so it plays like the arcade. One or two players take turns, with the console's controller or a USB pad on a powered hub.\n- The picture is the board's at half size. The score line keeps its size, and the rest is squeezed a little to fit the TV's 192 lines.\n- The sound is the board's AY-3-8910, played through the console as samples.\n\nIt's made with MAME 0.288's Popeye driver and chips (BSD 3-Clause), the Parrot Cart plugin template and SDK (MIT), TinyUSB (MIT) and the Raspberry Pi Pico SDK (BSD 3-Clause). The README and THIRD-PARTY.md have the full credits. The plugin has no ROMs in it.\n\nSource: https://github.com/plasticbugs/parrot-plugin-popeye/tree/v0.1.1"
+    }
+  ],
+  "added": "2026-11-29",
+  "updated": "2026-11-29",
+  "submission": null,
+  "credits": "MAME 0.288's Popeye driver (popeye.cpp, nlpopeye.cpp), by smf, Nicola Salmoria and Couriersud, BSD 3-Clause:; MAME 0.288's Z80 (Juergen Buchmueller, Andrei I. Holub), scheduler (Aaron Giles) and AY-3-8910 (Couriersud), in C in the plugin kit's lib/, BSD 3-Clause:; Parrot Cart plugin template and SD\u2026"
+}
