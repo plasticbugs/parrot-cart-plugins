@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.digdug",
   "name": "Dig Dug",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 tunnel-digging arcade game",
   "repo": "plasticbugs/parrot-plugin-digdug",
@@ -25,20 +25,20 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-digdug/blob/v0.1.0/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-digdug/blob/v0.1.1/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-digdug/tree/v0.1.0",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-digdug/blob/v0.1.0/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-digdug/tree/v0.1.1",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-digdug/blob/v0.1.1/README.md",
   "release": {
-    "tag": "v0.1.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-digdug/releases/tag/v0.1.0",
+    "tag": "v0.1.1",
+    "url": "https://github.com/plasticbugs/parrot-plugin-digdug/releases/tag/v0.1.1",
     "published": "2026-11-29"
   },
   "download": {
     "name": "DIGDUG.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-digdug/releases/download/v0.1.0/DIGDUG.CVP",
-    "size": 267281,
-    "sha256": "a6644ab7c8bc68846c2a46c2c9178ff5e3441db938b68d2e31027f3da49931c0"
+    "url": "https://github.com/plasticbugs/parrot-plugin-digdug/releases/download/v0.1.1/DIGDUG.CVP",
+    "size": 267336,
+    "sha256": "7d45dfd7e92b58edc5b88501e5a1b09ba36fee912c9632abc98b194daaa8d50c"
   },
   "image": {
     "size": 264704,
@@ -48,15 +48,15 @@
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2065,
-      "sha256": "43550eff3533f2acb58a351484046d2236c241a5846f554314acad574a325f31",
-      "lines": 98
+      "size": 2120,
+      "sha256": "df51ef5ebf98fb6d4734242b22339cac7c8b9204b4e9951703753b4487940550",
+      "lines": 100
     },
     "web": {
       "file": "README.md",
-      "size": 4713,
-      "sha256": "851782610aea809060b64c5feb91ee0e6a0fa08aa9697d790971d3d8bc125cd5",
-      "url": "https://github.com/plasticbugs/parrot-plugin-digdug/blob/v0.1.0/README.md"
+      "size": 4756,
+      "sha256": "b3be895e8f8b35a9d1c4635cade9711a5b3e9c2cd791a667a72d99760755ea9e",
+      "url": "https://github.com/plasticbugs/parrot-plugin-digdug/blob/v0.1.1/README.md"
     }
   },
   "screenshots": [
@@ -67,6 +67,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-digdug/releases/tag/v0.1.1",
+      "published": "2026-11-29",
+      "version": "0.1.1",
+      "notes": "Only the README inside the plugin changed: the line about the game's trademark.\n\nSource: https://github.com/plasticbugs/parrot-plugin-digdug/tree/v0.1.1"
+    },
     {
       "tag": "v0.1.0",
       "url": "https://github.com/plasticbugs/parrot-plugin-digdug/releases/tag/v0.1.0",

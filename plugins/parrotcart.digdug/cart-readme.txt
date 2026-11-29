@@ -87,9 +87,11 @@ CREDITS
   https://github.com/raspberry
   pi/pico-sdk
 
-Dig Dug is Namco's game. The
-plugin has none of its ROMs
-and needs your own.
+Dig Dug is a trademark of its
+owner. This plugin isn't made
+or approved by them. It has
+none of the game's ROMs and
+needs your own.
 
 LICENSE
 

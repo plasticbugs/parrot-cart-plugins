@@ -111,8 +111,10 @@ CREDITS
   https://github.com/raspberry
   pi/pico-sdk
 
-Jungle King is Taito's. The
-plugin has none of its ROMs
+Jungle King is a trademark of
+its owner. This plugin isn't
+made or approved by them. It
+has none of the game's ROMs
 and reads yours from the card.
 
 Source:

@@ -80,10 +80,11 @@ CREDITS
   pi/pico-sdk
 
 Mario Bros. is a trademark of
-Nintendo. This plugin has none
-of the game's code or pictures
-in it. They come from your own
-ROM set.
+its owner. This plugin isn't
+made or approved by them. It
+has none of the game's code or
+pictures in it. They come from
+your own ROM set.
 
 LICENSE
 

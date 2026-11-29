@@ -37,7 +37,7 @@ WHAT IT NEEDS
 - The plugin goes in
   /PLUGINS/ARCADE with the
   other arcade games.
-- It runs the cart at 200 MHz.
+- It runs the cart at 150 MHz.
 - For a USB game pad, a
   powered USB hub between it
   and the cart.
@@ -90,6 +90,13 @@ CREDITS
   3-Clause:
   https://github.com/raspberry
   pi/pico-sdk
+
+Mr. Do's Castle is a trademark
+of its owner. This plugin
+isn't made or approved by
+them. It has none of the
+game's ROMs and needs your
+own.
 
 LICENSE
 

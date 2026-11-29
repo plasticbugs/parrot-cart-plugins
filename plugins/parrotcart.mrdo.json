@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.mrdo",
   "name": "Mr. Do!",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 digging arcade game",
   "repo": "plasticbugs/parrot-plugin-mrdo",
@@ -25,20 +25,20 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/blob/v0.1.2/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/blob/v0.1.3/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-mrdo/tree/v0.1.2",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mrdo/blob/v0.1.2/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-mrdo/tree/v0.1.3",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mrdo/blob/v0.1.3/README.md",
   "release": {
-    "tag": "v0.1.2",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/releases/tag/v0.1.2",
-    "published": "2026-11-28"
+    "tag": "v0.1.3",
+    "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/releases/tag/v0.1.3",
+    "published": "2026-11-29"
   },
   "download": {
     "name": "MRDO.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/releases/download/v0.1.2/MRDO.CVP",
-    "size": 240789,
-    "sha256": "baab85ed97efaaa7933d5afea2814df15da9433aee19dceef2a6642d9880e7e8"
+    "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/releases/download/v0.1.3/MRDO.CVP",
+    "size": 240824,
+    "sha256": "bdddb72eafe541854212097f036564a48bb558cd6b817637074668e875df21a2"
   },
   "image": {
     "size": 237312,
@@ -48,22 +48,22 @@
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2965,
-      "sha256": "a06ef1c439f7984de816438fd4b6386a931b1183dfc7772238652ae33e053974",
-      "lines": 141
+      "size": 3000,
+      "sha256": "6c4d64ad1b89ffdc1add512620c310d40c72e530571fd983c5a0615ad6983a9a",
+      "lines": 142
     },
     "web": {
       "file": "README.md",
-      "size": 3892,
-      "sha256": "28ebb550f55bc4606e325b8d8ccfc1c79d54d1cdf7518bf5305c9024be9c2f10",
-      "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/blob/v0.1.2/README.md"
+      "size": 3888,
+      "sha256": "777810d3e28865716d8c29e57df8d33c4b0bc8e8a596e0f7770c152b48edf065",
+      "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/blob/v0.1.3/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1228,
-      "sha256": "e84592a58a24af72ba33b49ecf935a558b396db2685acb6a9ebeae0743622e63"
+      "size": 1230,
+      "sha256": "931502f453cac18580f3e991a774821fc8ef004d1edeb9716483d98fd5ecb614"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.3",
+      "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/releases/tag/v0.1.3",
+      "published": "2026-11-29",
+      "version": "0.1.3",
+      "notes": "Only the README inside the plugin changed: the line about the game's trademark.\n\nSource: https://github.com/plasticbugs/parrot-plugin-mrdo/tree/v0.1.3"
+    },
     {
       "tag": "v0.1.2",
       "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/releases/tag/v0.1.2",
@@ -95,7 +102,7 @@
     }
   ],
   "added": "2026-11-22",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "submission": null,
   "credits": "The arcade emulation is a port of MAME 0.288's code, under the BSD-3-Clause license. Its authors are:; Nicola Salmoria, for the Mr. Do! driver and the SN76496 sound chip.; Juergen Buchmueller and Andrei I. Holub, for the Z80 CPU.; Aaron Giles, for MAME's scheduler, screen and tilemaps. You can find\u2026"
 }

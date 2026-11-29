@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.docastle",
   "name": "Mr. Do's Castle",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "by": "Parrot Cart",
   "description": "Emulator for the 1983 hammer-swinging castle arcade game",
   "repo": "plasticbugs/parrot-plugin-docastle",
@@ -25,38 +25,38 @@
   "license": {
     "spdx": null,
     "name": "See the LICENSE file",
-    "url": "https://github.com/plasticbugs/parrot-plugin-docastle/blob/v0.1.4/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-docastle/blob/v0.1.5/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-docastle/tree/v0.1.4",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-docastle/blob/v0.1.4/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-docastle/tree/v0.1.5",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-docastle/blob/v0.1.5/README.md",
   "release": {
-    "tag": "v0.1.4",
-    "url": "https://github.com/plasticbugs/parrot-plugin-docastle/releases/tag/v0.1.4",
+    "tag": "v0.1.5",
+    "url": "https://github.com/plasticbugs/parrot-plugin-docastle/releases/tag/v0.1.5",
     "published": "2026-11-29"
   },
   "download": {
     "name": "DOCASTLE.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-docastle/releases/download/v0.1.4/DOCASTLE.CVP",
-    "size": 262551,
-    "sha256": "2d4defbaf872af3bc3cba95c0311e2fae4a381a92f125a346aaf843061f0c215"
+    "url": "https://github.com/plasticbugs/parrot-plugin-docastle/releases/download/v0.1.5/DOCASTLE.CVP",
+    "size": 261668,
+    "sha256": "5b35c6e7730614810ab9b86a0427927dfb8b4ca4c0de1bcc37dd825bcb8b9c0b"
   },
   "image": {
-    "size": 259840,
-    "sha256": "3f8f731f96e6d9df8301615d7a1f3d8496ee8398fc62430f77f72da72895ae86",
+    "size": 258816,
+    "sha256": "2a62c0bb7746a39cc802cf0aea3e3cb7eb3e3c070a33a463ea0d0104e76b85fe",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2199,
-      "sha256": "40deb5dbdcee04e47bd517aabcdd8546b02bc93707a3232f2b414d869e248590",
-      "lines": 102
+      "size": 2340,
+      "sha256": "1ba4d8c70a5cb810385ad085caae6bd077c68c7c2a44ccff960a43e16a6b795e",
+      "lines": 109
     },
     "web": {
       "file": "README.md",
-      "size": 5472,
-      "sha256": "7c1df9af1cae5bf710ee4a2c18158cca99418fa7da56c8dfd21024285edcb87d",
-      "url": "https://github.com/plasticbugs/parrot-plugin-docastle/blob/v0.1.4/README.md"
+      "size": 5605,
+      "sha256": "cef5838adb0590889d6a25b60e73baa96586d48dc880117d924e287562f03f6e",
+      "url": "https://github.com/plasticbugs/parrot-plugin-docastle/blob/v0.1.5/README.md"
     }
   },
   "screenshots": [
@@ -67,6 +67,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.5",
+      "url": "https://github.com/plasticbugs/parrot-plugin-docastle/releases/tag/v0.1.5",
+      "published": "2026-11-29",
+      "version": "0.1.5",
+      "notes": "Mr. Do's Castle now runs the cart at 150 MHz, not 200. That keeps the picture steadier on a console without the Super Game Module.\n\n- Mr. Do's Castle from your own MAME 0.288 set. Put `docastle.zip` in `/DOCASTLE` on the card and the plugin in `/PLUGINS/ARCADE`.\n- The board runs as MAME runs it, with its four sound chips. One or two players take turns, with the console's controllers or a USB pad on a powered hub.\n- The play field is on the left at the arcade's full width, squeezed a little to fit the TV. The scores, EXTRA, lives and scene number are in a column on the right.\n- Mr. Do and the monsters are the console's sprites. When more than four share a line, the rest are drawn into the picture.\n- The picture changes up to 60 times a second, and fewer in busy play.\n\nIt's made with MAME 0.288's docastle driver and chips (BSD 3-Clause), the Parrot Cart plugin template and SDK (MIT), TinyUSB (MIT) and the Raspberry Pi Pico SDK (BSD 3-Clause). The README and THIRD-PARTY.md have the full credits. The plugin has no ROMs in it.\n\nSource: https://github.com/plasticbugs/parrot-plugin-docastle/tree/v0.1.5"
+    },
     {
       "tag": "v0.1.4",
       "url": "https://github.com/plasticbugs/parrot-plugin-docastle/releases/tag/v0.1.4",

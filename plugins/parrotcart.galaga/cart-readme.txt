@@ -82,10 +82,12 @@ CREDITS
   https://github.com/raspberry
   pi/pico-sdk
 
-Galaga is Namco's. This plugin
-has no part of the game in it:
-it runs the ROMs you put on
-the card.
+Galaga is a trademark of its
+owner. This plugin isn't made
+or approved by them. It has no
+part of the game in it, and
+runs the ROMs you put on the
+card.
 
 LICENSE
 
