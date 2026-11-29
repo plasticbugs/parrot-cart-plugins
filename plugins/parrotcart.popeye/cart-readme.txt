@@ -68,10 +68,10 @@ CREDITS
   https://github.com/raspberry
   pi/pico-sdk
 
-Popeye is a trademark of King
-Features Syndicate. The game
-is Nintendo's. No ROMs come
-with this plugin.
+Popeye is a trademark of its
+owner. This plugin isn't made
+or approved by them. No ROMs
+come with this plugin.
 
 Source:
 https://github.com/plasticbugs

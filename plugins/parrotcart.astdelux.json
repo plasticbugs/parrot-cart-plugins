@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.astdelux",
   "name": "Asteroids Deluxe",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "by": "Parrot Cart",
   "description": "Emulator for the 1980 vector-based asteroid arcade game",
   "repo": "plasticbugs/parrot-plugin-astdelux",
@@ -25,20 +25,20 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/blob/v0.1.1/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/blob/v0.1.2/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-astdelux/tree/v0.1.1",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-astdelux/blob/v0.1.1/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-astdelux/tree/v0.1.2",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-astdelux/blob/v0.1.2/README.md",
   "release": {
-    "tag": "v0.1.1",
-    "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/releases/tag/v0.1.1",
+    "tag": "v0.1.2",
+    "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/releases/tag/v0.1.2",
     "published": "2026-11-29"
   },
   "download": {
     "name": "ASTDELUX.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/releases/download/v0.1.1/ASTDELUX.CVP",
-    "size": 257956,
-    "sha256": "c3f249f8128f00bfce31534d70741f5b304cef14b91c9b4976ae8319ced7e286"
+    "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/releases/download/v0.1.2/ASTDELUX.CVP",
+    "size": 258018,
+    "sha256": "a0226421ac3da90e32e01bab78d5ea15daaaedec272bd35c45b320057e97052d"
   },
   "image": {
     "size": 254720,
@@ -48,15 +48,15 @@
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2724,
-      "sha256": "bb96892715895409282c9a59f72802c01765727fd6054d06b61a7a945cf8a6e2",
-      "lines": 123
+      "size": 2786,
+      "sha256": "3fc7a2659171f98be399451c80088d80bd7772a995b06bdfc113568713df5cb1",
+      "lines": 126
     },
     "web": {
       "file": "README.md",
-      "size": 4451,
-      "sha256": "dda38e0255bb99164be755f77e854c955cbcaa5cb2606f80dabdc1cfb63dc035",
-      "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/blob/v0.1.1/README.md"
+      "size": 4493,
+      "sha256": "b84440dc4115e5c987accaf22707f3f5bfe9b446863918b7c64d536d8067fe6a",
+      "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/blob/v0.1.2/README.md"
     }
   },
   "screenshots": [
@@ -67,6 +67,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.2",
+      "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/releases/tag/v0.1.2",
+      "published": "2026-11-29",
+      "version": "0.1.2",
+      "notes": "Only the README inside the plugin changed: the line about the game's trademark.\n\nSource: https://github.com/plasticbugs/parrot-plugin-astdelux/tree/v0.1.2"
+    },
     {
       "tag": "v0.1.1",
       "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/releases/tag/v0.1.1",

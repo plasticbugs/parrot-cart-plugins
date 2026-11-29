@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.popeye",
   "name": "Popeye",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 heart-catching arcade game",
   "repo": "plasticbugs/parrot-plugin-popeye",
@@ -25,20 +25,20 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-popeye/blob/v0.1.1/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-popeye/blob/v0.1.2/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-popeye/tree/v0.1.1",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-popeye/blob/v0.1.1/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-popeye/tree/v0.1.2",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-popeye/blob/v0.1.2/README.md",
   "release": {
-    "tag": "v0.1.1",
-    "url": "https://github.com/plasticbugs/parrot-plugin-popeye/releases/tag/v0.1.1",
+    "tag": "v0.1.2",
+    "url": "https://github.com/plasticbugs/parrot-plugin-popeye/releases/tag/v0.1.2",
     "published": "2026-11-29"
   },
   "download": {
     "name": "POPEYE.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-popeye/releases/download/v0.1.1/POPEYE.CVP",
-    "size": 250271,
-    "sha256": "4a2638282e4607dd05a12f69de417a2dbc58c4ac977064fca78a4860b0d17ad0"
+    "url": "https://github.com/plasticbugs/parrot-plugin-popeye/releases/download/v0.1.2/POPEYE.CVP",
+    "size": 250277,
+    "sha256": "8861a5087869661148eedf289ffe54eb533a37ddc5aba482de9038174be1d25a"
   },
   "image": {
     "size": 246016,
@@ -48,15 +48,15 @@
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3743,
-      "sha256": "aaa09fde36c6c0b65b3f26bbe017384e76684cf1e158346eb771b129ec6933d9",
+      "size": 3749,
+      "sha256": "05514cd0d44c0b3de2f09bcfa3bdd4f157f43cc2a59e4a917356c36cec9b5123",
       "lines": 175
     },
     "web": {
       "file": "README.md",
-      "size": 3760,
-      "sha256": "eb94be229abe58c856d6b5d352dc94e8ce0d6e839f130b54c016813eda3df69e",
-      "url": "https://github.com/plasticbugs/parrot-plugin-popeye/blob/v0.1.1/README.md"
+      "size": 3766,
+      "sha256": "d3714df3e0362bf2284543125358ba8a1e6a80932c846b3b1f70dc1733ac81a4",
+      "url": "https://github.com/plasticbugs/parrot-plugin-popeye/blob/v0.1.2/README.md"
     }
   },
   "screenshots": [
@@ -67,6 +67,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.2",
+      "url": "https://github.com/plasticbugs/parrot-plugin-popeye/releases/tag/v0.1.2",
+      "published": "2026-11-29",
+      "version": "0.1.2",
+      "notes": "Only the README inside the plugin changed: the line about the game's trademark.\n\nSource: https://github.com/plasticbugs/parrot-plugin-popeye/tree/v0.1.2"
+    },
     {
       "tag": "v0.1.1",
       "url": "https://github.com/plasticbugs/parrot-plugin-popeye/releases/tag/v0.1.1",

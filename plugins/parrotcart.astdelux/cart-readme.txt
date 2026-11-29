@@ -112,9 +112,12 @@ CREDITS
   https://github.com/raspberry
   pi/pico-sdk
 
-Asteroids Deluxe is Atari's.
-This plugin has none of its
-ROMs: you need your own.
+Asteroids Deluxe is a
+trademark of its owner. This
+plugin isn't made or approved
+by them. It has none of the
+game's ROMs, so you need your
+own.
 
 LICENSE
 
