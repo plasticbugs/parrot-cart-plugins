@@ -54,6 +54,15 @@ controller:
 - Keypad 1 starts a one-player
   game, and keypad 2 a
   two-player game.
+- Keypad 3 opens the game's
+  settings: lives, extra
+  lives, free games,
+  difficulty and coins. The
+  stick picks one and changes
+  it, fire or 3 goes back, and
+  0 puts back the factory's
+  settings. A change starts
+  the game again.
 - Press RESET on the console
   to go back to the menu, or
   hold both fire buttons and *
@@ -74,6 +83,7 @@ powered hub:
   arcade's button.
 - Minus adds a coin, and Plus
   starts a one-player game.
+- Home opens the settings.
 
 PICTURE AND SOUND
 
@@ -111,6 +121,19 @@ set, move that file with it as
 cloak.nv. The file is the same
 as MAME's nvram/cloak/nvram,
 so you can copy it either way.
+
+The settings are kept in
+cloak.dip next to the set,
+made the first time you change
+one. Lives, extra lives, free
+games and difficulty are also
+kept in cloak.nv, as the game
+keeps them. Without a
+cloak.dip, the settings page
+starts from the ones in
+cloak.nv, so a cloak.nv from
+MAME brings its settings with
+it.
 
 CREDITS
 

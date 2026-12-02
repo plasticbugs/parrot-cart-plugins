@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.timeplt",
   "name": "Time Pilot",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 air combat arcade game",
   "repo": "plasticbugs/parrot-plugin-timeplt",
@@ -25,45 +25,45 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/blob/v0.1.7/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/blob/v0.1.8/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-timeplt/tree/v0.1.7",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-timeplt/blob/v0.1.7/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-timeplt/tree/v0.1.8",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-timeplt/blob/v0.1.8/README.md",
   "release": {
-    "tag": "v0.1.7",
-    "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/releases/tag/v0.1.7",
+    "tag": "v0.1.8",
+    "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/releases/tag/v0.1.8",
     "published": "2026-12-02"
   },
   "download": {
     "name": "TIMEPLT.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/releases/download/v0.1.7/TIMEPLT.CVP",
-    "size": 248743,
-    "sha256": "c2adbc9aa0c58e2f07b615a21ace4f9f5be0be57488107ccfb798934b07676de"
+    "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/releases/download/v0.1.8/TIMEPLT.CVP",
+    "size": 233661,
+    "sha256": "12c13a4e3830b6b7da1863e373d81d7b93aaa78903247980527a8d30acc54d87"
   },
   "image": {
-    "size": 245248,
-    "sha256": "0d00c6e123ae588cb18503836261231835df2db9457cf69b27bbf617f76e96aa",
+    "size": 229888,
+    "sha256": "91066cf1abf42a7aefb0568df24dd7e1c49b8988378fd4296a7c66100fd03ad6",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2983,
-      "sha256": "11e5163d386689255f78c10bb165f3392c3e80765b66ff9d696ab892301c4ede",
-      "lines": 134
+      "size": 3261,
+      "sha256": "304cab00d8fd9ad2495f3e9816fbe7ac91e497b8630582efd0c00b7daa68ced6",
+      "lines": 147
     },
     "web": {
       "file": "README.md",
-      "size": 4237,
-      "sha256": "6c5c455fc4a9efd897c3a57ad31831a450ba79a6836b4198ee6a34a51531eb29",
-      "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/blob/v0.1.7/README.md"
+      "size": 4505,
+      "sha256": "e91716bffdaa29dfd31a234c4215f30b030dab7f49e17fc1add746b430c8abb8",
+      "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/blob/v0.1.8/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1279,
-      "sha256": "0d3cc9e2ef0f2dcca24143244f63730985025d673b02869f54d381b6296a8e4c"
+      "size": 1275,
+      "sha256": "12fef9c2bb3016255f9912dd5801de4e588aa58cb78817419a956a5fbe7aed7a"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.8",
+      "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/releases/tag/v0.1.8",
+      "published": "2026-12-02",
+      "version": "0.1.8",
+      "notes": "Changes since 0.1.7:\n\n- Press 3 on the keypad, or Home on a USB pad, to open the game's settings: lives, bonus life, difficulty, demo sounds and coins. They're the DIP switches of the arcade machine. A change starts the game again, as if you had switched it off and on.\n- The settings are saved in `timeplt.dip` next to your MAME set. Saving them needs cart firmware 1.14 or later. With older firmware, a change lasts until you leave the game.\n\nSource: https://github.com/plasticbugs/parrot-plugin-timeplt/tree/v0.1.8"
+    },
     {
       "tag": "v0.1.7",
       "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/releases/tag/v0.1.7",
@@ -116,7 +123,7 @@
     }
   ],
   "added": "2026-11-22",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "submission": null,
   "credits": "Parts of this plugin are ports of MAME's code, or were checked against it. That code is under the BSD-3-Clause license, and its authors are:; Nicola Salmoria, for the Time Pilot driver and its sound board.; Juergen Buchmueller, for the Z80 CPU, and Andrei I. Holub for its instruction list.; Courier\u2026"
 }

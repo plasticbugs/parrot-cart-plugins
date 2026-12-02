@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.dkong",
   "name": "Donkey Kong",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "by": "Parrot Cart",
   "description": "Emulator for the 1981 barrel-dodging arcade game",
   "repo": "plasticbugs/parrot-plugin-dkong",
@@ -25,45 +25,45 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-dkong/blob/v0.1.9/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-dkong/blob/v0.1.10/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-dkong/tree/v0.1.9",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-dkong/blob/v0.1.9/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-dkong/tree/v0.1.10",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-dkong/blob/v0.1.10/README.md",
   "release": {
-    "tag": "v0.1.9",
-    "url": "https://github.com/plasticbugs/parrot-plugin-dkong/releases/tag/v0.1.9",
+    "tag": "v0.1.10",
+    "url": "https://github.com/plasticbugs/parrot-plugin-dkong/releases/tag/v0.1.10",
     "published": "2026-12-02"
   },
   "download": {
     "name": "DKONG.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-dkong/releases/download/v0.1.9/DKONG.CVP",
-    "size": 269272,
-    "sha256": "e095f9f6e296f955d98cc4aa479e1904daff691982cf1c277472837f6fccbed4"
+    "url": "https://github.com/plasticbugs/parrot-plugin-dkong/releases/download/v0.1.10/DKONG.CVP",
+    "size": 273126,
+    "sha256": "9296db84c6c34b4327e535f0f74e8fbd41273e440ed4890d164da017da9120c1"
   },
   "image": {
-    "size": 265472,
-    "sha256": "f3a54f0c57b87f37b85710095681f4a0e993f0a1bebb9869a096e8e2b9f8830f",
+    "size": 269056,
+    "sha256": "566f116321817db85bc3397bf01861435d472629e694b896f420e6228db75571",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3288,
-      "sha256": "9ea60ebd2186c2773721f8295849094c556b559467e489a3d0d1cc4fd1049310",
-      "lines": 151
+      "size": 3558,
+      "sha256": "9ed5ef0f2974b262e301c2985e8f6c3774980b99cce60d5b464d5d64ad5797c8",
+      "lines": 164
     },
     "web": {
       "file": "README.md",
-      "size": 4064,
-      "sha256": "9754962615a3170b6d522900deda6c77bb2ecf855d847952d6cb97a8b6f67755",
-      "url": "https://github.com/plasticbugs/parrot-plugin-dkong/blob/v0.1.9/README.md"
+      "size": 4670,
+      "sha256": "290110cb6356d14968745b091daf836d332ea33737eec720880aedbffc2e5e1e",
+      "url": "https://github.com/plasticbugs/parrot-plugin-dkong/blob/v0.1.10/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1242,
-      "sha256": "e62e797e61d8740c12ee6ed0fd1f6110bf0481a471d7dad3c6c5d948b5948a95"
+      "size": 1263,
+      "sha256": "459e92fafa0ec9e83e3545f1f7efa4517920b064de3679430c1d1d58691d74b2"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.10",
+      "url": "https://github.com/plasticbugs/parrot-plugin-dkong/releases/tag/v0.1.10",
+      "published": "2026-12-02",
+      "version": "0.1.10",
+      "notes": "Changes since 0.1.9:\n\n- Press 3 on the keypad, or Home on a USB pad, to open the game's settings: lives, bonus life and coins. They're the DIP switches of the arcade machine. A change starts the game again, as if you had switched it off and on.\n- The settings are saved in `dkong.dip` next to your MAME set. Saving them needs cart firmware 1.14 or later. With older firmware, a change lasts until you leave the game.\n\nSource: https://github.com/plasticbugs/parrot-plugin-dkong/tree/v0.1.10"
+    },
     {
       "tag": "v0.1.9",
       "url": "https://github.com/plasticbugs/parrot-plugin-dkong/releases/tag/v0.1.9",
@@ -116,7 +123,7 @@
     }
   ],
   "added": "2026-11-22",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "submission": null,
   "credits": "The arcade emulation is a port of MAME 0.288's code, under the BSD-3-Clause license. Its authors are:; Couriersud, for the Donkey Kong driver, its sound board and the latches.; K.Wilkins, Couriersud and Derrick Renaud, for the discrete sound circuits.; Curt Coder and Carl, for the 8257 DMA controll\u2026"
 }

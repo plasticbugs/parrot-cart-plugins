@@ -18,6 +18,10 @@ CONTROLS
 - Keypad 1, or a pad's plus:
   one player
 - Keypad 2: two players
+- Keypad 3, or a pad's Home
+  button: the settings page
+  (lives, difficulty and the
+  other DIP switches)
 - RESET, or both fire buttons
   and * held for 2 seconds
   (Select and Start on a pad):
@@ -45,6 +49,10 @@ WHAT IT NEEDS
   firmware older than 1.11
   looks only in /ARCADE and
   /GALAGA.
+- Settings are kept in
+  galaga.dip next to the set.
+  Changing one restarts the
+  game.
 - USB pads need a powered hub
   between them and the cart.
 

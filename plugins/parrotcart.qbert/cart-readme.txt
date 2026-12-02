@@ -60,6 +60,15 @@ controller:
   fire button.
 - Keypad 2 starts a two-player
   game.
+- Keypad 3 opens the game's
+  settings: lives, bonus
+  lives, difficulty, demo
+  sounds, free play and coins.
+  The stick picks one and
+  changes it, fire or 3 goes
+  back, and 0 puts back the
+  factory's settings. A change
+  starts the game again.
 - Press RESET on the console
   to go back to the menu, or
   hold both fire buttons and *
@@ -73,6 +82,7 @@ powered hub:
   hops.
 - Minus adds a coin, and plus
   starts a one-player game.
+- Home opens the settings.
 
 A straight up, down, left or
 right does nothing by itself.
@@ -102,6 +112,19 @@ qbert.nv holds the same bytes
 as MAME's nvram/qbert/nvram
 file, so you can copy it
 between the two.
+
+The settings are kept in
+qbert.dip next to the set,
+made the first time you change
+one. Lives, bonus lives,
+difficulty and coins are also
+kept in qbert.nv, as the game
+keeps them. Without a
+qbert.dip, the settings page
+starts from the ones in
+qbert.nv, so a qbert.nv from
+MAME brings its settings with
+it.
 
 PICTURE AND SOUND
 

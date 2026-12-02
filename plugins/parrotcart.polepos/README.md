@@ -10,6 +10,8 @@ This plugin plays Namco's 1982 Pole Position arcade game on the ColecoVision. It
 
 The files can have any names, because the plugin knows each ROM by its size and contents. If a ROM is missing, the screen names it.
 
+Settings are kept in `polepos.dip` next to the set. Changing one restarts the game.
+
 ## Controls
 
 On the ColecoVision controller:
@@ -18,6 +20,7 @@ On the ColecoVision controller:
 - Up on the joystick shifts to HI, and down shifts to LO.
 - The right fire button is the accelerator. The left fire button is the brake.
 - Keypad * or # adds a coin.
+- Keypad 3 opens the settings page: laps, game time, demo sounds, speed unit, the practice and extended ranks, and coinage, the arcade's DIP switches.
 - Press RESET on the console to go back to the menu, or hold both fire buttons and \* for 2 seconds (Select and Start on a USB pad).
 
 On a USB pad, through a powered hub:
@@ -25,7 +28,7 @@ On a USB pad, through a powered hub:
 - The D-pad or the left stick turns the wheel. The stick turns it faster the further you push it.
 - A or ZR is the accelerator. B or ZL is the brake.
 - The R shoulder button shifts to HI, and L shifts to LO.
-- Minus adds a coin.
+- Minus adds a coin, and Home opens the settings page.
 
 The arcade machine has no start button. Add a coin, then press the accelerator.
 

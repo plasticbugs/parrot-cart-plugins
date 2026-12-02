@@ -16,6 +16,14 @@ CONTROLS
   game
 - Keypad 2: start a two-player
   game
+- Keypad 3 (or a USB pad's
+  Home button): the game's
+  settings, its DIP switches.
+  The stick picks one and
+  changes it, fire or 3 goes
+  back, and 0 puts back the
+  factory's settings. A change
+  starts the game again.
 - Two players take turns.
   Player 2 can play on
   controller 2.
@@ -57,6 +65,10 @@ WHAT IT NEEDS
   keep those scores, copy that
   file next to the set as
   digdug.nv.
+- The settings are kept in
+  digdug.dip next to the set,
+  made the first time you
+  change one.
 - For game pads, a powered USB
   hub between them and the
   cart.

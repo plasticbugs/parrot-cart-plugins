@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.polepos",
   "name": "Pole Position",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 racing arcade game",
   "repo": "plasticbugs/parrot-plugin-polepos",
@@ -25,45 +25,45 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-polepos/blob/v0.1.9/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-polepos/blob/v0.1.10/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-polepos/tree/v0.1.9",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-polepos/blob/v0.1.9/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-polepos/tree/v0.1.10",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-polepos/blob/v0.1.10/README.md",
   "release": {
-    "tag": "v0.1.9",
-    "url": "https://github.com/plasticbugs/parrot-plugin-polepos/releases/tag/v0.1.9",
+    "tag": "v0.1.10",
+    "url": "https://github.com/plasticbugs/parrot-plugin-polepos/releases/tag/v0.1.10",
     "published": "2026-12-02"
   },
   "download": {
     "name": "POLEPOS.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-polepos/releases/download/v0.1.9/POLEPOS.CVP",
-    "size": 381440,
-    "sha256": "bca93f20a04459a03564e094c1fde841ebb170504ed0c48902ddc86779f04918"
+    "url": "https://github.com/plasticbugs/parrot-plugin-polepos/releases/download/v0.1.10/POLEPOS.CVP",
+    "size": 391960,
+    "sha256": "3a218b177cbd51e3b8ddedabafb34d2f1aefa6e28eccf8d069ccd9ec1ebc684e"
   },
   "image": {
-    "size": 377088,
-    "sha256": "205c799f8f240e1237adbabd5a66327bcca8248bb31d97d04833e1de9cfb375d",
+    "size": 387328,
+    "sha256": "f7bcc59c063d58bf1d72fd90fb62c0a0191f107d716cbbecc6c2098bbc0750d2",
     "kind": "xip"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3840,
-      "sha256": "4054c88079d154064ecf267fdbdff78c7d7f8327d0c4df03bbb54d999475f9bc",
-      "lines": 174
+      "size": 4120,
+      "sha256": "2d63e09107d0a8bb480255c9f8b3fc853ce38a2e14508c35bbdc5adbd7f8b6d3",
+      "lines": 186
     },
     "web": {
       "file": "README.md",
-      "size": 4589,
-      "sha256": "87af68e1a09df7578aced9901a23fd3178d61bb5d8d11539407dfc8d07947223",
-      "url": "https://github.com/plasticbugs/parrot-plugin-polepos/blob/v0.1.9/README.md"
+      "size": 4859,
+      "sha256": "4390aebc210b62a6b1e632a988a4ac64e9932e625e17ad35813a56498df8681d",
+      "url": "https://github.com/plasticbugs/parrot-plugin-polepos/blob/v0.1.10/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1281,
-      "sha256": "45700bacc2ff6538753f130fe54fec447ab11e828fa0dd8531e2cdaba8a67215"
+      "size": 1283,
+      "sha256": "393b5285bf2e1e13c4666bfe11610632849c4bb45dcc2d665223e5b65ec819b6"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.10",
+      "url": "https://github.com/plasticbugs/parrot-plugin-polepos/releases/tag/v0.1.10",
+      "published": "2026-12-02",
+      "version": "0.1.10",
+      "notes": "Changes since 0.1.9:\n\n- Press 3 on the keypad, or Home on a USB pad, to open the game's settings: laps, game time, demo sounds, speed unit, the practice and extended ranks, and coins. They're the DIP switches of the arcade machine. A change starts the game again. Your high scores are kept.\n- The settings are saved in `polepos.dip` next to your MAME set.\n- Coins you put in during a race now count for the next game. Before, they were lost.\n\nSource: https://github.com/plasticbugs/parrot-plugin-polepos/tree/v0.1.10"
+    },
     {
       "tag": "v0.1.9",
       "url": "https://github.com/plasticbugs/parrot-plugin-polepos/releases/tag/v0.1.9",
@@ -116,7 +123,7 @@
     }
   ],
   "added": "2026-11-22",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "submission": null,
   "credits": "The arcade emulation is a port of MAME 0.288's code, under the BSD-3-Clause license. Its authors are:; Ernesto Corvi, Juergen Buchmueller, Alex Pasadyn, Aaron Giles and Nicola Salmoria, for the Pole Position driver.; Juergen Buchmueller and Ernesto Corvi, for the Z8000 CPU.; Ernesto Corvi, for the\u2026"
 }

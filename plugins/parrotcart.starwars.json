@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.starwars",
   "name": "Star Wars",
-  "version": "0.1.14",
+  "version": "0.1.15",
   "by": "Parrot Cart",
   "description": "Emulator for the vector-based arcade game",
   "repo": "plasticbugs/parrot-plugin-starwars",
@@ -25,45 +25,45 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-starwars/blob/v0.1.14/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-starwars/blob/v0.1.15/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-starwars/tree/v0.1.14",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-starwars/blob/v0.1.14/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-starwars/tree/v0.1.15",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-starwars/blob/v0.1.15/README.md",
   "release": {
-    "tag": "v0.1.14",
-    "url": "https://github.com/plasticbugs/parrot-plugin-starwars/releases/tag/v0.1.14",
+    "tag": "v0.1.15",
+    "url": "https://github.com/plasticbugs/parrot-plugin-starwars/releases/tag/v0.1.15",
     "published": "2026-12-02"
   },
   "download": {
     "name": "STARWARS.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-starwars/releases/download/v0.1.14/STARWARS.CVP",
-    "size": 178092,
-    "sha256": "05b5486e39a8ad3233d60660ed42bd3eb5bc2fde1f03c1569aeb8a3c5e16ad9e"
+    "url": "https://github.com/plasticbugs/parrot-plugin-starwars/releases/download/v0.1.15/STARWARS.CVP",
+    "size": 183180,
+    "sha256": "301661f0a41fcc3647f88685bbc08a7b7c17f7a96f25cd9a1147caef3a741b7a"
   },
   "image": {
-    "size": 174080,
-    "sha256": "1cc29a9d9d4a5ca8d8cb64477b540e1284a6de5030e3ec9e39dd725a98613ea6",
+    "size": 178688,
+    "sha256": "3300a0381cdaade205c55c00359f8e7a575cbe3edf36cee913b560e4d6ef9a4d",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3500,
-      "sha256": "8520530e486829ad9b4362971bd390374184c0d1aa75b3bf14e0b5ad5ae16f3e",
-      "lines": 158
+      "size": 3980,
+      "sha256": "822c01335195c9a353b7c678eb76d62de97cf9cb2cf2cc3eda3e8df519ea2704",
+      "lines": 177
     },
     "web": {
       "file": "README.md",
-      "size": 4273,
-      "sha256": "0ccc79bebe09cf2506265c9102a669fddd5c4b6ca8df82a174186cbd3a758fce",
-      "url": "https://github.com/plasticbugs/parrot-plugin-starwars/blob/v0.1.14/README.md"
+      "size": 5933,
+      "sha256": "f7f128bfd53dacddb63f5394565dae6c15bf6eb5c7b6af99dde83db2cf5f34d8",
+      "url": "https://github.com/plasticbugs/parrot-plugin-starwars/blob/v0.1.15/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1293,
-      "sha256": "06e00e4bcbec8a783126fbb2bf31aacc74d6dc5af5d5d2ebd3568e8a9cce3578"
+      "size": 1297,
+      "sha256": "6688fa2fc719af9c0ad38f27579e3a3a2f80761883295296ba87b45833eaac68"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.15",
+      "url": "https://github.com/plasticbugs/parrot-plugin-starwars/releases/tag/v0.1.15",
+      "published": "2026-12-02",
+      "version": "0.1.15",
+      "notes": "Changes since 0.1.14:\n\n- Press 3 on the keypad, or Home on a USB pad, to open the game's settings: shields, difficulty, bonus shields, demo sounds and coins. They're the DIP switches of the arcade machine. A change starts the game again. Your high scores are kept.\n- The settings are saved in `starwars.dip` next to your MAME set.\n\nSource: https://github.com/plasticbugs/parrot-plugin-starwars/tree/v0.1.15"
+    },
     {
       "tag": "v0.1.14",
       "url": "https://github.com/plasticbugs/parrot-plugin-starwars/releases/tag/v0.1.14",
@@ -123,7 +130,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "submission": null,
   "credits": "Parts of this plugin are ports of MAME's code, or were checked against it. That code is under the BSD-3-Clause license, and its authors are:; Steve Baines and Frank Palazzolo, for the Star Wars driver and the matrix processor.; Mathis Rosenhauer, for the vector generator, with thanks to Eric Smith,\u2026"
 }

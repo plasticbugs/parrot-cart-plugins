@@ -18,11 +18,23 @@ CONTROLS
 - 2: two players. They take
   turns with the same stick,
   as on the arcade cabinet.
+- 3 on either controller (Home
+  on a USB pad): the settings
+  page
 - RESET, or both fire buttons
   and * held for 2 seconds
   (Select and Start on a USB
   pad): back to the cart's
   menu
+
+The settings page has the
+arcade's DIP switches: the
+lives, the bonus life, the
+difficulty and the coins. A
+change starts the game again
+and is kept in jrpacman.dip
+next to the set, with cart
+firmware 1.14 or later.
 
 WHAT IT NEEDS
 
@@ -145,7 +157,20 @@ repository:
   board against MAME 0.288,
   frame by frame, with the
   console's picture beside
-  MAME's
+  MAME's. JR_DSW=8d sets the
+  DIP switches in both
+- test/dips.sh: the settings
+  page. The board started
+  again with new switches
+  against one powered on with
+  them (test/restart.c), then
+  the plugin on the model with
+  a card as the menu leaves
+  it, the same card again, and
+  cards with no jrpacman.dip,
+  each checked in MAME's real
+  kernel too when MAME_ROMPATH
+  has the ColecoVision BIOS
 - test/sound.sh: the cart's
   samples against MAME's sound
 - test/actors.sh: the ghosts

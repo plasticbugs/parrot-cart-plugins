@@ -19,6 +19,10 @@ CONTROLS
   (Start): one player
 - Keypad 2: two players (they
   take turns on controller 1)
+- Keypad 3, or a pad's Home
+  button: the settings page
+  (lives, difficulty and the
+  other DIP switches)
 - RESET, or both fire buttons
   and * held for 2 seconds:
   back to the cart's menu
@@ -42,6 +46,11 @@ WHAT IT NEEDS
   /POPEYE.ZIP.
 - Without them it shows which
   ROMs are missing.
+- Settings are kept in
+  popeye.dip next to the set,
+  with cart firmware 1.14 or
+  later. Changing one restarts
+  the game.
 - For a USB pad, a powered USB
   hub between the pad and the
   cart.
@@ -170,6 +179,17 @@ MAME_ROMPATH=~/mame/roms POPEY
 - popeye-usb does a coin, a
   start and some play with a
   USB pad.
+- popeye-dips (with POPEYE_ZIP
+  or POPEYE_ROMS) opens the
+  settings page, sets 4 lives
+  and checks popeye.dip on the
+  card and Olive's sign in a
+  game, then the same card
+  again, a card whose page is
+  never opened, and a card
+  with no popeye.dip (older
+  firmware), where the change
+  works but isn't saved.
 
 test/pp/build.sh OUT builds
 pphost, the board on the Mac,

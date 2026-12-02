@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.mrdo",
   "name": "Mr. Do!",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 digging arcade game",
   "repo": "plasticbugs/parrot-plugin-mrdo",
@@ -25,45 +25,45 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/blob/v0.1.6/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/blob/v0.1.7/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-mrdo/tree/v0.1.6",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mrdo/blob/v0.1.6/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-mrdo/tree/v0.1.7",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mrdo/blob/v0.1.7/README.md",
   "release": {
-    "tag": "v0.1.6",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/releases/tag/v0.1.6",
+    "tag": "v0.1.7",
+    "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/releases/tag/v0.1.7",
     "published": "2026-12-02"
   },
   "download": {
     "name": "MRDO.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/releases/download/v0.1.6/MRDO.CVP",
-    "size": 232961,
-    "sha256": "9ae87ac817bbaa980cab3182928c9b198d6c98b4644b9d9803fc9c59486d3152"
+    "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/releases/download/v0.1.7/MRDO.CVP",
+    "size": 237259,
+    "sha256": "a47de356a93b254949f2c0c4b031db111d34ee8e7418c309347b77ff904aee62"
   },
   "image": {
-    "size": 229120,
-    "sha256": "0d48957568a5b71e084ef1a07340f1948add99325120fd3e24ec54b32da6e68b",
+    "size": 232960,
+    "sha256": "f7881623659f60f21a2753605e67ae18f0af05c98386c66a3223956bd2d14fdc",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3329,
-      "sha256": "7585471ed045f7b15f05acea7701b429c4a42bff6a17cfab8f1de71517a9c0cc",
-      "lines": 155
+      "size": 3787,
+      "sha256": "2d301df5336534006e6040133112f6fa88b7a65516bca296da9590357b12759d",
+      "lines": 173
     },
     "web": {
       "file": "README.md",
-      "size": 4197,
-      "sha256": "86dca64126bf4f4c175884a62597acee9e102b1a71b01aefef12d5f3f77a86db",
-      "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/blob/v0.1.6/README.md"
+      "size": 4665,
+      "sha256": "ed2c6cce30f55966195c3a98bee25b48c5bf40c2a47d246dd06a42d6b22d758c",
+      "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/blob/v0.1.7/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1226,
-      "sha256": "a198664172734c507d47d194626c8cf9a96fc54dc23bbabd73da9bf6a4a93fee"
+      "size": 1225,
+      "sha256": "be30ea4502e5128e62c513f974e10b73a0715839f63c380b996526e7e07d0afe"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.7",
+      "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/releases/tag/v0.1.7",
+      "published": "2026-12-02",
+      "version": "0.1.7",
+      "notes": "Changes since 0.1.6:\n\n- Press 3 on the keypad, or Home on a USB pad, to open the game's settings: difficulty, Special, Extra, lives and the price of a game. They're the DIP switches of the arcade machine. The game takes a change as it runs. New lives count from the next game.\n- The settings are saved in `mrdo.dip` next to your MAME set. Saving them needs cart firmware 1.14 or later. With older firmware, a change lasts until you leave the game.\n\nSource: https://github.com/plasticbugs/parrot-plugin-mrdo/tree/v0.1.7"
+    },
     {
       "tag": "v0.1.6",
       "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/releases/tag/v0.1.6",
@@ -109,7 +116,7 @@
     }
   ],
   "added": "2026-11-22",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "submission": null,
   "credits": "The arcade emulation is a port of MAME 0.288's code, under the BSD-3-Clause license. Its authors are:; Nicola Salmoria, for the Mr. Do! driver and the SN76496 sound chip.; Juergen Buchmueller and Andrei I. Holub, for the Z80 CPU.; Aaron Giles, for MAME's scheduler, screen and tilemaps. You can find\u2026"
 }

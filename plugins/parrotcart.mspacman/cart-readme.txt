@@ -37,6 +37,14 @@ a ROM's name but other
 contents, the screen says that
 file is wrong.
 
+The settings (keypad 3) are
+kept in mspacman.dip next to
+the set. Cart firmware 1.14
+and later makes that file.
+With older firmware, a change
+lasts until you go back to the
+menu.
+
 CONTROLS
 
 On the ColecoVision
@@ -50,6 +58,14 @@ controller:
   fire button.
 - Keypad 2 starts a two-player
   game.
+- Keypad 3 (or a USB pad's
+  Home button): the game's
+  settings, its DIP switches.
+  The stick picks one and
+  changes it, fire or 3 goes
+  back, and 0 puts back the
+  factory's settings. A change
+  starts the game again.
 - Press RESET on the console
   to go back to the menu, or
   hold both fire buttons and *

@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.qbert",
   "name": "Q*bert",
-  "version": "0.1.13",
+  "version": "0.1.14",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 pyramid-hopping arcade game",
   "repo": "plasticbugs/parrot-plugin-qbert",
@@ -25,45 +25,45 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-qbert/blob/v0.1.13/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-qbert/blob/v0.1.14/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-qbert/tree/v0.1.13",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-qbert/blob/v0.1.13/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-qbert/tree/v0.1.14",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-qbert/blob/v0.1.14/README.md",
   "release": {
-    "tag": "v0.1.13",
-    "url": "https://github.com/plasticbugs/parrot-plugin-qbert/releases/tag/v0.1.13",
+    "tag": "v0.1.14",
+    "url": "https://github.com/plasticbugs/parrot-plugin-qbert/releases/tag/v0.1.14",
     "published": "2026-12-02"
   },
   "download": {
     "name": "QBERT.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-qbert/releases/download/v0.1.13/QBERT.CVP",
-    "size": 233833,
-    "sha256": "e9e163f29be973b279108314c6811e28ab141d34822b65838306db773572c959"
+    "url": "https://github.com/plasticbugs/parrot-plugin-qbert/releases/download/v0.1.14/QBERT.CVP",
+    "size": 238256,
+    "sha256": "60bdc82a41701b2d7bb7cc4a8524c010cc5976193a24ba51d11e5ce5866de153"
   },
   "image": {
-    "size": 229632,
-    "sha256": "bce859aa666dd8954a1aed310629d27adf91dcd3df17e8fca5847e436e764298",
+    "size": 233472,
+    "sha256": "7590bd08ae884e64f495b58ef96ce37b894fd960c3ad8e18da225e6b66f0c01b",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3689,
-      "sha256": "4549cee1982b66b712d871d647c7dc3ab60b9e9ed1705b384b175df8d0e11e29",
-      "lines": 171
+      "size": 4272,
+      "sha256": "88bbc529633806fb9da30ccb090c9720e2230a7b34060102ba31156145fab57d",
+      "lines": 194
     },
     "web": {
       "file": "README.md",
-      "size": 4464,
-      "sha256": "4024ec60151328589768f4b8c5122b38936065df3d544fd7a22a015fb2747bf3",
-      "url": "https://github.com/plasticbugs/parrot-plugin-qbert/blob/v0.1.13/README.md"
+      "size": 6066,
+      "sha256": "9fefc5ed25ba74e64f43e0a4f2c4130756c6d929ad512e15f6ba9201976fddd4",
+      "url": "https://github.com/plasticbugs/parrot-plugin-qbert/blob/v0.1.14/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1244,
-      "sha256": "fceeb54bf80571ed328d8a43151f9e9e546c77752de3491911b9d9b572094859"
+      "size": 1236,
+      "sha256": "5cdbbf1c43c7516dcc86dc0c08a07696b94ce5b148dd02b48714cc36f260ab89"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.14",
+      "url": "https://github.com/plasticbugs/parrot-plugin-qbert/releases/tag/v0.1.14",
+      "published": "2026-12-02",
+      "version": "0.1.14",
+      "notes": "Changes since 0.1.13:\n\n- Press 3 on the keypad, or Home on a USB pad, to open the game's settings: lives, bonus lives, difficulty, demo sounds, free play and coins. They're the DIP switches of the arcade machine. A change starts the game again. Your high scores are kept.\n- The settings are saved in `qbert.dip` next to your MAME set.\n\nSource: https://github.com/plasticbugs/parrot-plugin-qbert/tree/v0.1.14"
+    },
     {
       "tag": "v0.1.13",
       "url": "https://github.com/plasticbugs/parrot-plugin-qbert/releases/tag/v0.1.13",
@@ -116,7 +123,7 @@
     }
   ],
   "added": "2026-11-22",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "submission": null,
   "credits": "The arcade emulation is a port of MAME 0.288's code, under the BSD-3-Clause license. Its authors are:; Fabrice Frances, Nicola Salmoria and Aaron Giles, for the Gottlieb driver.; Aaron Giles, for the Gottlieb sound board, MAME's scheduler and the watchdog.; Carl, for the 8088 CPU.; Olivier Galibert\u2026"
 }

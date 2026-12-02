@@ -20,6 +20,15 @@ CONTROLS
   stick moves, any face button
   jumps, - puts in a coin and
   + starts
+- Keypad 3 (or a USB pad's
+  Home button): the game's
+  settings, its DIP switches.
+  The stick picks one and
+  changes it, fire or 3 goes
+  back, and 0 puts back the
+  factory's settings. A change
+  starts the game again, and
+  the high score starts over.
 - RESET, or both fire buttons
   and * held for 2 seconds
   (Select and Start on a USB
@@ -47,14 +56,23 @@ WHAT IT NEEDS
   firmware older than 1.11
   looks only in /ARCADE and
   /JUNGLEK.
+- The settings are kept in
+  junglek.dip next to the set.
+  Cart firmware 1.14 or later
+  makes that file. With older
+  firmware a change lasts
+  until the cart is switched
+  off, and the settings page
+  says so.
 - For a USB pad, you need a
   powered USB hub between it
   and the cart, because the
   cart can't power it.
 
-The game is set the way MAME
-sets it: 3 lives, 1 coin for 1
-credit, no extra lives.
+Until you change them, the
+settings are MAME's: 3 lives,
+1 coin for 1 credit, no extra
+lives and no finish bonus.
 
 THE PICTURE
 
@@ -185,6 +203,30 @@ into the repository.
   that isn't Jungle King's
   set. junglek-wrong needs no
   ROMs.
+- JK_DSW="2f 01 fe"
+  test/jk/compare.sh 3600
+  test/jk/game.script: the
+  same with the DIP switches
+  set (DSW1, DSW2 and DSW3 in
+  hex, here 5 lives, 1 coin
+  for 2 credits and an extra
+  life at 10000), MAME given
+  them through a cfg file.
+- JUNGLEK_ZIP=junglek.zip
+  test/run.sh junglek-dips:
+  the settings page on the
+  console's model. 5 lives set
+  and kept in the junglek.dip
+  the menu makes, the game
+  started again with them, the
+  same card again with the
+  page left shut, a card whose
+  page was never opened, a
+  card with no file, where the
+  page says the change isn't
+  saved, and the page closed
+  with fire in a game without
+  the player jumping.
 - test/bench.c: each list's
   time on the cart's CPU with
   tools/armcount. The top of

@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.pacman",
   "name": "Pac-Man",
-  "version": "0.1.12",
+  "version": "0.1.13",
   "by": "Parrot Cart",
   "description": "Emulator for the 1980 maze arcade game",
   "repo": "plasticbugs/parrot-plugin-pacman",
@@ -25,45 +25,45 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-pacman/blob/v0.1.12/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-pacman/blob/v0.1.13/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-pacman/tree/v0.1.12",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-pacman/blob/v0.1.12/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-pacman/tree/v0.1.13",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-pacman/blob/v0.1.13/README.md",
   "release": {
-    "tag": "v0.1.12",
-    "url": "https://github.com/plasticbugs/parrot-plugin-pacman/releases/tag/v0.1.12",
+    "tag": "v0.1.13",
+    "url": "https://github.com/plasticbugs/parrot-plugin-pacman/releases/tag/v0.1.13",
     "published": "2026-12-02"
   },
   "download": {
     "name": "PACMAN.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-pacman/releases/download/v0.1.12/PACMAN.CVP",
-    "size": 261973,
-    "sha256": "3955cd62f728b799edb5dbbcceaeb07e975b416af554010e883cf40973c3ad79"
+    "url": "https://github.com/plasticbugs/parrot-plugin-pacman/releases/download/v0.1.13/PACMAN.CVP",
+    "size": 266214,
+    "sha256": "a733a4fa4ec41129720acf9f6e2ca46af7fe829b082e92a9188653f2832b2098"
   },
   "image": {
-    "size": 258304,
-    "sha256": "8ce0a291bb9e89be1a9706fc927118f3a249c61019c5ba259a7b7fcc24cd3761",
+    "size": 262144,
+    "sha256": "6d9108a4b5d8a6b0087e88b051235222bada5a40bcb548bf6a8dd69541d8bdba",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3157,
-      "sha256": "a877029eb92c14560936e88dc9c235d5bea53df3e384358e88123eb88a328475",
-      "lines": 148
+      "size": 3558,
+      "sha256": "b61793a9cd6c18509b0633f0789a81d2194331288ca526d0af0b56246416cfd1",
+      "lines": 163
     },
     "web": {
       "file": "README.md",
-      "size": 3933,
-      "sha256": "7f055c6bc64991aa670bc2ba60b91f21ab88e518a3bd84163dbba426090fe803",
-      "url": "https://github.com/plasticbugs/parrot-plugin-pacman/blob/v0.1.12/README.md"
+      "size": 4502,
+      "sha256": "8904e32efea7d4a11b5af831e8c186b5b69c57548b52c97ee4fb556d584aaec1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-pacman/blob/v0.1.13/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1259,
-      "sha256": "e4863e232aca13d9612ffbc4270c9195f4eed463e477aa334ca96a01d961fac0"
+      "size": 1263,
+      "sha256": "1e67bd24f93b43ed4785c38ab13a617c6838f13e7bf5587676245152fbdbe370"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.13",
+      "url": "https://github.com/plasticbugs/parrot-plugin-pacman/releases/tag/v0.1.13",
+      "published": "2026-12-02",
+      "version": "0.1.13",
+      "notes": "Changes since 0.1.12:\n\n- Press 3 on the keypad, or Home on a USB pad, to open the game's settings: lives, bonus life, difficulty, ghost names and the price of a game. They're the DIP switches of the arcade machine. A change starts the game again, as if you had switched it off and on.\n- The settings are saved in `pacman.dip` next to your MAME set. Saving them needs cart firmware 1.14 or later. With older firmware, a change lasts until you leave the game.\n\nSource: https://github.com/plasticbugs/parrot-plugin-pacman/tree/v0.1.13"
+    },
     {
       "tag": "v0.1.12",
       "url": "https://github.com/plasticbugs/parrot-plugin-pacman/releases/tag/v0.1.12",
@@ -116,7 +123,7 @@
     }
   ],
   "added": "2026-11-22",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "submission": null,
   "credits": "The arcade emulation is a port of MAME 0.288's code, under the BSD-3-Clause license. Its authors are:; Nicola Salmoria and Stephane Humbert, for the Pac-Man driver.; Nicola Salmoria and Aaron Giles, for the Namco sound chip.; Aaron Giles, for MAME's scheduler and the watchdog.; Juergen Buchmueller\u2026"
 }

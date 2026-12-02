@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.dkongjr",
   "name": "Donkey Kong Jr.",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 vine-climbing arcade sequel",
   "repo": "plasticbugs/parrot-plugin-dkongjr",
@@ -26,45 +26,45 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/blob/v0.1.7/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/blob/v0.1.8/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/tree/v0.1.7",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/blob/v0.1.7/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/tree/v0.1.8",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/blob/v0.1.8/README.md",
   "release": {
-    "tag": "v0.1.7",
-    "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/releases/tag/v0.1.7",
+    "tag": "v0.1.8",
+    "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/releases/tag/v0.1.8",
     "published": "2026-12-02"
   },
   "download": {
     "name": "DKONGJR.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/releases/download/v0.1.7/DKONGJR.CVP",
-    "size": 147327,
-    "sha256": "248dc43156f461f325f68cb712d44c8acdc77d72bb84ea887516bb2e8e802190"
+    "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/releases/download/v0.1.8/DKONGJR.CVP",
+    "size": 153234,
+    "sha256": "df99b745d0db7ee2638ed1165115fb5d0dfc9f683534898d818ba2e4cb8846aa"
   },
   "image": {
-    "size": 142848,
-    "sha256": "5a78993ab4cb1489829428ef452372ef68203eaae52a1597d3dfb6db64120632",
+    "size": 147712,
+    "sha256": "5a22b8371a54b487f1ad0faf295d9a4ffd143f594b872196b687d08a11792e49",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3967,
-      "sha256": "6d3ca8aaf2d3a4261f844f76f8ff5e234ae34b1981b701968ffa6e5bd55f46e7",
-      "lines": 178
+      "size": 5010,
+      "sha256": "04f1dcd2446d9793bc52e730b7fe69dd41b33662e0baaa4572807da990c1da37",
+      "lines": 216
     },
     "web": {
       "file": "README.md",
-      "size": 3862,
-      "sha256": "5ce44ffa07183110cab4a6d7d3889e9eae92fdac72382a2cbe4183ead3e362c8",
-      "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/blob/v0.1.7/README.md"
+      "size": 4847,
+      "sha256": "7b31a99a28a02b1ca44c7e7dae17ada11ccd09a22f026f259046349ce2990d10",
+      "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/blob/v0.1.8/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1321,
-      "sha256": "92e8a2cc46c5fa05fab6e5a77c0644d06b490db212ea6e9b84b225618901a935"
+      "size": 1311,
+      "sha256": "0c82b95d7f8b6a1e47ffe356e3c8256a36c0a81894fd404d589fed4fffe12c2f"
     },
     {
       "file": "screenshot-2.png",
@@ -73,6 +73,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.8",
+      "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/releases/tag/v0.1.8",
+      "published": "2026-12-02",
+      "version": "0.1.8",
+      "notes": "Changes since 0.1.7:\n\n- Press 3 on the keypad, or Home on a USB pad, to open the game's settings: lives, bonus life and the price of a game. They're the DIP switches of the arcade machine. A change starts the game again, as if you had switched it off and on.\n- The settings are saved in `dkongjr.dip` next to your MAME set. Saving them needs cart firmware 1.14 or later. With older firmware, a change lasts until you leave the game.\n- All your spare lives now show at the top right. Before, only two did.\n\nSource: https://github.com/plasticbugs/parrot-plugin-dkongjr/tree/v0.1.8"
+    },
     {
       "tag": "v0.1.7",
       "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/releases/tag/v0.1.7",
@@ -103,7 +110,7 @@
     }
   ],
   "added": "2026-11-23",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "submission": null,
   "credits": "The board, its sound circuits, the 8035 and the Z80 follow MAME 0.288: dkong.cpp, dkonga.cpp and dkongv.cpp by Couriersud, the discrete sound modules by K. Wilkins, Couriersud, Derrick Renaud and Frank Palazzolo, mcs48.cpp by Dan Boris, Mirko Buffoni, Aaron Giles and Couriersud, and z80.cpp by Juer\u2026"
 }

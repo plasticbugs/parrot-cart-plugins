@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.mspacman",
   "name": "Ms. Pac-Man",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "by": "Parrot Cart",
   "description": "Emulator for the 1981 maze arcade sequel",
   "repo": "plasticbugs/parrot-plugin-mspacman",
@@ -25,45 +25,45 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mspacman/blob/v0.1.7/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-mspacman/blob/v0.1.8/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-mspacman/tree/v0.1.7",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mspacman/blob/v0.1.7/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-mspacman/tree/v0.1.8",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mspacman/blob/v0.1.8/README.md",
   "release": {
-    "tag": "v0.1.7",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mspacman/releases/tag/v0.1.7",
+    "tag": "v0.1.8",
+    "url": "https://github.com/plasticbugs/parrot-plugin-mspacman/releases/tag/v0.1.8",
     "published": "2026-12-02"
   },
   "download": {
     "name": "MSPACMAN.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mspacman/releases/download/v0.1.7/MSPACMAN.CVP",
-    "size": 246783,
-    "sha256": "9b9fe598ec53c9fa06da249e8797f8e47f60e962121fefc326fe51178e73f426"
+    "url": "https://github.com/plasticbugs/parrot-plugin-mspacman/releases/download/v0.1.8/MSPACMAN.CVP",
+    "size": 250770,
+    "sha256": "8d7f355dfc72de3e63ab846a313362d3d6ac789019f873028f9bab006e419d10"
   },
   "image": {
-    "size": 242432,
-    "sha256": "d22f7c6860e9c1a6caa51b0b8478c6714ca1c8578cf18b389fe10549d44df094",
+    "size": 246016,
+    "sha256": "2908136853bfb2f6fb96644a880ec7cabe4b1b36957228518a4c54ce07966397",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3839,
-      "sha256": "f78509aa11fa93deb88e2114c1bd73b4fdf2a1885bac35863f1e42b64d81092d",
-      "lines": 174
+      "size": 4242,
+      "sha256": "e6bb6ffb0a64fe8135bb93b40ec7e423ad523ac2876ef5a68f4b4cef667e2230",
+      "lines": 190
     },
     "web": {
       "file": "README.md",
-      "size": 4589,
-      "sha256": "337301c657605acb501c128250d7bbe188b1efc04a3c9c130131ebd5b0af9575",
-      "url": "https://github.com/plasticbugs/parrot-plugin-mspacman/blob/v0.1.7/README.md"
+      "size": 5160,
+      "sha256": "2c84ef308cb6a4519d037b16d0dcad35b96662ed927a9b08e2db4a2d74df04e7",
+      "url": "https://github.com/plasticbugs/parrot-plugin-mspacman/blob/v0.1.8/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1302,
-      "sha256": "c51a430634e752a22f348b52a24179ec474c60d839ae7f37563defe7c0543423"
+      "size": 1303,
+      "sha256": "7afcd5e5058dcf03d5e94020c3ac51abd21ae112cff4e69fd68cb00b8c2e01b8"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.8",
+      "url": "https://github.com/plasticbugs/parrot-plugin-mspacman/releases/tag/v0.1.8",
+      "published": "2026-12-02",
+      "version": "0.1.8",
+      "notes": "Changes since 0.1.7:\n\n- Press 3 on the keypad, or Home on a USB pad, to open the game's settings: lives, bonus life, difficulty and the price of a game. They're the DIP switches of the arcade machine. A change starts the game again, as if you had switched it off and on.\n- The settings are saved in `mspacman.dip` next to your MAME set. Saving them needs cart firmware 1.14 or later. With older firmware, a change lasts until you leave the game.\n\nSource: https://github.com/plasticbugs/parrot-plugin-mspacman/tree/v0.1.8"
+    },
     {
       "tag": "v0.1.7",
       "url": "https://github.com/plasticbugs/parrot-plugin-mspacman/releases/tag/v0.1.7",
@@ -116,7 +123,7 @@
     }
   ],
   "added": "2026-11-22",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "submission": null,
   "credits": "The arcade emulation is a port of MAME 0.288's code, under the BSD-3-Clause license. Its authors are:; Nicola Salmoria and Stephane Humbert, for the Pac-Man and Ms. Pac-Man driver.; Nicola Salmoria and Aaron Giles, for the Namco sound chip.; Aaron Giles, for MAME's scheduler and the watchdog.; Juer\u2026"
 }

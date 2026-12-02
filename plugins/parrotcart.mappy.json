@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.mappy",
   "name": "Mappy",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "by": "Parrot Cart",
   "description": "Emulator for the 1983 police mouse arcade game",
   "repo": "plasticbugs/parrot-plugin-mappy",
@@ -25,45 +25,45 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mappy/blob/v0.1.7/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-mappy/blob/v0.1.8/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-mappy/tree/v0.1.7",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mappy/blob/v0.1.7/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-mappy/tree/v0.1.8",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mappy/blob/v0.1.8/README.md",
   "release": {
-    "tag": "v0.1.7",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mappy/releases/tag/v0.1.7",
+    "tag": "v0.1.8",
+    "url": "https://github.com/plasticbugs/parrot-plugin-mappy/releases/tag/v0.1.8",
     "published": "2026-12-02"
   },
   "download": {
     "name": "MAPPY.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mappy/releases/download/v0.1.7/MAPPY.CVP",
-    "size": 186335,
-    "sha256": "6aa5395f9f7e26b4ea8b90bf68ee8614f8864ee7d58e71f1f537189c33f50ea7"
+    "url": "https://github.com/plasticbugs/parrot-plugin-mappy/releases/download/v0.1.8/MAPPY.CVP",
+    "size": 190881,
+    "sha256": "2178afc1817ec459e2d1da2b0ea85ef1cb5961aa0bf8b3fff745b03b61232aca"
   },
   "image": {
-    "size": 181504,
-    "sha256": "894f5bafe8600551e5decd7ea203ab5475c26eff374fb2dbafb6c36d2898976a",
+    "size": 185600,
+    "sha256": "d471a7bb2ba252608211974662bbbb3063eb8c57e35bc4df559169a8ed446606",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 4319,
-      "sha256": "4a03c00297aa5516a6cd0968823a48a1c1c8a7f46096d209a0fd473425bc4533",
-      "lines": 198
+      "size": 4769,
+      "sha256": "1c3731070a1205be7ad7e53d6a1d2786c48733fa0c4d3d023f4458fe9a094e5d",
+      "lines": 218
     },
     "web": {
       "file": "README.md",
-      "size": 4319,
-      "sha256": "5717f3a697c69df8a37be723dcdb95d569fd345f7b3f6d0782f07d6da0a7bf06",
-      "url": "https://github.com/plasticbugs/parrot-plugin-mappy/blob/v0.1.7/README.md"
+      "size": 4771,
+      "sha256": "3d5724f76abef71d14c0de00098b6b70652b16094ebbbc7022fc9465f61ad338",
+      "url": "https://github.com/plasticbugs/parrot-plugin-mappy/blob/v0.1.8/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1231,
-      "sha256": "ca8088841ca2fc888923f831d2761c99f13d292b0e94334131ae804a9ea165d5"
+      "size": 1234,
+      "sha256": "7440786ace5fe953a33dfd4b27b4c87611bc1d16e4311b0a5c0f82ebe2e08a37"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.8",
+      "url": "https://github.com/plasticbugs/parrot-plugin-mappy/releases/tag/v0.1.8",
+      "published": "2026-12-02",
+      "version": "0.1.8",
+      "notes": "Changes since 0.1.7:\n\n- Press 3 on the keypad, or Home on a USB pad, to open the game's settings: difficulty, demo sounds, bonus life, lives and coins. They're the DIP switches of the arcade machine. A change starts the game again, as if you had switched it off and on.\n- The settings are saved in `mappy.dip` next to your MAME set. Saving them needs cart firmware 1.14 or later. With older firmware, a change lasts until you leave the game.\n\nSource: https://github.com/plasticbugs/parrot-plugin-mappy/tree/v0.1.8"
+    },
     {
       "tag": "v0.1.7",
       "url": "https://github.com/plasticbugs/parrot-plugin-mappy/releases/tag/v0.1.7",
@@ -102,7 +109,7 @@
     }
   ],
   "added": "2026-11-23",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "submission": null,
   "credits": "Parts of this plugin are ports of MAME's code, or were checked against it. That code is under the BSD-3-Clause license, and its authors are:; Nicola Salmoria, for the Mappy driver, its video and the Namco I/O chips.; Nicola Salmoria and Aaron Giles, for the Namco sound chip.; Nathan Woods, for the\u2026"
 }

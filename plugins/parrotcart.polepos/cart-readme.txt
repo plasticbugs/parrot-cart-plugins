@@ -39,6 +39,11 @@ ROM by its size and contents.
 If a ROM is missing, the
 screen names it.
 
+Settings are kept in
+polepos.dip next to the set.
+Changing one restarts the
+game.
+
 CONTROLS
 
 On the ColecoVision
@@ -52,6 +57,12 @@ controller:
   accelerator. The left fire
   button is the brake.
 - Keypad * or # adds a coin.
+- Keypad 3 opens the settings
+  page: laps, game time, demo
+  sounds, speed unit, the
+  practice and extended ranks,
+  and coinage, the arcade's
+  DIP switches.
 - Press RESET on the console
   to go back to the menu, or
   hold both fire buttons and *
@@ -69,7 +80,8 @@ powered hub:
   B or ZL is the brake.
 - The R shoulder button shifts
   to HI, and L shifts to LO.
-- Minus adds a coin.
+- Minus adds a coin, and Home
+  opens the settings page.
 
 The arcade machine has no
 start button. Add a coin, then

@@ -28,6 +28,13 @@ SETUP
 3. Start Mr. Do! from the
    Plugins page in the menu.
 
+The settings are kept in
+mrdo.dip next to the set. Cart
+firmware 1.14 and later makes
+that file. With older firmware
+a change lasts until you
+switch the cart off.
+
 The files can have any names,
 because the plugin knows each
 ROM by its size and contents.
@@ -50,6 +57,17 @@ controller:
 - Keypad 1 starts a one-player
   game, and keypad 2 a
   two-player game.
+- Keypad 3 (or a USB pad's
+  Home button): the game's
+  settings, its DIP switches.
+  The stick picks one and
+  changes it, fire or 3 goes
+  back, and 0 puts back the
+  factory's settings. The game
+  doesn't start again: it
+  takes a change as it runs,
+  and new lives from the next
+  game on.
 - Press RESET on the console
   to go back to the menu, or
   hold both fire buttons and *

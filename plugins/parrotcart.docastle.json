@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.docastle",
   "name": "Mr. Do's Castle",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "by": "Parrot Cart",
   "description": "Emulator for the 1983 hammer-swinging castle arcade game",
   "repo": "plasticbugs/parrot-plugin-docastle",
@@ -25,38 +25,38 @@
   "license": {
     "spdx": null,
     "name": "See the LICENSE file",
-    "url": "https://github.com/plasticbugs/parrot-plugin-docastle/blob/v0.1.8/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-docastle/blob/v0.1.9/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-docastle/tree/v0.1.8",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-docastle/blob/v0.1.8/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-docastle/tree/v0.1.9",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-docastle/blob/v0.1.9/README.md",
   "release": {
-    "tag": "v0.1.8",
-    "url": "https://github.com/plasticbugs/parrot-plugin-docastle/releases/tag/v0.1.8",
+    "tag": "v0.1.9",
+    "url": "https://github.com/plasticbugs/parrot-plugin-docastle/releases/tag/v0.1.9",
     "published": "2026-12-02"
   },
   "download": {
     "name": "DOCASTLE.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-docastle/releases/download/v0.1.8/DOCASTLE.CVP",
-    "size": 253391,
-    "sha256": "bfbadea5606a1392eb56e9116e25369e45fbbb4f410fc642fecb6efdb02b41b7"
+    "url": "https://github.com/plasticbugs/parrot-plugin-docastle/releases/download/v0.1.9/DOCASTLE.CVP",
+    "size": 258046,
+    "sha256": "60f7470c047bf4c20729653155f586a0cfc1d9f2693889af76c96b59d77cf867"
   },
   "image": {
-    "size": 250112,
-    "sha256": "abcb07e93ecab00856747009365900c4ba0d51cadf15762120525de28d1962e8",
+    "size": 254464,
+    "sha256": "9edd30e7f0ac7a86492bf85fdc6010b8785121c4099a69db90aac42a7981549d",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2767,
-      "sha256": "285e455d498d6925a4f45344822d39997090799ce48d2be3168bb5259d96eab1",
-      "lines": 125
+      "size": 3070,
+      "sha256": "2cb4f300a321489a18505ec4c96a68f995a27be35beb62b95b6b932f505b1058",
+      "lines": 137
     },
     "web": {
       "file": "README.md",
-      "size": 6230,
-      "sha256": "2f10c6ea3a0efecbbc9165c602a19efdaa5aa093e10e9a862685584abc0853b0",
-      "url": "https://github.com/plasticbugs/parrot-plugin-docastle/blob/v0.1.8/README.md"
+      "size": 6935,
+      "sha256": "5fad64ae6bef4c00b945843e7749846c83cd79c7430f1bc94866212451124c35",
+      "url": "https://github.com/plasticbugs/parrot-plugin-docastle/blob/v0.1.9/README.md"
     }
   },
   "screenshots": [
@@ -67,6 +67,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.9",
+      "url": "https://github.com/plasticbugs/parrot-plugin-docastle/releases/tag/v0.1.9",
+      "published": "2026-12-02",
+      "version": "0.1.9",
+      "notes": "Changes since 0.1.8:\n\n- Press 3 on the keypad, or Home on a USB pad, to open the game's settings: difficulty, how hard EXTRA is, lives, a credit for the diamond, and coins. They're the DIP switches of the arcade machine. A change starts the game again, as if you had switched it off and on.\n- The settings are saved in `docastle.dip` next to your MAME set. Saving them needs cart firmware 1.14 or later. With older firmware, a change lasts until you leave the game.\n\nSource: https://github.com/plasticbugs/parrot-plugin-docastle/tree/v0.1.9"
+    },
     {
       "tag": "v0.1.8",
       "url": "https://github.com/plasticbugs/parrot-plugin-docastle/releases/tag/v0.1.8",
@@ -90,7 +97,7 @@
     }
   ],
   "added": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "submission": null,
   "credits": "MAME 0.288: the docastle driver (Brad Oliver, Nicola Salmoria and others), the HD6845S, the SN76489A, the TMS1025, the input merger, the screen's timing, the Z80 (Juergen Buchmueller, Andrei I. Holub) and the scheduler (Aaron Giles), BSD 3-Clause:; Parrot Cart plugin template and SDK, by the Parrot\u2026"
 }

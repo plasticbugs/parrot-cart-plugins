@@ -54,6 +54,15 @@ controller:
 - Keypad 1 starts the game.
   Fire starts it too.
 - Keypad 0 swaps up and down.
+- Keypad 3 opens the game's
+  settings: shields,
+  difficulty, bonus shields,
+  demo sounds and coins. The
+  stick picks one and changes
+  it, fire or 3 goes back, and
+  0 puts back the factory's
+  settings. A change starts
+  the game again.
 - Press RESET on the console
   to go back to the menu, or
   hold both fire buttons and *
@@ -72,6 +81,7 @@ powered hub:
 - Click the right stick, or
   press the capture button, to
   swap up and down.
+- Home opens the settings.
 
 At first, up on the stick aims
 down, the way a flight stick
@@ -101,6 +111,15 @@ is the same file while the set
 is in /STARWARS. If you move
 the set, move that file with
 it as starwars.nv.
+
+The settings are kept in
+starwars.dip next to the set,
+made the first time you change
+one. The game keeps them in
+starwars.nv too. Without a
+starwars.dip, the settings
+page starts from the ones in
+starwars.nv.
 
 CREDITS
 

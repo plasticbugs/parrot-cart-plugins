@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.digdug",
   "name": "Dig Dug",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 tunnel-digging arcade game",
   "repo": "plasticbugs/parrot-plugin-digdug",
@@ -25,38 +25,38 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-digdug/blob/v0.1.5/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-digdug/blob/v0.1.6/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-digdug/tree/v0.1.5",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-digdug/blob/v0.1.5/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-digdug/tree/v0.1.6",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-digdug/blob/v0.1.6/README.md",
   "release": {
-    "tag": "v0.1.5",
-    "url": "https://github.com/plasticbugs/parrot-plugin-digdug/releases/tag/v0.1.5",
+    "tag": "v0.1.6",
+    "url": "https://github.com/plasticbugs/parrot-plugin-digdug/releases/tag/v0.1.6",
     "published": "2026-12-02"
   },
   "download": {
     "name": "DIGDUG.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-digdug/releases/download/v0.1.5/DIGDUG.CVP",
-    "size": 259126,
-    "sha256": "e72b4c4f1d665f990cd1c597b3bd94ff3e181f2fa4f7a4aa0e512346806cfe9e"
+    "url": "https://github.com/plasticbugs/parrot-plugin-digdug/releases/download/v0.1.6/DIGDUG.CVP",
+    "size": 263542,
+    "sha256": "00c1567a1988325d99450ff0fff45a280ce74988aaee289e9c0b43b12d011b6f"
   },
   "image": {
-    "size": 256000,
-    "sha256": "291bf1e62ada950ce5538fac73dcaa8fa2f2b99f679a5d4414682a11d85da026",
+    "size": 260096,
+    "sha256": "0fd762c9c11e0c3abe09a4c6025861f7e553732bb3ea6ae5033c70760e6a8986",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2614,
-      "sha256": "ef85d0aab5409100ef84017ade5e80134253952c2789dbc17e1f0b6981cd79c6",
-      "lines": 118
+      "size": 2934,
+      "sha256": "0d12605cb97e3ba919106e34ec98ee647a7ac36ea3349f1ce0e7dcf54dd2bf8a",
+      "lines": 130
     },
     "web": {
       "file": "README.md",
-      "size": 5430,
-      "sha256": "43ac9257acf7c32f1cd640529a20ccc4b8b80c7413a2a556302a28e4dc9954c8",
-      "url": "https://github.com/plasticbugs/parrot-plugin-digdug/blob/v0.1.5/README.md"
+      "size": 6121,
+      "sha256": "5e4f695649d14d576ab6a63c550dc1732520542ea7ed65bd68b1634f1e22091c",
+      "url": "https://github.com/plasticbugs/parrot-plugin-digdug/blob/v0.1.6/README.md"
     }
   },
   "screenshots": [
@@ -67,6 +67,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.6",
+      "url": "https://github.com/plasticbugs/parrot-plugin-digdug/releases/tag/v0.1.6",
+      "published": "2026-12-02",
+      "version": "0.1.6",
+      "notes": "Changes since 0.1.5:\n\n- Press 3 on the keypad, or Home on a USB pad, to open the game's settings: lives, bonus life, difficulty, continue, demo sounds and the price of a game. They're the DIP switches of the arcade machine. A change starts the game again. Your high scores are kept.\n- The settings are saved in `digdug.dip` next to your MAME set.\n\nSource: https://github.com/plasticbugs/parrot-plugin-digdug/tree/v0.1.6"
+    },
     {
       "tag": "v0.1.5",
       "url": "https://github.com/plasticbugs/parrot-plugin-digdug/releases/tag/v0.1.5",
@@ -90,7 +97,7 @@
     }
   ],
   "added": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "submission": null,
   "credits": "MAME's Dig Dug driver (galaga.cpp, digdug.cpp), by Nicola Salmoria, BSD 3-Clause:; MAME's Z80 (Juergen Buchmueller, Andrei I. Holub), MB88xx (Ernesto Corvi), Namco 06XX, 51XX and 53XX (Mike Harris, Aaron Giles), ER-2055 (Aaron Giles), Namco WSG sound (Nicola Salmoria, Aaron Giles), scheduler (Aaron\u2026"
 }

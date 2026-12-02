@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.jrpacman",
   "name": "Jr. Pac-Man",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "by": "Parrot Cart",
   "description": "Emulator for the 1983 scrolling maze arcade game",
   "repo": "plasticbugs/parrot-plugin-jrpacman",
@@ -25,38 +25,38 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/blob/v0.1.6/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/blob/v0.1.7/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/tree/v0.1.6",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/blob/v0.1.6/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/tree/v0.1.7",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/blob/v0.1.7/README.md",
   "release": {
-    "tag": "v0.1.6",
-    "url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/releases/tag/v0.1.6",
+    "tag": "v0.1.7",
+    "url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/releases/tag/v0.1.7",
     "published": "2026-12-02"
   },
   "download": {
     "name": "JRPACMAN.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/releases/download/v0.1.6/JRPACMAN.CVP",
-    "size": 277052,
-    "sha256": "1d8a427131ea3001ab582832f00a193f3a65d058d359764e0f29f0e318aa1ac6"
+    "url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/releases/download/v0.1.7/JRPACMAN.CVP",
+    "size": 281826,
+    "sha256": "8c237247fc295dcad62af43d9cee4230068332473d86e3803eb3a321b7ad226d"
   },
   "image": {
-    "size": 272384,
-    "sha256": "08db80d6dc96ca18d07a949642fe22d13d2b7ae76091d1d08049141bf096cc74",
+    "size": 276480,
+    "sha256": "fc6d3e240197c04728cfeefe5245a30a99e7df0ab5b85ec51eef4a6110a4cd0d",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 4156,
-      "sha256": "1c3d6bf73806a25f2d33e9912bdfbcf5819ccf55ccd3c35d9fa927f471da87f2",
-      "lines": 190
+      "size": 4834,
+      "sha256": "e34ac8af4b59d8c1ca68f1777dfff936f5cfc5955e3fe2d140ca2f2e63fb77aa",
+      "lines": 215
     },
     "web": {
       "file": "README.md",
-      "size": 4044,
-      "sha256": "8fd6912f5c0ac1b9f8e434919d5cfd352e15c5b7c88dfbcfd9aba0de67189147",
-      "url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/blob/v0.1.6/README.md"
+      "size": 4706,
+      "sha256": "be9ac61a216b952eeb25620c91c9321799162f56365a4391325166d3897135b8",
+      "url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/blob/v0.1.7/README.md"
     }
   },
   "screenshots": [
@@ -68,6 +68,13 @@
   ],
   "history": [
     {
+      "tag": "v0.1.7",
+      "url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/releases/tag/v0.1.7",
+      "published": "2026-12-02",
+      "version": "0.1.7",
+      "notes": "Changes since 0.1.6:\n\n- Press 3 on the keypad, or Home on a USB pad, to open the game's settings: lives, bonus life, difficulty and coins. They're the DIP switches of the arcade machine. A change starts the game again, as if you had switched it off and on.\n- The settings are saved in `jrpacman.dip` next to your MAME set. Saving them needs cart firmware 1.14 or later. With older firmware, a change lasts until you leave the game.\n\nSource: https://github.com/plasticbugs/parrot-plugin-jrpacman/tree/v0.1.7"
+    },
+    {
       "tag": "v0.1.6",
       "url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/releases/tag/v0.1.6",
       "published": "2026-12-02",
@@ -76,7 +83,7 @@
     }
   ],
   "added": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "submission": null,
   "credits": "MAME 0.288, BSD 3-Clause:; Jr. Pac-Man's board, from jrpacman.cpp and pacman.cpp by Nicola Salmoria, with the decryption table by David Caldwell; the Z80, by Juergen Buchmueller and Andrei I. Holub; the scheduler, by Aaron Giles; Namco's sound chip, by Nicola Salmoria and Aaron Giles; the colour we\u2026"
 }

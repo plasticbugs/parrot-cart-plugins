@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.junglek",
   "name": "Jungle King",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 vine-swinging arcade game",
   "repo": "plasticbugs/parrot-plugin-junglek",
@@ -25,38 +25,38 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-junglek/blob/v0.1.5/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-junglek/blob/v0.1.6/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-junglek/tree/v0.1.5",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-junglek/blob/v0.1.5/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-junglek/tree/v0.1.6",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-junglek/blob/v0.1.6/README.md",
   "release": {
-    "tag": "v0.1.5",
-    "url": "https://github.com/plasticbugs/parrot-plugin-junglek/releases/tag/v0.1.5",
+    "tag": "v0.1.6",
+    "url": "https://github.com/plasticbugs/parrot-plugin-junglek/releases/tag/v0.1.6",
     "published": "2026-12-02"
   },
   "download": {
     "name": "JUNGLEK.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-junglek/releases/download/v0.1.5/JUNGLEK.CVP",
-    "size": 239465,
-    "sha256": "1c5bafc4ddf7bda2ef06f8601100532444d7eb5942c26167c1e635dbfc073f27"
+    "url": "https://github.com/plasticbugs/parrot-plugin-junglek/releases/download/v0.1.6/JUNGLEK.CVP",
+    "size": 244988,
+    "sha256": "5c0d1e9078aab851de181b25089eb1a88276cfa8b4118f3615ffa0ed6f8d808a"
   },
   "image": {
-    "size": 234496,
-    "sha256": "f7490b61198c8ec43298378aff0732e84085ba25233f822c932c5ad3e58ef131",
+    "size": 238848,
+    "sha256": "8443b63cbb5b5eef653ea2a50cd86a9e5a319725e5a0f28c056536ad2fe769eb",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 4457,
-      "sha256": "ca456d5c582e18f76edb2b3e361486aae2c656ef5c90797baf03acd0c9054628",
-      "lines": 197
+      "size": 5628,
+      "sha256": "b9c19f50fa48b2b89f13e3009f965239a333a70982962595a7997cc6b8150b82",
+      "lines": 239
     },
     "web": {
       "file": "README.md",
-      "size": 4369,
-      "sha256": "1092ed5e396384a3679c60ad71fe8d66d2a1bd545e67ea9093b7524f083096c6",
-      "url": "https://github.com/plasticbugs/parrot-plugin-junglek/blob/v0.1.5/README.md"
+      "size": 5474,
+      "sha256": "cff0033f23f97104caab4f99508db7d21965d12f60838ea3507811a07e0e342e",
+      "url": "https://github.com/plasticbugs/parrot-plugin-junglek/blob/v0.1.6/README.md"
     }
   },
   "screenshots": [
@@ -67,6 +67,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.6",
+      "url": "https://github.com/plasticbugs/parrot-plugin-junglek/releases/tag/v0.1.6",
+      "published": "2026-12-02",
+      "version": "0.1.6",
+      "notes": "Changes since 0.1.5:\n\n- Press 3 on the keypad, or Home on a USB pad, to open the game's settings: lives, extra life, finish bonus and the price of a game. They're the DIP switches of the arcade machine. A change starts the game again, as if you had switched it off and on.\n- The settings are saved in `junglek.dip` next to your MAME set. Saving them needs cart firmware 1.14 or later. With older firmware, a change lasts until you leave the game.\n\nSource: https://github.com/plasticbugs/parrot-plugin-junglek/tree/v0.1.6"
+    },
     {
       "tag": "v0.1.5",
       "url": "https://github.com/plasticbugs/parrot-plugin-junglek/releases/tag/v0.1.5",
@@ -90,7 +97,7 @@
     }
   ],
   "added": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "submission": null,
   "credits": "MAME 0.288's Taito SJ driver (taitosj.cpp, taitosjm.cpp, taitosjv.cpp), by Nicola Salmoria, BSD 3-Clause:; MAME 0.288's Z80, by Juergen Buchmueller and Andrei I. Holub, BSD 3-Clause, as the kit's lib/z80:; MAME 0.288's AY-3-8910, by Couriersud, BSD 3-Clause, as the kit's lib/ay8910:; MAME 0.288's s\u2026"
 }

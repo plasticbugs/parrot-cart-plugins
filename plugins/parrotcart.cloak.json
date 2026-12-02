@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.cloak",
   "name": "Cloak & Dagger",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "by": "Parrot Cart",
   "description": "Emulator for the 1983 twin-stick spy arcade game",
   "repo": "plasticbugs/parrot-plugin-cloak",
@@ -25,45 +25,45 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-cloak/blob/v0.1.9/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-cloak/blob/v0.1.10/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-cloak/tree/v0.1.9",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-cloak/blob/v0.1.9/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-cloak/tree/v0.1.10",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-cloak/blob/v0.1.10/README.md",
   "release": {
-    "tag": "v0.1.9",
-    "url": "https://github.com/plasticbugs/parrot-plugin-cloak/releases/tag/v0.1.9",
+    "tag": "v0.1.10",
+    "url": "https://github.com/plasticbugs/parrot-plugin-cloak/releases/tag/v0.1.10",
     "published": "2026-12-02"
   },
   "download": {
     "name": "CLOAK.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-cloak/releases/download/v0.1.9/CLOAK.CVP",
-    "size": 281053,
-    "sha256": "a7d26aa9889c05de48c04b7f1ef80eaf30b3fad94eb001c9ff27e86729788696"
+    "url": "https://github.com/plasticbugs/parrot-plugin-cloak/releases/download/v0.1.10/CLOAK.CVP",
+    "size": 286237,
+    "sha256": "435d0209701e771a670750e00c74c2691b0256b1b2de2fb8974d3e91d08a7f07"
   },
   "image": {
-    "size": 276992,
-    "sha256": "c9f87443ad44fe88fda570ab8a97b34909b0eb3ab142b5f587789ed2c961c182",
+    "size": 281600,
+    "sha256": "bd8da1805330f3c641075185c77696190f59a9dda4943e1d418ec0764ac6fa85",
     "kind": "xip"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3549,
-      "sha256": "00c7f7a3f6563e7eb84c8e1226f01f1793f05d152f2d71b4e3a39dd224a53da6",
-      "lines": 161
+      "size": 4125,
+      "sha256": "0f6f1776531a71f5ad4e79eb7d6c9c4388ae18c2f2b4110e0279ac6c5329193c",
+      "lines": 184
     },
     "web": {
       "file": "README.md",
-      "size": 4318,
-      "sha256": "ab53c0a8922a8e8642984199b7d4be036a66d04a0f1ed908f2c62942c38c39e6",
-      "url": "https://github.com/plasticbugs/parrot-plugin-cloak/blob/v0.1.9/README.md"
+      "size": 6061,
+      "sha256": "a3d864d6930576404ce214d98f71ec3fa1f22978258b5bafeaa91cfb83793430",
+      "url": "https://github.com/plasticbugs/parrot-plugin-cloak/blob/v0.1.10/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1247,
-      "sha256": "4d544b7a9b8e62b22ca7dd5737ce1a897dc11b0ad2df20014c8d8e6a3d088083"
+      "size": 1250,
+      "sha256": "03be787c5f105f7d38e113c69dc2a5b0d03e9f78799505264652e2a68e5b8b36"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.10",
+      "url": "https://github.com/plasticbugs/parrot-plugin-cloak/releases/tag/v0.1.10",
+      "published": "2026-12-02",
+      "version": "0.1.10",
+      "notes": "Changes since 0.1.9:\n\n- Press 3 on the keypad, or Home on a USB pad, to open the game's settings: lives, extra lives, free games, difficulty and coins. They're the DIP switches of the arcade machine. A change starts the game again. Your high scores are kept.\n- The settings are saved in `cloak.dip` next to your MAME set.\n\nSource: https://github.com/plasticbugs/parrot-plugin-cloak/tree/v0.1.10"
+    },
     {
       "tag": "v0.1.9",
       "url": "https://github.com/plasticbugs/parrot-plugin-cloak/releases/tag/v0.1.9",
@@ -116,7 +123,7 @@
     }
   ],
   "added": "2026-11-22",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "submission": null,
   "credits": "The arcade emulation is a port of MAME 0.288's code, under the BSD-3-Clause license. Its authors are:; Dan Boris and Mirko Buffoni, for the Cloak & Dagger driver.; Olivier Galibert, for the 6502 CPU.; Brad Oliver, Eric Smith and Juergen Buchmueller, for the POKEY sound chip.; Aaron Giles, for MAME'\u2026"
 }

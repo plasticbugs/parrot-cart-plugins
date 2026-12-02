@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.galaga",
   "name": "Galaga",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "by": "Parrot Cart",
   "description": "Emulator for the 1981 space arcade shooter",
   "repo": "plasticbugs/parrot-plugin-galaga",
@@ -25,38 +25,38 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-galaga/blob/v0.1.6/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-galaga/blob/v0.1.7/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-galaga/tree/v0.1.6",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-galaga/blob/v0.1.6/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-galaga/tree/v0.1.7",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-galaga/blob/v0.1.7/README.md",
   "release": {
-    "tag": "v0.1.6",
-    "url": "https://github.com/plasticbugs/parrot-plugin-galaga/releases/tag/v0.1.6",
+    "tag": "v0.1.7",
+    "url": "https://github.com/plasticbugs/parrot-plugin-galaga/releases/tag/v0.1.7",
     "published": "2026-12-02"
   },
   "download": {
     "name": "GALAGA.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-galaga/releases/download/v0.1.6/GALAGA.CVP",
-    "size": 276180,
-    "sha256": "c1e8fd76b352e40529a47bd3a75591f878def3fc703e9c0a509c7869de97f93e"
+    "url": "https://github.com/plasticbugs/parrot-plugin-galaga/releases/download/v0.1.7/GALAGA.CVP",
+    "size": 266904,
+    "sha256": "f9bf1fc985d38a02b1b715720f0a5f6e50a2b3926ed24de5a34f3efa69141304"
   },
   "image": {
-    "size": 273152,
-    "sha256": "e76cbe367ccff16d2689f73396740a3a78b5574183777d87efbfc19b09242fed",
+    "size": 263680,
+    "sha256": "086ee654cb2d4f2f35e6ed64fd2c1d7e872c86064e4be9d27519474ed9917532",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2516,
-      "sha256": "8a47f54dcf2c7c7f6bc6ba7bfbf3840eb806a45edaf40a8379f6577bf1671275",
-      "lines": 113
+      "size": 2712,
+      "sha256": "d3891e504180a78984081ec860143136976038e54a9562ed5ea5aa2a05c09285",
+      "lines": 121
     },
     "web": {
       "file": "README.md",
-      "size": 6679,
-      "sha256": "c03383226e8ebe8c57a3925e4a647c059c5ae86a172dabe58bd830fa515265d9",
-      "url": "https://github.com/plasticbugs/parrot-plugin-galaga/blob/v0.1.6/README.md"
+      "size": 7396,
+      "sha256": "7e4166889939c3a9cc091a14833698d6ba0169ea31a6cf46f38c72f48590e1f5",
+      "url": "https://github.com/plasticbugs/parrot-plugin-galaga/blob/v0.1.7/README.md"
     }
   },
   "screenshots": [
@@ -67,6 +67,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.7",
+      "url": "https://github.com/plasticbugs/parrot-plugin-galaga/releases/tag/v0.1.7",
+      "published": "2026-12-02",
+      "version": "0.1.7",
+      "notes": "Changes since 0.1.6:\n\n- Press 3 on the keypad, or Home on a USB pad, to open the game's settings: difficulty, lives, bonus life, demo sounds and coins. They're the DIP switches of the arcade machine. A change starts the game again, as if you had switched it off and on.\n- The settings are saved in `galaga.dip` next to your MAME set.\n\nSource: https://github.com/plasticbugs/parrot-plugin-galaga/tree/v0.1.7"
+    },
     {
       "tag": "v0.1.6",
       "url": "https://github.com/plasticbugs/parrot-plugin-galaga/releases/tag/v0.1.6",
@@ -90,7 +97,7 @@
     }
   ],
   "added": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "submission": null,
   "credits": "MAME 0.288, BSD 3-Clause: the Galaga driver (Nicola Salmoria), the 06XX and 51XX (Mike Harris, Aaron Giles), the 54XX (Aaron Giles), the starfield (Robert Hildinger), the sound circuit (Derrick Renaud, K.Wilkins), the MB88 (Ernesto Corvi), the WSG (Nicola Salmoria, Aaron Giles), the Z80 (Juergen Bu\u2026"
 }

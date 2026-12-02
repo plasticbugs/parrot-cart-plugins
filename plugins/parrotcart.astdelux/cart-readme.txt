@@ -20,6 +20,17 @@ CONTROLS
 - * or #: coin
 - 1 or 2: start a game for one
   or two players
+- 3 (or a USB pad's Home
+  button): the game's
+  settings, its DIP switches.
+  The stick picks one and
+  changes it, fire or 3 goes
+  back, and 0 puts back the
+  factory's settings. A change
+  takes as the game runs, with
+  no restart: the language at
+  once, the lives and the
+  bonus from the next game.
 - RESET, or both fire buttons
   and * held for 2 seconds:
   back to the cart's menu
@@ -68,7 +79,11 @@ WHAT IT NEEDS
   those scores, copy that file
   next to the set as
   astdelux.nv.
-- The DIP switches are MAME's
+- The settings are kept in
+  astdelux.dip next to the
+  set, made the first time you
+  change one. Until then the
+  DIP switches are MAME's
   defaults: English, lives
   2-4, 1 coin 1 credit, easy,
   a bonus ship at 10000.

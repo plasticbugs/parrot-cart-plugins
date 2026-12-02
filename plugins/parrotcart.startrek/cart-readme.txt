@@ -54,6 +54,8 @@ controller:
 - Keypad 1 starts a one-player
   game, and keypad 2 a
   two-player game.
+- Keypad 3 opens the settings
+  page.
 - Press RESET on the console
   to go back to the menu, or
   hold both fire buttons and *
@@ -74,6 +76,18 @@ powered hub:
   is warp.
 - Minus adds a coin, and plus
   starts a one-player game.
+- Home opens the settings
+  page.
+
+The settings page has the
+arcade's DIP switches: the
+demo sounds, the photon
+torpedoes, the difficulty, the
+bonus life and the coins. A
+change starts the game again
+and is kept in startrek.dip
+next to the set, with cart
+firmware 1.14 or later.
 
 The arcade game has a spinner
 to turn the ship. Holding the

@@ -18,6 +18,8 @@ CONTROLS
   game (the pad's plus button)
 - Keypad 2: start a two-player
   game
+- Keypad 3: the settings page
+  (the pad's Home button)
 - Either controller plays. In
   a two-player game the
   players take turns, as on
@@ -25,6 +27,16 @@ CONTROLS
 - RESET, or both fire buttons
   and * held for 2 seconds:
   back to the cart's menu
+
+The settings page has the
+arcade's DIP switches: the
+difficulty, how hard EXTRA is,
+the lives, a credit for the
+diamond, and the coins. A
+change starts the game again
+and is kept in docastle.dip
+next to the set, with cart
+firmware 1.14 or later.
 
 WHAT IT NEEDS
 

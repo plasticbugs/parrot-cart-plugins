@@ -36,6 +36,12 @@ screen names it. Only MAME's
 timeplt set works. The clones
 have different ROMs.
 
+Settings are kept in
+timeplt.dip next to the set,
+with cart firmware 1.14 or
+later. Changing one restarts
+the game.
+
 CONTROLS
 
 On the ColecoVision
@@ -48,6 +54,11 @@ controller:
 - Keypad 1 starts a one-player
   game, and keypad 2 a
   two-player game.
+- Keypad 3 opens the settings
+  page: lives, bonus life,
+  difficulty, demo sounds and
+  coinage, the arcade's DIP
+  switches.
 - Press RESET on the console
   to go back to the menu, or
   hold both fire buttons and *
@@ -60,8 +71,10 @@ powered hub:
 - The D-pad or the left stick
   steers.
 - Any face button fires.
-- Minus adds a coin, and plus
-  starts a one-player game.
+- Minus adds a coin, plus
+  starts a one-player game,
+  and Home opens the settings
+  page.
 
 THE PICTURE AND THE SOUND
 
