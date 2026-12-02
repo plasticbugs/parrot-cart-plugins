@@ -115,6 +115,13 @@ CREDITS
   contributors, MIT:
   https://github.com/hathach/t
   inyusb
+- OGX-Mini's Xbox pad drivers,
+  by wiredOpposite,
+  OpenStickCommunity, Jason
+  Skuby and Ryan Wendland,
+  MIT:
+  https://github.com/wiredoppo
+  site/OGX-Mini
 - Raspberry Pi Pico SDK, BSD
   3-Clause:
   https://github.com/raspberry
@@ -123,6 +130,10 @@ CREDITS
 Source:
 https://github.com/plasticbugs
 /parrot-plugin-atari7800
+
+Atari 7800 is a trademark of
+its owner. This plugin isn't
+made or approved by them.
 
 LICENSE
 

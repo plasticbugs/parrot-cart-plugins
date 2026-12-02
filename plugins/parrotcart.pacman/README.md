@@ -5,7 +5,7 @@ This plugin plays Namco's 1980 Pac-Man arcade game, Midway's version, on the Col
 ## Setup
 
 1. Copy `PACMAN.CVP` into the `/PLUGINS` folder on the card.
-2. Make a folder named `/PACMAN` and put MAME's `pacman.zip` in it as it is, or the files from it loose. You can also put the zip in the card's top folder as `/PACMAN.ZIP`.
+2. Put MAME's `pacman.zip` anywhere on the card, as it is, or the files from it loose. The cart looks for `/ARCADE/pacman.zip` first. If it isn't there, the cart asks you to pick it the first time and remembers where it is. For loose files, pick any one of them. Cart firmware older than 1.11 looks only in `/ARCADE`, `/PACMAN` and `/PACMAN.ZIP`.
 3. Start Pac-Man from the Plugins page in the menu.
 
 The files can have any names, because the plugin knows each ROM by its size and contents. If a ROM is missing, the screen names it.
@@ -50,7 +50,7 @@ The arcade emulation is a port of MAME 0.288's code, under the BSD-3-Clause lice
 - AJR, for the 74LS259 latch.
 - Couriersud, for the resistor network colors.
 
-You can find MAME at https://www.mamedev.org. The zip reader follows Mark Adler's puff, from zlib. USB support comes from TinyUSB by Ha Thach, under the MIT license.
+You can find MAME at https://www.mamedev.org. The zip reader follows Mark Adler's puff, from zlib. USB support comes from TinyUSB by Ha Thach, under the MIT license. The Xbox pad support is ported from OGX-Mini by wiredOpposite, OpenStickCommunity, Jason Skuby and Ryan Wendland, under the MIT license.
 
 The plugin itself is by Parrot Cart, and it's free. Its source is in this repository, https://github.com/plasticbugs/parrot-plugin-pacman.
 

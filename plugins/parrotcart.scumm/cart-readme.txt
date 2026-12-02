@@ -176,3 +176,9 @@ CREDITS
   Parrot Cart. Its full source
   is linked next to its
   download.
+
+SCUMM, Monkey Island and
+Indiana Jones are trademarks
+of their owners. This plugin
+isn't made or approved by
+them.

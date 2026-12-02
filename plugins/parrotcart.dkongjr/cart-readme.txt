@@ -25,14 +25,23 @@ CONTROLS
 
 WHAT IT NEEDS
 
-- MAME's dkongjr set, as
-  dkongjr.zip or its loose
-  files, in /DKONGJR on the
-  card. The plugin finds the
-  files by their CRC, so their
-  names don't matter. If any
-  are missing, it lists them
-  on the screen.
+- MAME's dkongjr set can go
+  anywhere on the card, as
+  dkongjr.zip or as its loose
+  files. The cart looks for
+  /ARCADE/dkongjr.zip first.
+  If it isn't there, the cart
+  asks you to pick it the
+  first time and remembers
+  where it is. For loose
+  files, pick any one of them.
+  The plugin finds the files
+  by their CRC, so their names
+  don't matter. If any are
+  missing, it lists them on
+  the screen. Cart firmware
+  older than 1.11 looks only
+  in /ARCADE and /DKONGJR.
 - A USB pad is optional. It
   needs a powered hub between
   it and the cart.
@@ -76,6 +85,13 @@ CREDITS
   contributors, MIT:
   https://github.com/hathach/t
   inyusb
+- OGX-Mini's Xbox pad drivers,
+  by wiredOpposite,
+  OpenStickCommunity, Jason
+  Skuby and Ryan Wendland,
+  MIT:
+  https://github.com/wiredoppo
+  site/OGX-Mini
 - Raspberry Pi Pico SDK, BSD
   3-Clause:
   https://github.com/raspberry

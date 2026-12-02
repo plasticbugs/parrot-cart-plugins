@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.lua",
   "name": "Lua",
-  "version": "0.1.6",
+  "version": "0.1.8",
   "by": "Parrot Cart",
   "description": "Write and run Lua programs on the console",
   "repo": "plasticbugs/parrot-plugin-lua",
@@ -29,38 +29,38 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-lua/blob/v0.1.6/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-lua/blob/v0.1.8/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-lua/tree/v0.1.6",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-lua/blob/v0.1.6/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-lua/tree/v0.1.8",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-lua/blob/v0.1.8/README.md",
   "release": {
-    "tag": "v0.1.6",
-    "url": "https://github.com/plasticbugs/parrot-plugin-lua/releases/tag/v0.1.6",
-    "published": "2026-11-29"
+    "tag": "v0.1.8",
+    "url": "https://github.com/plasticbugs/parrot-plugin-lua/releases/tag/v0.1.8",
+    "published": "2026-12-02"
   },
   "download": {
     "name": "LUA.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-lua/releases/download/v0.1.6/LUA.CVP",
-    "size": 259478,
-    "sha256": "42e62a4ad9580f724758776489a3b321f6797dbc47127d098107d38416202c34"
+    "url": "https://github.com/plasticbugs/parrot-plugin-lua/releases/download/v0.1.8/LUA.CVP",
+    "size": 270134,
+    "sha256": "04c849188ae8b235f6495808282de8563cf51b5b2873ec9d8f8ed7fa70a6b46a"
   },
   "image": {
-    "size": 256768,
-    "sha256": "33a0a25e823fbcf108b629b66eca8b78e410ed56461c047447c94c7cee5d6c0d",
+    "size": 267264,
+    "sha256": "0d940009146e58265ff2b3894f3282952df8a969658fc276f991967a47b93f8c",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2198,
-      "sha256": "aa5ec3c166e3e867f6a8c5f665524aaaf78f42ed11af993b518d306188877497",
-      "lines": 110
+      "size": 2358,
+      "sha256": "58f57750f4bab39aa35c3244bdeec2d2cde0b3607726d4182549a48f806a2c76",
+      "lines": 117
     },
     "web": {
       "file": "README.md",
-      "size": 3619,
-      "sha256": "3de8cc7697a15b45e62b5c0d6cee391f06228ceb51f0fc78a8995f8cae14a155",
-      "url": "https://github.com/plasticbugs/parrot-plugin-lua/blob/v0.1.6/README.md"
+      "size": 3768,
+      "sha256": "affec6afa685621c2a2fd71ac39efe2642d89352006101cab726b6eeded94db0",
+      "url": "https://github.com/plasticbugs/parrot-plugin-lua/blob/v0.1.8/README.md"
     }
   },
   "screenshots": [
@@ -81,6 +81,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.8",
+      "url": "https://github.com/plasticbugs/parrot-plugin-lua/releases/tag/v0.1.8",
+      "published": "2026-12-02",
+      "version": "0.1.8",
+      "notes": "Changes since 0.1.6:\n\n- Fixes the stray lines and screen glitches on consoles without the Super Game Module.\n- More USB pads work: Xbox 360, Xbox One and Series pads, and the Logitech F310 in either mode. Pads that showed up but never sent their buttons work now too. The Xbox pad support is ported from OGX-Mini (MIT).\n\nSource: https://github.com/plasticbugs/parrot-plugin-lua/tree/v0.1.8"
+    },
     {
       "tag": "v0.1.6",
       "url": "https://github.com/plasticbugs/parrot-plugin-lua/releases/tag/v0.1.6",
@@ -111,7 +118,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-11-28",
+  "updated": "2026-12-01",
   "submission": null,
-  "credits": "Lua 5.4.8, by Roberto Ierusalimschy, Luiz Henrique de Figueiredo and Waldemar Celes at PUC-Rio, MIT:; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by Ha Thach and contributors, MIT:; Raspberry Pi Pico SDK, BSD 3-Clause: Source"
+  "credits": "Lua 5.4.8, by Roberto Ierusalimschy, Luiz Henrique de Figueiredo and Waldemar Celes at PUC-Rio, MIT:; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by Ha Thach and contributors, MIT:; OGX-Mini's Xbox pad drivers, by wiredOpposite, OpenStickCommunity, Jason Sku\u2026"
 }

@@ -11,12 +11,20 @@ SETUP
 1. Copy MRDO.CVP into the
    /PLUGINS folder on the
    card.
-2. Make a folder named /MRDO
-   and put MAME's mrdo.zip in
-   it as it is, or the files
-   from it loose. You can also
-   put the zip in the card's
-   top folder as /MRDO.ZIP.
+2. Put MAME's mrdo.zip
+   anywhere on the card, as it
+   is, or the files from it
+   loose. The cart looks for
+   /ARCADE/mrdo.zip first. If
+   it isn't there, the cart
+   asks you to pick it the
+   first time and remembers
+   where it is. For loose
+   files, pick any one of
+   them. Cart firmware older
+   than 1.11 looks only in
+   /ARCADE, /MRDO and
+   /MRDO.ZIP.
 3. Start Mr. Do! from the
    Plugins page in the menu.
 
@@ -129,7 +137,12 @@ zip reader follows Mark
 Adler's puff, from zlib. USB
 support comes from TinyUSB by
 Ha Thach, under the MIT
-license.
+license. The Xbox pad support
+is ported from OGX-Mini by
+wiredOpposite,
+OpenStickCommunity, Jason
+Skuby and Ryan Wendland, under
+the MIT license.
 
 The plugin itself is by Parrot
 Cart, and it's free. Its

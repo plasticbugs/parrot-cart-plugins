@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.vectrex",
   "name": "Vectrex",
-  "version": "0.1.8",
+  "version": "0.1.10",
   "by": "Parrot Cart",
   "description": "Emulator for the vector-based home console",
   "repo": "plasticbugs/parrot-plugin-vectrex",
@@ -29,45 +29,45 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/blob/v0.1.8/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/blob/v0.1.10/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-vectrex/tree/v0.1.8",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-vectrex/blob/v0.1.8/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-vectrex/tree/v0.1.10",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-vectrex/blob/v0.1.10/README.md",
   "release": {
-    "tag": "v0.1.8",
-    "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/releases/tag/v0.1.8",
-    "published": "2026-11-29"
+    "tag": "v0.1.10",
+    "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/releases/tag/v0.1.10",
+    "published": "2026-12-02"
   },
   "download": {
     "name": "VECTREX.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/releases/download/v0.1.8/VECTREX.CVP",
-    "size": 177341,
-    "sha256": "dce506a06c805bc7d1940cc0ef3053030c3e97e170860d7221b6ad81936c30de"
+    "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/releases/download/v0.1.10/VECTREX.CVP",
+    "size": 187830,
+    "sha256": "396c9783cc9645560a083025ea7d5aec9d36ee827a6943cbb33d0947895c912f"
   },
   "image": {
-    "size": 174336,
-    "sha256": "0c0f55e4b1fd02703e6314859c860b33e5a182aff09252418aec8382b684d169",
+    "size": 184576,
+    "sha256": "580b00bb12c83c6db356c8a0bd6c6e9d2921cfbebe4e78abaaf5a2bcb1dd4b5c",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2493,
-      "sha256": "05bd68bde2b5f2608be0399e0c3620658bbdd651ae9c7953c83032e84b37a03a",
-      "lines": 117
+      "size": 2742,
+      "sha256": "5c6546615acb6817fd2a276745f6a0154145b15bf1e70d8a3d93c0f935810f65",
+      "lines": 128
     },
     "web": {
       "file": "README.md",
-      "size": 3181,
-      "sha256": "bb8dac492685bc1c63cd93b32e82e6fced12d8c8e5dd277b2e0f85183ab09b2f",
-      "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/blob/v0.1.8/README.md"
+      "size": 3419,
+      "sha256": "6710f08277cbdebbcf5cfd72d396410320d650737f4b2bc939d0f88ed6d19519",
+      "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/blob/v0.1.10/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1267,
-      "sha256": "c2e6fb626afd7291191c946752f8a7ad96413a3a1ab72f4e9f28a1961907fb49"
+      "size": 1274,
+      "sha256": "c951f08627d96421d86daa6fae24743bb048673870cdd0816dcc11f027972ea6"
     },
     {
       "file": "screenshot-2.png",
@@ -76,6 +76,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.10",
+      "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/releases/tag/v0.1.10",
+      "published": "2026-12-02",
+      "version": "0.1.10",
+      "notes": "Changes since 0.1.8:\n\n- Fixes the full-screen flashes and most of the stray lines on consoles without the Super Game Module.\n- More USB pads work: Xbox 360, Xbox One and Series pads, and the Logitech F310 in either mode. Pads that showed up but never sent their buttons work now too. The Xbox pad support is ported from OGX-Mini (MIT).\n\nSource: https://github.com/plasticbugs/parrot-plugin-vectrex/tree/v0.1.10"
+    },
     {
       "tag": "v0.1.8",
       "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/releases/tag/v0.1.8",
@@ -99,7 +106,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-11-28",
+  "updated": "2026-12-01",
   "submission": null,
   "credits": "The Vectrex's VIA, beam and cartridge follow MAME's Vectrex driver by Mathis Rosenhauer and others. BSD-3-Clause. Source: https://github.com/mamedev/mame; The 6809 was written for the cart's Star Wars plugin and checked against MAME's.; MAME's licence text is in the plugin's source.; TinyUSB by Ha\u2026"
 }

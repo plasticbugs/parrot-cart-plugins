@@ -5,7 +5,7 @@ This plugin plays Namco's 1982 Pole Position arcade game on the ColecoVision. It
 ## Setup
 
 1. Copy `POLEPOS.CVP` into the `/PLUGINS` folder on the card.
-2. Make a folder named `/POLEPOS`. Put MAME's `polepos.zip` in it as it is, along with `namco51.zip`, `namco52.zip`, `namco53.zip` and `namco54.zip`. Loose files from those zips work too. You can also put the game's zip in the card's top folder as `/POLEPOS.ZIP`.
+2. Put MAME's `polepos.zip` anywhere on the card as it is, with `namco51.zip`, `namco52.zip`, `namco53.zip` and `namco54.zip` in the same folder. Loose files from those zips work too. The cart looks for `/ARCADE/polepos.zip` first. If it isn't there, the cart asks you to pick it the first time and remembers where it is. For loose files, pick any one of them. Cart firmware older than 1.11 looks only in `/ARCADE` and `/POLEPOS`, and at `/POLEPOS.ZIP`.
 3. Start Pole Position from the Plugins page in the menu.
 
 The files can have any names, because the plugin knows each ROM by its size and contents. If a ROM is missing, the screen names it.
@@ -56,7 +56,7 @@ The arcade emulation is a port of MAME 0.288's code, under the BSD-3-Clause lice
 - K. Wilkins, Couriersud, Derrick Renaud and Frank Palazzolo, for the discrete sound circuits.
 - AJR, for the 74LS259 latch.
 
-You can find MAME at https://www.mamedev.org. The zip reader follows Mark Adler's puff, from zlib. USB support comes from TinyUSB by Ha Thach, under the MIT license.
+You can find MAME at https://www.mamedev.org. The zip reader follows Mark Adler's puff, from zlib. USB support comes from TinyUSB by Ha Thach, under the MIT license. The Xbox pad support is ported from OGX-Mini by wiredOpposite, OpenStickCommunity, Jason Skuby and Ryan Wendland, under the MIT license.
 
 The plugin itself is by Parrot Cart, and it's free. Its source is in this repository, https://github.com/plasticbugs/parrot-plugin-polepos.
 

@@ -2,14 +2,14 @@
   "schema": 2,
   "id": "parrotcart.mrdo",
   "name": "Mr. Do!",
-  "version": "0.1.3",
+  "version": "0.1.6",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 digging arcade game",
   "repo": "plasticbugs/parrot-plugin-mrdo",
   "repo_id": 1468030309,
   "owner": "plasticbugs",
   "api": 1,
-  "home": "/MRDO",
+  "home": "",
   "opens": [],
   "uses": [
     "usb-host"
@@ -25,45 +25,45 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/blob/v0.1.3/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/blob/v0.1.6/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-mrdo/tree/v0.1.3",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mrdo/blob/v0.1.3/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-mrdo/tree/v0.1.6",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mrdo/blob/v0.1.6/README.md",
   "release": {
-    "tag": "v0.1.3",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/releases/tag/v0.1.3",
-    "published": "2026-11-29"
+    "tag": "v0.1.6",
+    "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/releases/tag/v0.1.6",
+    "published": "2026-12-02"
   },
   "download": {
     "name": "MRDO.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/releases/download/v0.1.3/MRDO.CVP",
-    "size": 240824,
-    "sha256": "bdddb72eafe541854212097f036564a48bb558cd6b817637074668e875df21a2"
+    "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/releases/download/v0.1.6/MRDO.CVP",
+    "size": 232961,
+    "sha256": "9ae87ac817bbaa980cab3182928c9b198d6c98b4644b9d9803fc9c59486d3152"
   },
   "image": {
-    "size": 237312,
-    "sha256": "6f8e170d3dd2f873e53b49b1a0d3a6f13fe933d3a293e56f13520c17874fa1c1",
+    "size": 229120,
+    "sha256": "0d48957568a5b71e084ef1a07340f1948add99325120fd3e24ec54b32da6e68b",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3000,
-      "sha256": "6c4d64ad1b89ffdc1add512620c310d40c72e530571fd983c5a0615ad6983a9a",
-      "lines": 142
+      "size": 3329,
+      "sha256": "7585471ed045f7b15f05acea7701b429c4a42bff6a17cfab8f1de71517a9c0cc",
+      "lines": 155
     },
     "web": {
       "file": "README.md",
-      "size": 3888,
-      "sha256": "777810d3e28865716d8c29e57df8d33c4b0bc8e8a596e0f7770c152b48edf065",
-      "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/blob/v0.1.3/README.md"
+      "size": 4197,
+      "sha256": "86dca64126bf4f4c175884a62597acee9e102b1a71b01aefef12d5f3f77a86db",
+      "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/blob/v0.1.6/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1230,
-      "sha256": "931502f453cac18580f3e991a774821fc8ef004d1edeb9716483d98fd5ecb614"
+      "size": 1226,
+      "sha256": "a198664172734c507d47d194626c8cf9a96fc54dc23bbabd73da9bf6a4a93fee"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.6",
+      "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/releases/tag/v0.1.6",
+      "published": "2026-12-02",
+      "version": "0.1.6",
+      "notes": "Changes since 0.1.3:\n\n- Your MAME set can go anywhere on the card now. With cart firmware 1.11 or later, the cart looks for `/ARCADE/mrdo.zip`, and if it isn't there it asks you to pick the set once and remembers where it is. With older firmware it looks only in `/ARCADE`, `/MRDO` and `/MRDO.ZIP`.\n- More USB pads work: Xbox 360, Xbox One and Series pads, and the Logitech F310 in either mode. Pads that showed up but never sent their buttons work now too. The Xbox pad support is ported from OGX-Mini (MIT).\n- Fixes the full-screen flashes and most of the stray lines on consoles without the Super Game Module.\n\nSource: https://github.com/plasticbugs/parrot-plugin-mrdo/tree/v0.1.6"
+    },
     {
       "tag": "v0.1.3",
       "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/releases/tag/v0.1.3",
@@ -102,7 +109,7 @@
     }
   ],
   "added": "2026-11-22",
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "submission": null,
   "credits": "The arcade emulation is a port of MAME 0.288's code, under the BSD-3-Clause license. Its authors are:; Nicola Salmoria, for the Mr. Do! driver and the SN76496 sound chip.; Juergen Buchmueller and Andrei I. Holub, for the Z80 CPU.; Aaron Giles, for MAME's scheduler, screen and tilemaps. You can find\u2026"
 }

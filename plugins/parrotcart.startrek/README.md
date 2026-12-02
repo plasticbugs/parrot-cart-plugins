@@ -5,7 +5,7 @@ This plugin lets Parrot Cart play Sega's 1982 Star Trek arcade game (Strategic O
 ## What goes on the card
 
 1. Copy `STARTREK.CVP` into the `/PLUGINS` folder.
-2. Make a folder named `/STARTREK` and put MAME's `startrek.zip` in it as it is, or the files from it loose. You can also put the zip in the card's top folder as `/STARTREK.ZIP`.
+2. Put MAME's `startrek.zip` anywhere on the card as it is, or the files from it loose. The cart looks for `/ARCADE/startrek.zip` first. If it isn't there, the cart asks you to pick it the first time and remembers where it is. For loose files, pick any one of them. Cart firmware older than 1.11 looks only in `/ARCADE` and `/STARTREK`, and at `/STARTREK.ZIP`.
 3. Start Star Trek from the menu.
 
 The plugin knows each ROM by its size and contents, so the file names don't matter. If a ROM is missing, the screen names it. Only MAME's `startrek` set works.
@@ -49,11 +49,11 @@ Parts of this plugin are ports of MAME's code, or were checked against it. That 
 - Juergen Buchmueller, for the Z80 CPU, and Andrei I. Holub for its instruction list.
 - Aaron Giles and O. Galibert, for MAME's scheduler, screen timing and sound streams.
 
-You can find MAME at https://www.mamedev.org. The zip reader follows Mark Adler's puff, from zlib. USB support comes from TinyUSB by Ha Thach, under the MIT license. The plugin is built with the Raspberry Pi Pico SDK (BSD-3-Clause) and the Parrot Cart SDK (MIT).
+You can find MAME at https://www.mamedev.org. The zip reader follows Mark Adler's puff, from zlib. USB support comes from TinyUSB by Ha Thach, under the MIT license. The Xbox pad support is ported from OGX-Mini by wiredOpposite, OpenStickCommunity, Jason Skuby and Ryan Wendland, under the MIT license. The plugin is built with the Raspberry Pi Pico SDK (BSD-3-Clause) and the Parrot Cart SDK (MIT).
 
 The plugin is by Parrot Cart, and it's free. Its source is here: https://github.com/plasticbugs/parrot-plugin-startrek
 
-Star Trek is a trademark of its owner. This plugin isn't made or approved by them or by Sega. It doesn't include any game ROMs.
+Star Trek is a trademark of its owner. This plugin isn't made or approved by them. It doesn't include any game ROMs.
 
 ## Build it yourself
 

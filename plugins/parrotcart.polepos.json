@@ -2,14 +2,14 @@
   "schema": 2,
   "id": "parrotcart.polepos",
   "name": "Pole Position",
-  "version": "0.1.6",
+  "version": "0.1.9",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 racing arcade game",
   "repo": "plasticbugs/parrot-plugin-polepos",
   "repo_id": 1468026628,
   "owner": "plasticbugs",
   "api": 1,
-  "home": "/POLEPOS",
+  "home": "",
   "opens": [],
   "uses": [
     "usb-host"
@@ -25,45 +25,45 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-polepos/blob/v0.1.6/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-polepos/blob/v0.1.9/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-polepos/tree/v0.1.6",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-polepos/blob/v0.1.6/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-polepos/tree/v0.1.9",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-polepos/blob/v0.1.9/README.md",
   "release": {
-    "tag": "v0.1.6",
-    "url": "https://github.com/plasticbugs/parrot-plugin-polepos/releases/tag/v0.1.6",
-    "published": "2026-11-29"
+    "tag": "v0.1.9",
+    "url": "https://github.com/plasticbugs/parrot-plugin-polepos/releases/tag/v0.1.9",
+    "published": "2026-12-02"
   },
   "download": {
     "name": "POLEPOS.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-polepos/releases/download/v0.1.6/POLEPOS.CVP",
-    "size": 369829,
-    "sha256": "e0ae7c31e69beec4905c7843cdfd8e4f9421a053be5dcdf42de114adf868993d"
+    "url": "https://github.com/plasticbugs/parrot-plugin-polepos/releases/download/v0.1.9/POLEPOS.CVP",
+    "size": 381440,
+    "sha256": "bca93f20a04459a03564e094c1fde841ebb170504ed0c48902ddc86779f04918"
   },
   "image": {
-    "size": 365824,
-    "sha256": "1136c2de9abc213fab084dd9a35b12111c8f2801143487b2d1141bff7a6db7db",
+    "size": 377088,
+    "sha256": "205c799f8f240e1237adbabd5a66327bcca8248bb31d97d04833e1de9cfb375d",
     "kind": "xip"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3493,
-      "sha256": "5c7ab6ae12a452e92d3f6459885f8306e5edda594e09e2fa22ec7ed99ff57f0c",
-      "lines": 161
+      "size": 3840,
+      "sha256": "4054c88079d154064ecf267fdbdff78c7d7f8327d0c4df03bbb54d999475f9bc",
+      "lines": 174
     },
     "web": {
       "file": "README.md",
-      "size": 4262,
-      "sha256": "2fee09ac1f5d9dd79b8649e1ca350a15b2f888d0f1e51885448212d8443e0a60",
-      "url": "https://github.com/plasticbugs/parrot-plugin-polepos/blob/v0.1.6/README.md"
+      "size": 4589,
+      "sha256": "87af68e1a09df7578aced9901a23fd3178d61bb5d8d11539407dfc8d07947223",
+      "url": "https://github.com/plasticbugs/parrot-plugin-polepos/blob/v0.1.9/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1280,
-      "sha256": "6c4b8606b4e3a766069e8add5fd22287a74777d4bd301340dd0a7084f98197a9"
+      "size": 1281,
+      "sha256": "45700bacc2ff6538753f130fe54fec447ab11e828fa0dd8531e2cdaba8a67215"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.9",
+      "url": "https://github.com/plasticbugs/parrot-plugin-polepos/releases/tag/v0.1.9",
+      "published": "2026-12-02",
+      "version": "0.1.9",
+      "notes": "Changes since 0.1.6:\n\n- Your MAME set can go anywhere on the card now. With cart firmware 1.11 or later, the cart looks for `/ARCADE/polepos.zip`, and if it isn't there it asks you to pick the set once and remembers where it is. With older firmware it looks only in `/ARCADE` and `/POLEPOS`, and at `/POLEPOS.ZIP`. Keep `namco51.zip`, `namco52.zip`, `namco53.zip` and `namco54.zip` in the same folder as the set.\n- More USB pads work: Xbox 360, Xbox One and Series pads, and the Logitech F310 in either mode. Pads that showed up but never sent their buttons work now too. The Xbox pad support is ported from OGX-Mini (MIT).\n- Fixes the full-screen flashes and most of the stray lines on consoles without the Super Game Module.\n\nSource: https://github.com/plasticbugs/parrot-plugin-polepos/tree/v0.1.9"
+    },
     {
       "tag": "v0.1.6",
       "url": "https://github.com/plasticbugs/parrot-plugin-polepos/releases/tag/v0.1.6",
@@ -109,7 +116,7 @@
     }
   ],
   "added": "2026-11-22",
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "submission": null,
   "credits": "The arcade emulation is a port of MAME 0.288's code, under the BSD-3-Clause license. Its authors are:; Ernesto Corvi, Juergen Buchmueller, Alex Pasadyn, Aaron Giles and Nicola Salmoria, for the Pole Position driver.; Juergen Buchmueller and Ernesto Corvi, for the Z8000 CPU.; Ernesto Corvi, for the\u2026"
 }

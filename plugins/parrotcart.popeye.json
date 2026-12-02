@@ -2,14 +2,14 @@
   "schema": 2,
   "id": "parrotcart.popeye",
   "name": "Popeye",
-  "version": "0.1.2",
+  "version": "0.1.5",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 heart-catching arcade game",
   "repo": "plasticbugs/parrot-plugin-popeye",
   "repo_id": 1476902735,
   "owner": "plasticbugs",
   "api": 1,
-  "home": "/POPEYE",
+  "home": "",
   "opens": [],
   "uses": [
     "usb-host"
@@ -25,38 +25,38 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-popeye/blob/v0.1.2/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-popeye/blob/v0.1.5/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-popeye/tree/v0.1.2",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-popeye/blob/v0.1.2/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-popeye/tree/v0.1.5",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-popeye/blob/v0.1.5/README.md",
   "release": {
-    "tag": "v0.1.2",
-    "url": "https://github.com/plasticbugs/parrot-plugin-popeye/releases/tag/v0.1.2",
-    "published": "2026-11-29"
+    "tag": "v0.1.5",
+    "url": "https://github.com/plasticbugs/parrot-plugin-popeye/releases/tag/v0.1.5",
+    "published": "2026-12-02"
   },
   "download": {
     "name": "POPEYE.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-popeye/releases/download/v0.1.2/POPEYE.CVP",
-    "size": 250277,
-    "sha256": "8861a5087869661148eedf289ffe54eb533a37ddc5aba482de9038174be1d25a"
+    "url": "https://github.com/plasticbugs/parrot-plugin-popeye/releases/download/v0.1.5/POPEYE.CVP",
+    "size": 261434,
+    "sha256": "48e44fbd3bef033799d39f195fc5845b3a2ab05e175118f779acce93002f5db0"
   },
   "image": {
-    "size": 246016,
-    "sha256": "c9503b726669b77528588bbb9bb2b70be172b031bb5be43e08c009a71ad4d6ff",
+    "size": 256768,
+    "sha256": "9f5b33e6e35b6f6ac407d6d8fa95625f0a6e2aa518c2fd863212e25f23803b6e",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3749,
-      "sha256": "05514cd0d44c0b3de2f09bcfa3bdd4f157f43cc2a59e4a917356c36cec9b5123",
-      "lines": 175
+      "size": 4154,
+      "sha256": "32c59b77d712da05bf0399da267b213b3362cc0a7158d89a4bcf8d5d9a52fa72",
+      "lines": 191
     },
     "web": {
       "file": "README.md",
-      "size": 3766,
-      "sha256": "d3714df3e0362bf2284543125358ba8a1e6a80932c846b3b1f70dc1733ac81a4",
-      "url": "https://github.com/plasticbugs/parrot-plugin-popeye/blob/v0.1.2/README.md"
+      "size": 4144,
+      "sha256": "aa22dd0fccdb9b85f1c1a13974f89bece86c925722e0ec2e299f0926c76ca263",
+      "url": "https://github.com/plasticbugs/parrot-plugin-popeye/blob/v0.1.5/README.md"
     }
   },
   "screenshots": [
@@ -67,6 +67,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.5",
+      "url": "https://github.com/plasticbugs/parrot-plugin-popeye/releases/tag/v0.1.5",
+      "published": "2026-12-02",
+      "version": "0.1.5",
+      "notes": "Changes since 0.1.2:\n\n- Your MAME set can go anywhere on the card now. With cart firmware 1.11 or later, the cart looks for `/ARCADE/popeye.zip`, and if it isn't there it asks you to pick the set once and remembers where it is. With older firmware it looks only in `/ARCADE` and `/POPEYE`, and at `/POPEYE.ZIP`.\n- More USB pads work: Xbox 360, Xbox One and Series pads, and the Logitech F310 in either mode. Pads that showed up but never sent their buttons work now too. The Xbox pad support is ported from OGX-Mini (MIT).\n- Fixes the full-screen flashes and most of the stray lines on consoles without the Super Game Module.\n\nSource: https://github.com/plasticbugs/parrot-plugin-popeye/tree/v0.1.5"
+    },
     {
       "tag": "v0.1.2",
       "url": "https://github.com/plasticbugs/parrot-plugin-popeye/releases/tag/v0.1.2",
@@ -83,7 +90,7 @@
     }
   ],
   "added": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "submission": null,
   "credits": "MAME 0.288's Popeye driver (popeye.cpp, nlpopeye.cpp), by smf, Nicola Salmoria and Couriersud, BSD 3-Clause:; MAME 0.288's Z80 (Juergen Buchmueller, Andrei I. Holub), scheduler (Aaron Giles) and AY-3-8910 (Couriersud), in C in the plugin kit's lib/, BSD 3-Clause:; Parrot Cart plugin template and SD\u2026"
 }

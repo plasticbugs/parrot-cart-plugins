@@ -2,14 +2,14 @@
   "schema": 2,
   "id": "parrotcart.astdelux",
   "name": "Asteroids Deluxe",
-  "version": "0.1.2",
+  "version": "0.1.5",
   "by": "Parrot Cart",
   "description": "Emulator for the 1980 vector-based asteroid arcade game",
   "repo": "plasticbugs/parrot-plugin-astdelux",
   "repo_id": 1476900728,
   "owner": "plasticbugs",
   "api": 1,
-  "home": "/ASTDELUX",
+  "home": "",
   "opens": [],
   "uses": [
     "usb-host"
@@ -25,38 +25,38 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/blob/v0.1.2/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/blob/v0.1.5/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-astdelux/tree/v0.1.2",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-astdelux/blob/v0.1.2/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-astdelux/tree/v0.1.5",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-astdelux/blob/v0.1.5/README.md",
   "release": {
-    "tag": "v0.1.2",
-    "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/releases/tag/v0.1.2",
-    "published": "2026-11-29"
+    "tag": "v0.1.5",
+    "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/releases/tag/v0.1.5",
+    "published": "2026-12-02"
   },
   "download": {
     "name": "ASTDELUX.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/releases/download/v0.1.2/ASTDELUX.CVP",
-    "size": 258018,
-    "sha256": "a0226421ac3da90e32e01bab78d5ea15daaaedec272bd35c45b320057e97052d"
+    "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/releases/download/v0.1.5/ASTDELUX.CVP",
+    "size": 269306,
+    "sha256": "748c3f78afe8d3f137859befeddab0249b3eff4b8a74cf8c5bbce186b18436d6"
   },
   "image": {
-    "size": 254720,
-    "sha256": "7b71a42e64d9c0c7a99fddedd28250f759a93e7c21c1e8882b75119f5f6442f4",
+    "size": 265472,
+    "sha256": "8005e9875b01ec7fc11d9faa5b9b2e5c55a2b290020cfdd8904f62e2eda3b8a9",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2786,
-      "sha256": "3fc7a2659171f98be399451c80088d80bd7772a995b06bdfc113568713df5cb1",
-      "lines": 126
+      "size": 3322,
+      "sha256": "8257d1a62d4e26c251b0d90afddcd31a3413cc7e593886b8255feeae2ebf98f7",
+      "lines": 147
     },
     "web": {
       "file": "README.md",
-      "size": 4493,
-      "sha256": "b84440dc4115e5c987accaf22707f3f5bfe9b446863918b7c64d536d8067fe6a",
-      "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/blob/v0.1.2/README.md"
+      "size": 5269,
+      "sha256": "a70abbdce93d948dad68c2fc5b9cb63f4da6310dbdc2556fcc2ebc1a7ba6968b",
+      "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/blob/v0.1.5/README.md"
     }
   },
   "screenshots": [
@@ -67,6 +67,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.5",
+      "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/releases/tag/v0.1.5",
+      "published": "2026-12-02",
+      "version": "0.1.5",
+      "notes": "Changes since 0.1.2:\n\n- Your MAME set can go anywhere on the card now. With cart firmware 1.11 or later, the cart looks for `/ARCADE/astdelux.zip`, and if it isn't there it asks you to pick the set once and remembers where it is. With older firmware it looks only in `/ARCADE` and `/ASTDELUX`.\n- High scores are now kept in `astdelux.nv` next to the set. Earlier versions kept them in `/ASTDELUX/EAROM`. To keep your scores, copy that file next to the set as `astdelux.nv`.\n- More USB pads work: Xbox 360, Xbox One and Series pads, and the Logitech F310 in either mode. Pads that showed up but never sent their buttons work now too. The Xbox pad support is ported from OGX-Mini (MIT).\n- Fixes the full-screen flashes and most of the stray lines on consoles without the Super Game Module.\n\nSource: https://github.com/plasticbugs/parrot-plugin-astdelux/tree/v0.1.5"
+    },
     {
       "tag": "v0.1.2",
       "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/releases/tag/v0.1.2",
@@ -83,7 +90,7 @@
     }
   ],
   "added": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "submission": null,
   "credits": "Asteroids Deluxe's machine, from MAME 0.288's asteroid.cpp (Brad Oliver, Bernd Wiebelt, Allard van der Bas), its sound from asteroida.cpp (K.Wilkins) and its EAROM from er2055.cpp (Aaron Giles), BSD 3-Clause:; The 6502 (Olivier Galibert), POKEY (Brad Oliver, Eric Smith, Juergen Buchmueller), vector\u2026"
 }

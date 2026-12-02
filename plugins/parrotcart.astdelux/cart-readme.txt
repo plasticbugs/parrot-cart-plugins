@@ -43,17 +43,31 @@ WHAT IT NEEDS
 
 - MAME's astdelux.zip
   (Asteroids Deluxe, rev 3).
-  Put it in /ASTDELUX on the
-  card, as it is. The ROM
-  files can also go in
-  /ASTDELUX unzipped. If any
-  are missing, the plugin says
-  which.
+  It can go anywhere on the
+  card, as astdelux.zip or as
+  its loose files. The cart
+  looks for
+  /ARCADE/astdelux.zip first.
+  If it isn't there, the cart
+  asks you to pick it the
+  first time and remembers
+  where it is. For loose
+  files, pick any one of them.
+  If any are missing, the
+  plugin says which. Cart
+  firmware older than 1.11
+  looks only in /ARCADE and
+  /ASTDELUX.
 - The high scores are kept in
-  /ASTDELUX/EAROM. It's the
-  same file as MAME's
+  astdelux.nv next to the set.
+  It's the same file as MAME's
   nvram/astdelux/earom, so you
   can copy it between the two.
+  Older versions kept them in
+  /ASTDELUX/EAROM. To keep
+  those scores, copy that file
+  next to the set as
+  astdelux.nv.
 - The DIP switches are MAME's
   defaults: English, lives
   2-4, 1 coin 1 credit, easy,
@@ -107,6 +121,13 @@ CREDITS
   contributors, MIT:
   https://github.com/hathach/t
   inyusb
+- OGX-Mini's Xbox pad drivers,
+  by wiredOpposite,
+  OpenStickCommunity, Jason
+  Skuby and Ryan Wendland,
+  MIT:
+  https://github.com/wiredoppo
+  site/OGX-Mini
 - Raspberry Pi Pico SDK, BSD
   3-Clause:
   https://github.com/raspberry

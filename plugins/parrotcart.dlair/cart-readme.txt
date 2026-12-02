@@ -105,8 +105,14 @@ David Reid. The zip reader
 follows Mark Adler's puff,
 from zlib. USB support comes
 from TinyUSB by Ha Thach,
-under the MIT license. You can
-find MAME at
+under the MIT license. The
+Xbox pad support is ported
+from OGX-Mini by
+wiredOpposite,
+OpenStickCommunity, Jason
+Skuby and Ryan Wendland, under
+the MIT license. You can find
+MAME at
 https://www.mamedev.org.
 
 The plugin itself is by Parrot

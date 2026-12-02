@@ -5,7 +5,7 @@ This plugin plays Atari's 1983 Cloak & Dagger arcade game on the ColecoVision. I
 ## Setup
 
 1. Copy `CLOAK.CVP` into the `/PLUGINS` folder on the card.
-2. Make a folder named `/CLOAK` and put MAME's `cloak.zip` in it as it is, or the files from it loose. You can also put the zip in the card's top folder as `/CLOAK.ZIP`, but then the high scores aren't saved. Saving them needs the `/CLOAK` folder.
+2. Put MAME's `cloak.zip` anywhere on the card, as it is, or the files from it loose. The cart looks for `/ARCADE/cloak.zip` first. If it isn't there, the cart asks you to pick it the first time and remembers where it is. For loose files, pick any one of them. Cart firmware older than 1.11 looks only in `/ARCADE`, `/CLOAK` and `/CLOAK.ZIP`.
 3. Start Cloak & Dagger from the Plugins page in the menu.
 
 The files can have any names, because the plugin knows each ROM by its size and contents. If a ROM is missing, the screen names it.
@@ -38,7 +38,7 @@ Colors are the nearest of the ColecoVision's 15. Each run of eight pixels can on
 
 The two sound chips play through the ColecoVision's sound chip as 5,962 samples a second.
 
-The high scores are saved in `/CLOAK/CLOAK.NV` when you press RESET to go back to the menu. The file is the same as MAME's `nvram/cloak/nvram`, so you can copy it either way.
+The high scores are saved as `cloak.nv` in the same folder as the set when you press RESET to go back to the menu. Versions before 0.1.9 kept them in `/CLOAK/CLOAK.NV`, which is the same file while the set is in `/CLOAK`. If you move the set, move that file with it as `cloak.nv`. The file is the same as MAME's `nvram/cloak/nvram`, so you can copy it either way.
 
 ## Credits
 
@@ -52,7 +52,7 @@ The arcade emulation is a port of MAME 0.288's code, under the BSD-3-Clause lice
 - AJR, for the 74LS259 latch.
 - Couriersud, for the resistor network colors.
 
-You can find MAME at https://www.mamedev.org. The zip reader follows Mark Adler's puff, from zlib. USB support comes from TinyUSB by Ha Thach, under the MIT license.
+You can find MAME at https://www.mamedev.org. The zip reader follows Mark Adler's puff, from zlib. USB support comes from TinyUSB by Ha Thach, under the MIT license. The Xbox pad support is ported from OGX-Mini by wiredOpposite, OpenStickCommunity, Jason Skuby and Ryan Wendland, under the MIT license.
 
 The plugin itself is by Parrot Cart, and it's free. Its source is in this repository, https://github.com/plasticbugs/parrot-plugin-cloak.
 

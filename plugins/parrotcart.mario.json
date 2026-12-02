@@ -2,14 +2,14 @@
   "schema": 2,
   "id": "parrotcart.mario",
   "name": "Mario Bros.",
-  "version": "0.1.1",
+  "version": "0.1.4",
   "by": "Parrot Cart",
   "description": "Emulator for the 1983 two-player platform arcade game",
   "repo": "plasticbugs/parrot-plugin-mario",
   "repo_id": 1476906200,
   "owner": "plasticbugs",
   "api": 1,
-  "home": "/MARIO",
+  "home": "",
   "opens": [],
   "uses": [
     "usb-host"
@@ -25,38 +25,38 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mario/blob/v0.1.1/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-mario/blob/v0.1.4/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-mario/tree/v0.1.1",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mario/blob/v0.1.1/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-mario/tree/v0.1.4",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mario/blob/v0.1.4/README.md",
   "release": {
-    "tag": "v0.1.1",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mario/releases/tag/v0.1.1",
-    "published": "2026-11-29"
+    "tag": "v0.1.4",
+    "url": "https://github.com/plasticbugs/parrot-plugin-mario/releases/tag/v0.1.4",
+    "published": "2026-12-02"
   },
   "download": {
     "name": "MARIO.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mario/releases/download/v0.1.1/MARIO.CVP",
-    "size": 275719,
-    "sha256": "3f3a080244fd6ab77b4d66f6dd694f341c70fb32deab7575f6a4bc564c9d7601"
+    "url": "https://github.com/plasticbugs/parrot-plugin-mario/releases/download/v0.1.4/MARIO.CVP",
+    "size": 287313,
+    "sha256": "355da118971db13858dc4b19af33b3cc1d6bc8d7d4af269bb362faa300a2ad3c"
   },
   "image": {
-    "size": 272384,
-    "sha256": "37a0dc068d081830184a001f5300274d7a13923bbb423cabf4bd5b92236cd9f4",
+    "size": 283392,
+    "sha256": "d7a4ed40175696371c497a1c3c16456f0427726391a0a2a81e054290435e674c",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2823,
-      "sha256": "e5a83a8b85856efc2136f379b358494c777b344ed64d3e0f450ba9be451c50e4",
-      "lines": 132
+      "size": 3409,
+      "sha256": "a58ef127055dd674e1dbb686748956946c13ec70b09371081bc99c31e8d8a0f8",
+      "lines": 155
     },
     "web": {
       "file": "README.md",
-      "size": 2794,
-      "sha256": "66f3440e15379d6faea4debdfae89d223b6b14733ce270991e86c47e297a0f56",
-      "url": "https://github.com/plasticbugs/parrot-plugin-mario/blob/v0.1.1/README.md"
+      "size": 3345,
+      "sha256": "3d3e3068c68152114bcdc2b8ad3d65fceffbe20b68412bf52f6b1e23c91eebc1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-mario/blob/v0.1.4/README.md"
     }
   },
   "screenshots": [
@@ -67,6 +67,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.4",
+      "url": "https://github.com/plasticbugs/parrot-plugin-mario/releases/tag/v0.1.4",
+      "published": "2026-12-02",
+      "version": "0.1.4",
+      "notes": "Changes since 0.1.1:\n\n- Your MAME set can go anywhere on the card now. With cart firmware 1.11 or later, the cart looks for `/ARCADE/mario.zip`, and if it isn't there it asks you to pick the set once and remembers where it is. With older firmware it looks only in `/ARCADE` and `/MARIO`.\n- More USB pads work: Xbox 360, Xbox One and Series pads, and the Logitech F310 in either mode. Pads that showed up but never sent their buttons work now too. The Xbox pad support is ported from OGX-Mini (MIT).\n- Fixes the full-screen flashes and most of the stray lines on consoles without the Super Game Module.\n\nSource: https://github.com/plasticbugs/parrot-plugin-mario/tree/v0.1.4"
+    },
     {
       "tag": "v0.1.1",
       "url": "https://github.com/plasticbugs/parrot-plugin-mario/releases/tag/v0.1.1",
@@ -83,7 +90,7 @@
     }
   ],
   "added": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "submission": null,
   "credits": "MAME 0.288, BSD-3-Clause: the Mario Bros. driver by Mirko Buffoni and Couriersud, its sound netlist by Couriersud, the Z80 by Juergen Buchmueller and Andrei I. Holub, the MCS-48 by Dan Boris, Mirko Buffoni, Aaron Giles and Couriersud, the Z80 DMA by Couriersud, and the scheduler by Aaron Giles.; Pa\u2026"
 }

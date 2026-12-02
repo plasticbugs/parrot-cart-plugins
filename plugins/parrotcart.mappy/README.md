@@ -5,7 +5,7 @@ This plugin lets Parrot Cart play Namco's 1983 Mappy arcade game on the ColecoVi
 ## What goes on the card
 
 1. Copy `MAPPY.CVP` into the `/PLUGINS` folder.
-2. Make a folder named `/MAPPY` and put MAME's `mappy.zip` in it as it is, or the 11 files from it loose. You can also put the zip in the card's top folder as `/MAPPY.ZIP`.
+2. Put MAME's `mappy.zip` anywhere on the card as it is, or the 11 files from it loose. The cart looks for `/ARCADE/mappy.zip` first. If it isn't there, the cart asks you to pick it the first time and remembers where it is. For loose files, pick any one of them. Cart firmware older than 1.11 looks only in `/ARCADE` and `/MAPPY`, and at `/MAPPY.ZIP`.
 3. Start Mappy from the menu.
 
 The plugin knows each ROM by its size and contents, so the file names don't matter. If a ROM is missing, the screen names it. Only MAME's `mappy` set works. The Japanese set has two different ROMs.
@@ -49,7 +49,7 @@ Parts of this plugin are ports of MAME's code, or were checked against it. That 
 - AJR, for the LS259 latch and the LS157 multiplexer.
 - Couriersud, for the resistor networks behind the palette.
 
-You can find MAME at https://www.mamedev.org. The zip reader follows Mark Adler's puff, from zlib. USB support comes from TinyUSB by Ha Thach, under the MIT license. The plugin is built with the Raspberry Pi Pico SDK (BSD-3-Clause) and the Parrot Cart SDK (MIT).
+You can find MAME at https://www.mamedev.org. The zip reader follows Mark Adler's puff, from zlib. USB support comes from TinyUSB by Ha Thach, under the MIT license. The Xbox pad support is ported from OGX-Mini by wiredOpposite, OpenStickCommunity, Jason Skuby and Ryan Wendland, under the MIT license. The plugin is built with the Raspberry Pi Pico SDK (BSD-3-Clause) and the Parrot Cart SDK (MIT).
 
 The plugin is by Parrot Cart, and it's free. Its source is here: https://github.com/plasticbugs/parrot-plugin-mappy
 

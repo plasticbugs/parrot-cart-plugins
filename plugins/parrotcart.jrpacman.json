@@ -1,0 +1,82 @@
+{
+  "schema": 2,
+  "id": "parrotcart.jrpacman",
+  "name": "Jr. Pac-Man",
+  "version": "0.1.6",
+  "by": "Parrot Cart",
+  "description": "Emulator for the 1983 scrolling maze arcade game",
+  "repo": "plasticbugs/parrot-plugin-jrpacman",
+  "repo_id": 1480355564,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "",
+  "opens": [],
+  "uses": [
+    "usb-host"
+  ],
+  "tags": [
+    "arcade"
+  ],
+  "works_with": [
+    "gamepad"
+  ],
+  "icon": "007edd8bdfe7c300",
+  "file_icon": "0000000000000000",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/blob/v0.1.6/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/tree/v0.1.6",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/blob/v0.1.6/README.md",
+  "release": {
+    "tag": "v0.1.6",
+    "url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/releases/tag/v0.1.6",
+    "published": "2026-12-02"
+  },
+  "download": {
+    "name": "JRPACMAN.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/releases/download/v0.1.6/JRPACMAN.CVP",
+    "size": 277052,
+    "sha256": "1d8a427131ea3001ab582832f00a193f3a65d058d359764e0f29f0e318aa1ac6"
+  },
+  "image": {
+    "size": 272384,
+    "sha256": "08db80d6dc96ca18d07a949642fe22d13d2b7ae76091d1d08049141bf096cc74",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 4156,
+      "sha256": "1c3d6bf73806a25f2d33e9912bdfbcf5819ccf55ccd3c35d9fa927f471da87f2",
+      "lines": 190
+    },
+    "web": {
+      "file": "README.md",
+      "size": 4044,
+      "sha256": "8fd6912f5c0ac1b9f8e434919d5cfd352e15c5b7c88dfbcfd9aba0de67189147",
+      "url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/blob/v0.1.6/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 1416,
+      "sha256": "9acc9c0552d87a5fa6ad9795cbb071d5f4761f95bdd326536d8e3818690cc655"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.6",
+      "url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/releases/tag/v0.1.6",
+      "published": "2026-12-02",
+      "version": "0.1.6",
+      "notes": "The first release of Jr. Pac-Man. It runs the 1983 arcade game on a ColecoVision from your own MAME set.\n\n- The TV shows the whole maze at half size, so nothing scrolls. The arcade doesn't draw the ghosts or the fruit when they're off its screen, so the plugin reads where they are from the game and draws them in the rest of the maze.\n- Your MAME set \"jrpacman\" (MAME 0.288's) can go anywhere on the card. With cart firmware 1.11 or later, the cart looks for `/ARCADE/jrpacman.zip`, and if it isn't there it asks you to pick the set once and remembers where it is. With older firmware it looks only in `/ARCADE` and `/JRPACMAN`.\n- USB pads work too, including Xbox 360, Xbox One and Series pads and the Logitech F310. The Xbox pad support is ported from OGX-Mini (MIT).\n\nIt's made with MAME 0.288's Jr. Pac-Man board, Z80, scheduler and Namco sound chip (BSD 3-Clause), TinyUSB (MIT) and OGX-Mini's Xbox pad drivers (MIT). The plugin is under the MIT license. The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-jrpacman/tree/v0.1.6"
+    }
+  ],
+  "added": "2026-12-01",
+  "updated": "2026-12-01",
+  "submission": null,
+  "credits": "MAME 0.288, BSD 3-Clause:; Jr. Pac-Man's board, from jrpacman.cpp and pacman.cpp by Nicola Salmoria, with the decryption table by David Caldwell; the Z80, by Juergen Buchmueller and Andrei I. Holub; the scheduler, by Aaron Giles; Namco's sound chip, by Nicola Salmoria and Aaron Giles; the colour we\u2026"
+}

@@ -11,14 +11,20 @@ SETUP
 1. Copy QBERT.CVP into the
    /PLUGINS folder on the
    card.
-2. Make a folder named /QBERT
-   and put the ROMs from
-   MAME's qbert set in it. You
-   can copy the 11 files
-   loose, or copy qbert.zip as
-   it is. You can also put the
-   zip in the card's top
-   folder as /QBERT.ZIP.
+2. Put MAME's qbert.zip
+   anywhere on the card, as it
+   is, or its 11 files loose.
+   The cart looks for
+   /ARCADE/qbert.zip first. If
+   it isn't there, the cart
+   asks you to pick it the
+   first time and remembers
+   where it is. For loose
+   files, pick any one of
+   them. Cart firmware older
+   than 1.11 looks only in
+   /ARCADE, /QBERT and
+   /QBERT.ZIP.
 3. For Q*bert's voice, add
    sc01a.bin from MAME's
    votrsc01a set to the same
@@ -79,16 +85,20 @@ one.
 SAVES
 
 High scores and the game's
-settings are saved in
-/QBERT/QBERT.NV when you press
-RESET. Press RESET before you
-turn the console off, or new
-high scores are lost. The
-/QBERT folder has to exist for
-the save, even if your ROMs
-are in /QBERT.ZIP.
+settings are saved as qbert.nv
+in the same folder as the set
+when you press RESET. Press
+RESET before you turn the
+console off, or new high
+scores are lost. Versions
+before 0.1.13 kept them in
+/QBERT/QBERT.NV, which is the
+same file while the set is in
+/QBERT. If you move the set,
+move that file with it as
+qbert.nv.
 
-QBERT.NV holds the same bytes
+qbert.nv holds the same bytes
 as MAME's nvram/qbert/nvram
 file, so you can copy it
 between the two.
@@ -143,7 +153,12 @@ zip reader follows Mark
 Adler's puff, from zlib. USB
 support comes from TinyUSB by
 Ha Thach, under the MIT
-license.
+license. The Xbox pad support
+is ported from OGX-Mini by
+wiredOpposite,
+OpenStickCommunity, Jason
+Skuby and Ryan Wendland, under
+the MIT license.
 
 The plugin itself is by Parrot
 Cart, and it's free. Its

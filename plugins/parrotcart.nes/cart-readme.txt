@@ -95,8 +95,20 @@ CREDITS
   is at
   https://github.com/hathach/t
   inyusb
+- OGX-Mini's Xbox pad drivers
+  by wiredOpposite,
+  OpenStickCommunity, Jason
+  Skuby and Ryan Wendland,
+  under the MIT license. The
+  source is at
+  https://github.com/wiredoppo
+  site/OGX-Mini
 - The plugin itself is by
   Parrot Cart. Its source,
   with the changes made to
   QuickNES, is linked next to
   its download.
+
+NES is a trademark of its
+owner. This plugin isn't made
+or approved by them.

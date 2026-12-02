@@ -118,8 +118,22 @@ CREDITS
   is at
   https://github.com/hathach/t
   inyusb
+- OGX-Mini's Xbox pad drivers
+  by wiredOpposite,
+  OpenStickCommunity, Jason
+  Skuby and Ryan Wendland,
+  under the MIT license. The
+  source is at
+  https://github.com/wiredoppo
+  site/OGX-Mini
 - The plugin itself is by
   Parrot Cart. As a whole it's
   under the GPL-3.0, and it's
   free. Its full source is
   linked next to its download.
+
+Sega Master System, Game Gear
+and SG-1000 are trademarks of
+their owners. This plugin
+isn't made or approved by
+them.

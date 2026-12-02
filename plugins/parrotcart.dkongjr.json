@@ -2,14 +2,14 @@
   "schema": 2,
   "id": "parrotcart.dkongjr",
   "name": "Donkey Kong Jr.",
-  "version": "0.1.4",
+  "version": "0.1.7",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 vine-climbing arcade sequel",
   "repo": "plasticbugs/parrot-plugin-dkongjr",
   "repo_id": 1469747787,
   "owner": "plasticbugs",
   "api": 1,
-  "home": "/DKONGJR",
+  "home": "",
   "opens": [],
   "uses": [
     "usb-host",
@@ -26,45 +26,45 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/blob/v0.1.4/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/blob/v0.1.7/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/tree/v0.1.4",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/blob/v0.1.4/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/tree/v0.1.7",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/blob/v0.1.7/README.md",
   "release": {
-    "tag": "v0.1.4",
-    "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/releases/tag/v0.1.4",
-    "published": "2026-11-29"
+    "tag": "v0.1.7",
+    "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/releases/tag/v0.1.7",
+    "published": "2026-12-02"
   },
   "download": {
     "name": "DKONGJR.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/releases/download/v0.1.4/DKONGJR.CVP",
-    "size": 155094,
-    "sha256": "6a75e839e063e7f4046fad698ea93b5c095704369ff15e0938bd172b27660cab"
+    "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/releases/download/v0.1.7/DKONGJR.CVP",
+    "size": 147327,
+    "sha256": "248dc43156f461f325f68cb712d44c8acdc77d72bb84ea887516bb2e8e802190"
   },
   "image": {
-    "size": 151040,
-    "sha256": "c144f45e4a9489cf4e838c1df85dae41cd904a9ce35db174551cb4fff60726d3",
+    "size": 142848,
+    "sha256": "5a78993ab4cb1489829428ef452372ef68203eaae52a1597d3dfb6db64120632",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3542,
-      "sha256": "388a4e3ce235346b29e2aeff19b0939afe329013b823f83582fe3af71ec4ec9a",
-      "lines": 162
+      "size": 3967,
+      "sha256": "6d3ca8aaf2d3a4261f844f76f8ff5e234ae34b1981b701968ffa6e5bd55f46e7",
+      "lines": 178
     },
     "web": {
       "file": "README.md",
-      "size": 3462,
-      "sha256": "f7084289fe866e3ab1457f16ce0de5120893737b1ddfe944937246701b9c02b1",
-      "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/blob/v0.1.4/README.md"
+      "size": 3862,
+      "sha256": "5ce44ffa07183110cab4a6d7d3889e9eae92fdac72382a2cbe4183ead3e362c8",
+      "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/blob/v0.1.7/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1324,
-      "sha256": "8e37324ed44ccac574a30181030e8ce1225b75e1e990b25898aacd141152a52b"
+      "size": 1321,
+      "sha256": "92e8a2cc46c5fa05fab6e5a77c0644d06b490db212ea6e9b84b225618901a935"
     },
     {
       "file": "screenshot-2.png",
@@ -73,6 +73,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.7",
+      "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/releases/tag/v0.1.7",
+      "published": "2026-12-02",
+      "version": "0.1.7",
+      "notes": "Changes since 0.1.4:\n\n- Your MAME set can go anywhere on the card now. With cart firmware 1.11 or later, the cart looks for `/ARCADE/dkongjr.zip`, and if it isn't there it asks you to pick the set once and remembers where it is. With older firmware it looks only in `/ARCADE` and `/DKONGJR`.\n- More USB pads work: Xbox 360, Xbox One and Series pads, and the Logitech F310 in either mode. Pads that showed up but never sent their buttons work now too. The Xbox pad support is ported from OGX-Mini (MIT).\n- Fixes the full-screen flashes and most of the stray lines on consoles without the Super Game Module.\n\nSource: https://github.com/plasticbugs/parrot-plugin-dkongjr/tree/v0.1.7"
+    },
     {
       "tag": "v0.1.4",
       "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/releases/tag/v0.1.4",
@@ -96,7 +103,7 @@
     }
   ],
   "added": "2026-11-23",
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "submission": null,
   "credits": "The board, its sound circuits, the 8035 and the Z80 follow MAME 0.288: dkong.cpp, dkonga.cpp and dkongv.cpp by Couriersud, the discrete sound modules by K. Wilkins, Couriersud, Derrick Renaud and Frank Palazzolo, mcs48.cpp by Dan Boris, Mirko Buffoni, Aaron Giles and Couriersud, and z80.cpp by Juer\u2026"
 }

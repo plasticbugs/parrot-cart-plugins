@@ -100,5 +100,18 @@ CREDITS
   is at
   https://github.com/hathach/t
   inyusb
+- OGX-Mini's Xbox pad drivers
+  by wiredOpposite,
+  OpenStickCommunity, Jason
+  Skuby and Ryan Wendland,
+  under the MIT license. The
+  source is at
+  https://github.com/wiredoppo
+  site/OGX-Mini
 - The plugin itself is by
   Parrot Cart.
+
+Game Boy and Game Boy Color
+are trademarks of their
+owners. This plugin isn't made
+or approved by them.

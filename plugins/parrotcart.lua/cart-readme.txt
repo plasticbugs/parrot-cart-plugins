@@ -94,6 +94,13 @@ CREDITS
   contributors, MIT:
   https://github.com/hathach/t
   inyusb
+- OGX-Mini's Xbox pad drivers,
+  by wiredOpposite,
+  OpenStickCommunity, Jason
+  Skuby and Ryan Wendland,
+  MIT:
+  https://github.com/wiredoppo
+  site/OGX-Mini
 - Raspberry Pi Pico SDK, BSD
   3-Clause:
   https://github.com/raspberry

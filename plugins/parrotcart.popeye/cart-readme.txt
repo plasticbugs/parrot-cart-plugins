@@ -26,11 +26,20 @@ CONTROLS
 WHAT IT NEEDS
 
 - MAME's popeye.zip (the
-  "popeye" set, MAME 0.288) in
-  /POPEYE on the card.
-  /POPEYE.ZIP works too, or
-  the 13 ROM files on their
-  own in /POPEYE.
+  "popeye" set, MAME 0.288),
+  anywhere on the card, as the
+  zip or as its 13 loose
+  files. The cart looks for
+  /ARCADE/popeye.zip first. If
+  it isn't there, the cart
+  asks you to pick it the
+  first time and remembers
+  where it is. For loose
+  files, pick any one of them.
+  Cart firmware older than
+  1.11 looks only in /ARCADE
+  and /POPEYE, and at
+  /POPEYE.ZIP.
 - Without them it shows which
   ROMs are missing.
 - For a USB pad, a powered USB
@@ -63,6 +72,13 @@ CREDITS
   contributors, MIT:
   https://github.com/hathach/t
   inyusb
+- OGX-Mini's Xbox pad drivers,
+  by wiredOpposite,
+  OpenStickCommunity, Jason
+  Skuby and Ryan Wendland,
+  MIT:
+  https://github.com/wiredoppo
+  site/OGX-Mini
 - Raspberry Pi Pico SDK, BSD
   3-Clause:
   https://github.com/raspberry

@@ -2,14 +2,14 @@
   "schema": 2,
   "id": "parrotcart.digdug",
   "name": "Dig Dug",
-  "version": "0.1.1",
+  "version": "0.1.5",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 tunnel-digging arcade game",
   "repo": "plasticbugs/parrot-plugin-digdug",
   "repo_id": 1476884919,
   "owner": "plasticbugs",
   "api": 1,
-  "home": "/DIGDUG",
+  "home": "",
   "opens": [],
   "uses": [
     "usb-host"
@@ -20,43 +20,43 @@
   "works_with": [
     "gamepad"
   ],
-  "icon": "00387cd6fe7c4800",
+  "icon": "307cfe9595c1ff00",
   "file_icon": "0000000000000000",
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-digdug/blob/v0.1.1/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-digdug/blob/v0.1.5/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-digdug/tree/v0.1.1",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-digdug/blob/v0.1.1/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-digdug/tree/v0.1.5",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-digdug/blob/v0.1.5/README.md",
   "release": {
-    "tag": "v0.1.1",
-    "url": "https://github.com/plasticbugs/parrot-plugin-digdug/releases/tag/v0.1.1",
-    "published": "2026-11-29"
+    "tag": "v0.1.5",
+    "url": "https://github.com/plasticbugs/parrot-plugin-digdug/releases/tag/v0.1.5",
+    "published": "2026-12-02"
   },
   "download": {
     "name": "DIGDUG.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-digdug/releases/download/v0.1.1/DIGDUG.CVP",
-    "size": 267336,
-    "sha256": "7d45dfd7e92b58edc5b88501e5a1b09ba36fee912c9632abc98b194daaa8d50c"
+    "url": "https://github.com/plasticbugs/parrot-plugin-digdug/releases/download/v0.1.5/DIGDUG.CVP",
+    "size": 259126,
+    "sha256": "e72b4c4f1d665f990cd1c597b3bd94ff3e181f2fa4f7a4aa0e512346806cfe9e"
   },
   "image": {
-    "size": 264704,
-    "sha256": "d8bb16b8648c63a3432cce63338952ae7ffdf6c691537b8ede69a42a45a234f4",
+    "size": 256000,
+    "sha256": "291bf1e62ada950ce5538fac73dcaa8fa2f2b99f679a5d4414682a11d85da026",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2120,
-      "sha256": "df51ef5ebf98fb6d4734242b22339cac7c8b9204b4e9951703753b4487940550",
-      "lines": 100
+      "size": 2614,
+      "sha256": "ef85d0aab5409100ef84017ade5e80134253952c2789dbc17e1f0b6981cd79c6",
+      "lines": 118
     },
     "web": {
       "file": "README.md",
-      "size": 4756,
-      "sha256": "b3be895e8f8b35a9d1c4635cade9711a5b3e9c2cd791a667a72d99760755ea9e",
-      "url": "https://github.com/plasticbugs/parrot-plugin-digdug/blob/v0.1.1/README.md"
+      "size": 5430,
+      "sha256": "43ac9257acf7c32f1cd640529a20ccc4b8b80c7413a2a556302a28e4dc9954c8",
+      "url": "https://github.com/plasticbugs/parrot-plugin-digdug/blob/v0.1.5/README.md"
     }
   },
   "screenshots": [
@@ -67,6 +67,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.5",
+      "url": "https://github.com/plasticbugs/parrot-plugin-digdug/releases/tag/v0.1.5",
+      "published": "2026-12-02",
+      "version": "0.1.5",
+      "notes": "Changes since 0.1.1:\n\n- Your MAME set can go anywhere on the card now. With cart firmware 1.11 or later, the cart looks for `/ARCADE/digdug.zip`, and if it isn't there it asks you to pick the set once and remembers where it is. With older firmware it looks only in `/ARCADE` and `/DIGDUG`.\n- High scores are now kept in `digdug.nv` next to the set. Earlier versions kept them in `/DIGDUG/EAROM`. To keep your scores, copy that file next to the set as `digdug.nv`.\n- More USB pads work: Xbox 360, Xbox One and Series pads, and the Logitech F310 in either mode. Pads that showed up but never sent their buttons work now too. The Xbox pad support is ported from OGX-Mini (MIT).\n- Fixes the full-screen flashes and most of the stray lines on consoles without the Super Game Module.\n- A new icon.\n\nSource: https://github.com/plasticbugs/parrot-plugin-digdug/tree/v0.1.5"
+    },
     {
       "tag": "v0.1.1",
       "url": "https://github.com/plasticbugs/parrot-plugin-digdug/releases/tag/v0.1.1",
@@ -83,7 +90,7 @@
     }
   ],
   "added": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "submission": null,
   "credits": "MAME's Dig Dug driver (galaga.cpp, digdug.cpp), by Nicola Salmoria, BSD 3-Clause:; MAME's Z80 (Juergen Buchmueller, Andrei I. Holub), MB88xx (Ernesto Corvi), Namco 06XX, 51XX and 53XX (Mike Harris, Aaron Giles), ER-2055 (Aaron Giles), Namco WSG sound (Nicola Salmoria, Aaron Giles), scheduler (Aaron\u2026"
 }

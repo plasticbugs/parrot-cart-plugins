@@ -34,9 +34,12 @@ When you go back to the menu, its bottom line shows how the game ran, for exampl
 - MAME's scheduler, by Aaron Giles, in the kit's `lib/sched`, BSD 3-Clause.
 - Parrot Cart plugin template, SDK and `lib/`, by the Parrot Cart contributors, MIT: <https://github.com/plasticbugs/parrot-plugin-template>
 - TinyUSB, by Ha Thach and contributors, MIT: <https://github.com/hathach/tinyusb>
+- OGX-Mini's Xbox pad drivers, by wiredOpposite, OpenStickCommunity, Jason Skuby and Ryan Wendland, MIT: <https://github.com/wiredopposite/OGX-Mini>
 - Raspberry Pi Pico SDK, BSD 3-Clause: <https://github.com/raspberrypi/pico-sdk>
 
 Source: <https://github.com/plasticbugs/parrot-plugin-atari7800>
+
+Atari 7800 is a trademark of its owner. This plugin isn't made or approved by them.
 
 ## License
 

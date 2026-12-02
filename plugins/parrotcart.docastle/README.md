@@ -14,7 +14,7 @@ Universal's 1983 arcade game, played from your own MAME ROM set.
 
 ## What it needs
 
-- The docastle set from MAME 0.288 (Mr. Do's Castle, set 1), as `docastle.zip` or its 11 files, in `/DOCASTLE` on the card. The screen says which file is missing.
+- The docastle set from MAME 0.288 (Mr. Do's Castle, set 1), as `docastle.zip` or its 11 files. It can go anywhere on the card. The cart looks for `/ARCADE/docastle.zip` first. If it isn't there, the cart asks you to pick it the first time and remembers where it is. For loose files, pick any one of them. The screen says which file is missing. Cart firmware older than 1.11 looks only in `/ARCADE` and `/DOCASTLE`.
 - The plugin goes in `/PLUGINS/ARCADE` with the other arcade games.
 - It runs the cart at 150 MHz.
 - For a USB game pad, a powered USB hub between it and the cart.
@@ -28,6 +28,7 @@ The arcade's screen stands up, so the play field sits on the left at its full wi
 - MAME 0.288: the docastle driver (Brad Oliver, Nicola Salmoria and others), the HD6845S, the SN76489A, the TMS1025, the input merger, the screen's timing, the Z80 (Juergen Buchmueller, Andrei I. Holub) and the scheduler (Aaron Giles), BSD 3-Clause: <https://github.com/mamedev/mame>
 - Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT: <https://github.com/plasticbugs/parrot-plugin-template>
 - TinyUSB, by Ha Thach and contributors, MIT: <https://github.com/hathach/tinyusb>
+- OGX-Mini's Xbox pad drivers, by wiredOpposite, OpenStickCommunity, Jason Skuby and Ryan Wendland, MIT: <https://github.com/wiredopposite/OGX-Mini>
 - Raspberry Pi Pico SDK, BSD 3-Clause: <https://github.com/raspberrypi/pico-sdk>
 
 Mr. Do's Castle is a trademark of its owner. This plugin isn't made or approved by them. It has none of the game's ROMs and needs your own.
@@ -61,7 +62,7 @@ That makes `build/DOCASTLE.CVP`, which runs the cart at 150 MHz. `-DDC_CLOCK=200
 
 ## Testing
 
-The tests read your own `docastle.zip` from `DC_ROMS`. Nothing from the set is in this repository.
+The tests read your own `docastle.zip` from `DC_ROMS`. Nothing from the set is in this repository. `test/run.sh docastle-game` plays it from `/DOCASTLE` on a card image, `docastle-need` reads it where the menu found it, in a folder of its own, and `docastle-wrong` gives the plugin a zip that isn't Mr. Do's Castle's set.
 
 - `sh test/dc/compare.sh random 1 7200` runs the board model and MAME (headless) on the same two minutes of play and compares them frame by frame: both CPUs' registers and RAM, the sprite, video and colour RAM, every write to the latch and the sound chips with its time, and a picture a second. `sweep` instead of `random 1` is a busier game, and `DC_PLAYERS=2` makes a two-player one.
 - `test/dc/build.sh` builds the model alone (`test/dc/dchost.c`). Its `-tvcheck 1` checks every frame's TV picture, made a piece at a time, against the board's whole picture without the characters made sprites (but for their other colours), each sprite's pattern, colour and place against the character scaled by itself, and that no line has more than 4. `-sprites 0` puts all the characters in the picture.

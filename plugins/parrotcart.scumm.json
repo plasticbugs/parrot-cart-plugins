@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.scumm",
   "name": "SCUMM",
-  "version": "0.2.16",
+  "version": "0.2.19",
   "by": "Parrot Cart",
   "description": "Engine for classic point-and-click adventure games",
   "repo": "plasticbugs/parrot-plugin-scumm",
@@ -28,45 +28,45 @@
   "license": {
     "spdx": "GPL-3.0",
     "name": "GNU General Public License v3.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-scumm/blob/v0.2.16/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-scumm/blob/v0.2.19/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-scumm/tree/v0.2.16",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-scumm/blob/v0.2.16/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-scumm/tree/v0.2.19",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-scumm/blob/v0.2.19/README.md",
   "release": {
-    "tag": "v0.2.16",
-    "url": "https://github.com/plasticbugs/parrot-plugin-scumm/releases/tag/v0.2.16",
-    "published": "2026-11-29"
+    "tag": "v0.2.19",
+    "url": "https://github.com/plasticbugs/parrot-plugin-scumm/releases/tag/v0.2.19",
+    "published": "2026-12-02"
   },
   "download": {
     "name": "SCUMM.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-scumm/releases/download/v0.2.16/SCUMM.CVP",
-    "size": 1006568,
-    "sha256": "a8b8bb528a1fba1d43f8cd5c2fab63cad5e61296b5b9c00d4f111844a8d42b66"
+    "url": "https://github.com/plasticbugs/parrot-plugin-scumm/releases/download/v0.2.19/SCUMM.CVP",
+    "size": 1011548,
+    "sha256": "36e88bb006b73f793eae63571cc8e7f6d4798c0493e98155a4c622802aa59e1b"
   },
   "image": {
-    "size": 1002240,
-    "sha256": "0462e7498b0500a5e1df8a93c9d60d3cac5f7407bb2aaea6d919baf0b83258e0",
+    "size": 1007104,
+    "sha256": "0be468d7bc74b725d93e9a7dc83274aa60b95b4f8ede2d69c5ad3186758dd5f8",
     "kind": "xip"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3816,
-      "sha256": "592316748f7e0cc9f6aaf82673f2ad4126bc72e83009cceead853a7b3cdb0480",
-      "lines": 178
+      "size": 3932,
+      "sha256": "6a61771e58ff607701dde58b1f4d1b20ba7b859166f0db6eb980cea5d26df07a",
+      "lines": 184
     },
     "web": {
       "file": "README.md",
-      "size": 7100,
-      "sha256": "056facb29565684747587a1c1cadebb515ba3f8648cfdf2d5cebcc9716f59400",
-      "url": "https://github.com/plasticbugs/parrot-plugin-scumm/blob/v0.2.16/README.md"
+      "size": 7216,
+      "sha256": "4348aa139e9e7f0de6fdc55808e6a4c09cfcdcfb6b5b07c9139e04f3485e8909",
+      "url": "https://github.com/plasticbugs/parrot-plugin-scumm/blob/v0.2.19/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1353,
-      "sha256": "686a9d6e219851b4db0b9d5130662bcdb9f274c8289d6cf2c08a74a0e73a1f89"
+      "size": 1355,
+      "sha256": "33494dfe7725aae1066d0da95e15a065cd601accee886671de4c9b34b7f299e8"
     },
     {
       "file": "screenshot-2.png",
@@ -75,6 +75,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.2.19",
+      "url": "https://github.com/plasticbugs/parrot-plugin-scumm/releases/tag/v0.2.19",
+      "published": "2026-12-02",
+      "version": "0.2.19",
+      "notes": "Changes since 0.2.16:\n\n- Fixes the full-screen flashes and most of the stray lines on consoles without the Super Game Module.\n- When the console misreads a byte from the cart, the stray tile, wrong border colour or stray sprite it leaves now goes away within about a second, even while speech plays.\n- USB keyboards and mice are now polled in software, the fix that got some USB pads working behind a hub.\n\nIt's made with frank-quest by Mikhail Matveev (GPL-3.0), which runs Cabal, a fork of ScummVM by the ScummVM and Cabal authors (GPL-2.0-or-later), with MAME's OPL emulator (LGPL-2.1), FatFs by ChaN and TinyUSB (MIT). The plugin is under the GPL-3.0. The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-scumm/tree/v0.2.19"
+    },
     {
       "tag": "v0.2.16",
       "url": "https://github.com/plasticbugs/parrot-plugin-scumm/releases/tag/v0.2.16",
@@ -105,7 +112,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-11-28",
+  "updated": "2026-12-01",
   "submission": null,
   "credits": "frank-quest by Mikhail Matveev, a port of ScummVM to the RP2350, under the GPL-3.0. The source is at https://github.com/rh1tech/frank-quest; The engine is Cabal, a community fork of ScummVM, by the ScummVM and Cabal authors, under the GPL-2.0-or-later. The source is at https://github.com/project-ca\u2026"
 }

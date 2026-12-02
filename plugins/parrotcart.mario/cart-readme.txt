@@ -34,14 +34,22 @@ WHAT IT NEEDS
 
 - MAME's Mario Bros. ROM set,
   mario.zip (the US rev F set,
-  mariof in MAME 0.288). Put
-  it on the card as
-  /MARIO/mario.zip, or as
-  /MARIO.ZIP. Loose ROM files
-  in /MARIO work too. The
-  plugin finds each file by
-  its size and CRC-32, so the
-  names don't matter.
+  mariof in MAME 0.288). It
+  can go anywhere on the card,
+  as mario.zip or as its loose
+  files. The cart looks for
+  /ARCADE/mario.zip first. If
+  it isn't there, the cart
+  asks you to pick it the
+  first time and remembers
+  where it is. For loose
+  files, pick any one of them.
+  The plugin finds each file
+  by its size and CRC-32, so
+  the names don't matter. Cart
+  firmware older than 1.11
+  looks only in /ARCADE and
+  /MARIO.
 - The plugin goes in
   /PLUGINS/ARCADE.
 
@@ -74,6 +82,13 @@ CREDITS
   contributors, MIT.
   https://github.com/hathach/t
   inyusb
+- OGX-Mini's Xbox pad drivers,
+  by wiredOpposite,
+  OpenStickCommunity, Jason
+  Skuby and Ryan Wendland,
+  MIT.
+  https://github.com/wiredoppo
+  site/OGX-Mini
 - Raspberry Pi Pico SDK,
   BSD-3-Clause.
   https://github.com/raspberry
@@ -128,5 +143,13 @@ That makes build/MARIO.CVP.
   mario runs the plugin on a
   model of the console, then
   in MAME.
+- MARIO_ZIP=mario.zip
+  test/run.sh mario-need
+  mario-wrong reads the set
+  where the menu found it, in
+  a folder of its own, and
+  from a zip that isn't Mario
+  Bros. mario-wrong needs no
+  ROMs.
 - docs/testing.md has the
   rest.

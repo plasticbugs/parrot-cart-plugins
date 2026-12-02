@@ -32,9 +32,12 @@ Plays Magnavox Odyssey 2 and Philips Videopac games on the ColecoVision.
 - The 8244's sound follows MAME's i8244, by Wilbert Pol and hap, BSD 3-Clause: <https://github.com/mamedev/mame>
 - Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT: <https://github.com/plasticbugs/parrot-plugin-template>
 - TinyUSB, by Ha Thach and contributors, MIT: <https://github.com/hathach/tinyusb>
+- OGX-Mini's Xbox pad drivers, by wiredOpposite, OpenStickCommunity, Jason Skuby and Ryan Wendland, MIT: <https://github.com/wiredopposite/OGX-Mini>
 - Raspberry Pi Pico SDK, BSD 3-Clause: <https://github.com/raspberrypi/pico-sdk>
 
 Source: <https://github.com/plasticbugs/parrot-plugin-odyssey2>
+
+Odyssey 2 and Videopac are trademarks of their owners. This plugin isn't made or approved by them.
 
 ## License
 

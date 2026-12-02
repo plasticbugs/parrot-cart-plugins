@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.pce",
   "name": "PC Engine",
-  "version": "0.1.4",
+  "version": "0.1.7",
   "by": "Parrot Cart",
   "description": "Emulator for PC Engine and TurboGrafx-16 HuCard games",
   "repo": "plasticbugs/parrot-plugin-pcengine",
@@ -28,45 +28,45 @@
   "license": {
     "spdx": "GPL-3.0",
     "name": "GNU General Public License v3.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/blob/v0.1.4/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/blob/v0.1.7/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-pcengine/tree/v0.1.4",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-pcengine/blob/v0.1.4/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-pcengine/tree/v0.1.7",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-pcengine/blob/v0.1.7/README.md",
   "release": {
-    "tag": "v0.1.4",
-    "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/releases/tag/v0.1.4",
-    "published": "2026-11-29"
+    "tag": "v0.1.7",
+    "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/releases/tag/v0.1.7",
+    "published": "2026-12-02"
   },
   "download": {
     "name": "PCE.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/releases/download/v0.1.4/PCE.CVP",
-    "size": 169292,
-    "sha256": "9c20d91b260b4a6a61e5da9b3274fc482a265a9bd06113948ae03532ac559754"
+    "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/releases/download/v0.1.7/PCE.CVP",
+    "size": 179577,
+    "sha256": "dc4b2fc709598cfc3fa38fa3950f196cafc4061b1c8528ea6479d6ccb40fffc6"
   },
   "image": {
-    "size": 165632,
-    "sha256": "63cf4f4934ae8266e92c177437c68b08c717e6d28fd67c59916fc29ece273337",
+    "size": 175616,
+    "sha256": "8fb122418676bf0ba9ed1d4ba3ce237506556b54cd9101b3a7b574eacc3de27b",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3148,
-      "sha256": "7df8c9a8ff607701bbfcc4fe55d59fe8cd64c40c3450461d16ae202ecde29472",
-      "lines": 143
+      "size": 3449,
+      "sha256": "827b01c636fd824a4090333c179cce674420bd8542f9d1a59d58f9d496dfdb1d",
+      "lines": 156
     },
     "web": {
       "file": "README.md",
-      "size": 3804,
-      "sha256": "70644fcc46945af593fed22a54b18896c6293ef46221b33948b96d1caa802a46",
-      "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/blob/v0.1.4/README.md"
+      "size": 4092,
+      "sha256": "abc5746ae28e7b2cd5f01e7d2ef27e6c6b9a580026519828a6a409c8b5542d35",
+      "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/blob/v0.1.7/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1455,
-      "sha256": "7cc2aa1906fd85b72156e3927916b864c2a083e259fd126d5deb46f86570cdfb"
+      "size": 1467,
+      "sha256": "1c35246337ab38a41402e5e0310a1c26457548e3d601a5d5481175c7c5d083ec"
     },
     {
       "file": "screenshot-2.png",
@@ -75,6 +75,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.7",
+      "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/releases/tag/v0.1.7",
+      "published": "2026-12-02",
+      "version": "0.1.7",
+      "notes": "Changes since 0.1.4:\n\n- Fixes the full-screen flashes and most of the stray lines on consoles without the Super Game Module.\n- When the console misreads a byte from the cart, the stray line or wrong colour it leaves now goes away by itself within a second or two.\n- More USB pads work: Xbox 360, Xbox One and Series pads, and the Logitech F310 in either mode. Pads that showed up but never sent their buttons work now too. The Xbox pad support is ported from OGX-Mini (MIT).\n\nIt's made with PCE-GO by Alex Duchesne, from retro-go (GPL-2.0), in pico-pcePlus's copy (GPL-3.0), TinyUSB (MIT) and OGX-Mini's Xbox pad drivers (MIT). The plugin is under the GPL-3.0. The README and THIRD-PARTY.md have the full credits, and the source below has the changes made to PCE-GO.\n\nSource: https://github.com/plasticbugs/parrot-plugin-pcengine/tree/v0.1.7"
+    },
     {
       "tag": "v0.1.4",
       "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/releases/tag/v0.1.4",
@@ -98,7 +105,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-11-28",
+  "updated": "2026-12-01",
   "submission": null,
-  "credits": "PCE-GO by Alex Duchesne, from retro-go, under the GPL-2.0. It comes from HuExpress, Hu-Go! and Bero's PCE emulator.; This copy of PCE-GO is from pico-pcePlus, under the GPL-3.0. The source is at; TinyUSB by Ha Thach, under the MIT license. The source is at; The plugin itself is by Parrot Cart, unde\u2026"
+  "credits": "PCE-GO by Alex Duchesne, from retro-go, under the GPL-2.0. It comes from HuExpress, Hu-Go! and Bero's PCE emulator.; This copy of PCE-GO is from pico-pcePlus, under the GPL-3.0. The source is at; TinyUSB by Ha Thach, under the MIT license. The source is at; OGX-Mini's Xbox pad drivers by wiredOppos\u2026"
 }

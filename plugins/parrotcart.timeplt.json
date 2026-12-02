@@ -2,14 +2,14 @@
   "schema": 2,
   "id": "parrotcart.timeplt",
   "name": "Time Pilot",
-  "version": "0.1.4",
+  "version": "0.1.7",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 air combat arcade game",
   "repo": "plasticbugs/parrot-plugin-timeplt",
   "repo_id": 1468031711,
   "owner": "plasticbugs",
   "api": 1,
-  "home": "/TIMEPLT",
+  "home": "",
   "opens": [],
   "uses": [
     "usb-host"
@@ -25,45 +25,45 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/blob/v0.1.4/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/blob/v0.1.7/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-timeplt/tree/v0.1.4",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-timeplt/blob/v0.1.4/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-timeplt/tree/v0.1.7",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-timeplt/blob/v0.1.7/README.md",
   "release": {
-    "tag": "v0.1.4",
-    "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/releases/tag/v0.1.4",
-    "published": "2026-11-29"
+    "tag": "v0.1.7",
+    "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/releases/tag/v0.1.7",
+    "published": "2026-12-02"
   },
   "download": {
     "name": "TIMEPLT.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/releases/download/v0.1.4/TIMEPLT.CVP",
-    "size": 237186,
-    "sha256": "1b6c312e9df04a29f1cb8cd8306795d6190cdfed711d87b434a7555a2135e832"
+    "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/releases/download/v0.1.7/TIMEPLT.CVP",
+    "size": 248743,
+    "sha256": "c2adbc9aa0c58e2f07b615a21ace4f9f5be0be57488107ccfb798934b07676de"
   },
   "image": {
-    "size": 233984,
-    "sha256": "e33fb4f39f69386de7d27c9dcb8bf29989fb1cd657a5805184fe0ea2fb0e39cb",
+    "size": 245248,
+    "sha256": "0d00c6e123ae588cb18503836261231835df2db9457cf69b27bbf617f76e96aa",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2690,
-      "sha256": "2a42c30c47141e76a198eb895cd486d34da39869ac3eaf9cfb1b4cdea717fee1",
-      "lines": 123
+      "size": 2983,
+      "sha256": "11e5163d386689255f78c10bb165f3392c3e80765b66ff9d696ab892301c4ede",
+      "lines": 134
     },
     "web": {
       "file": "README.md",
-      "size": 3933,
-      "sha256": "f87e92ef37e6742de08aac366feaa89748fae7cc8435269a4caf3c1ae1e77a91",
-      "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/blob/v0.1.4/README.md"
+      "size": 4237,
+      "sha256": "6c5c455fc4a9efd897c3a57ad31831a450ba79a6836b4198ee6a34a51531eb29",
+      "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/blob/v0.1.7/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1276,
-      "sha256": "ebfb23caf820a753334094fab924676faeaa33ae31f57f090d0cbc51d3eb2983"
+      "size": 1279,
+      "sha256": "0d3cc9e2ef0f2dcca24143244f63730985025d673b02869f54d381b6296a8e4c"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.7",
+      "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/releases/tag/v0.1.7",
+      "published": "2026-12-02",
+      "version": "0.1.7",
+      "notes": "Changes since 0.1.4:\n\n- Your MAME set can go anywhere on the card now. With cart firmware 1.11 or later, the cart looks for `/ARCADE/timeplt.zip`, and if it isn't there it asks you to pick the set once and remembers where it is. With older firmware it looks only in `/ARCADE`, `/TIMEPLT` and `/TIMEPLT.ZIP`.\n- More USB pads work: Xbox 360, Xbox One and Series pads, and the Logitech F310 in either mode. Pads that showed up but never sent their buttons work now too. The Xbox pad support is ported from OGX-Mini (MIT).\n- Fixes the full-screen flashes and most of the stray lines on consoles without the Super Game Module.\n\nSource: https://github.com/plasticbugs/parrot-plugin-timeplt/tree/v0.1.7"
+    },
     {
       "tag": "v0.1.4",
       "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/releases/tag/v0.1.4",
@@ -109,7 +116,7 @@
     }
   ],
   "added": "2026-11-22",
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "submission": null,
   "credits": "Parts of this plugin are ports of MAME's code, or were checked against it. That code is under the BSD-3-Clause license, and its authors are:; Nicola Salmoria, for the Time Pilot driver and its sound board.; Juergen Buchmueller, for the Z80 CPU, and Andrei I. Holub for its instruction list.; Courier\u2026"
 }

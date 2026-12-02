@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.padtest",
   "name": "Pad Test",
-  "version": "0.1.7",
+  "version": "0.1.10",
   "by": "Parrot Cart",
   "description": "Tester for USB gamepads",
   "repo": "plasticbugs/parrot-plugin-padtest",
@@ -25,45 +25,45 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-padtest/blob/v0.1.7/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-padtest/blob/v0.1.10/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-padtest/tree/v0.1.7",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-padtest/blob/v0.1.7/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-padtest/tree/v0.1.10",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-padtest/blob/v0.1.10/README.md",
   "release": {
-    "tag": "v0.1.7",
-    "url": "https://github.com/plasticbugs/parrot-plugin-padtest/releases/tag/v0.1.7",
-    "published": "2026-11-29"
+    "tag": "v0.1.10",
+    "url": "https://github.com/plasticbugs/parrot-plugin-padtest/releases/tag/v0.1.10",
+    "published": "2026-12-02"
   },
   "download": {
     "name": "PADTEST.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-padtest/releases/download/v0.1.7/PADTEST.CVP",
-    "size": 101342,
-    "sha256": "61e9c8bbc1164aef23c20e910965b569180c7e31d5580a1b73c6f166928aced8"
+    "url": "https://github.com/plasticbugs/parrot-plugin-padtest/releases/download/v0.1.10/PADTEST.CVP",
+    "size": 121422,
+    "sha256": "b9c99523431408480f32c7b3008ddd3ae8b723e595224153ac3252ba11cd7ca8"
   },
   "image": {
-    "size": 99072,
-    "sha256": "6c02ea2745dd1045da40db076c46b1fe3cda7e4c4482a57e83550cbd5d3cb6cf",
+    "size": 117248,
+    "sha256": "ddc73b31ab98d84b7716191a0612a2ac5ec0b573e9a5502ccd49974653f3e06d",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 1758,
-      "sha256": "b03301671642ebcd698271739196af8b957b4652eee8c9b4fa4880c04bdfaed5",
-      "lines": 85
+      "size": 3662,
+      "sha256": "0626930a4d538c33453f5cf47885b1e995a2f9e48418272e054f81925c4e03df",
+      "lines": 154
     },
     "web": {
       "file": "README.md",
-      "size": 2503,
-      "sha256": "1404554fd9532d3452e5272054eb51cf018c5c6f725b3379db8a9ee3d8beb674",
-      "url": "https://github.com/plasticbugs/parrot-plugin-padtest/blob/v0.1.7/README.md"
+      "size": 4286,
+      "sha256": "123bd6ddfb4b202cde5b7c1429f2b1774f30c17e6cb8a65eb6f9a3e80fb96715",
+      "url": "https://github.com/plasticbugs/parrot-plugin-padtest/blob/v0.1.10/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1264,
-      "sha256": "0823331f60b85c70447d8d2e2ddcd2f54f7f9cb35ff8194c972cde76206a3a6c"
+      "size": 1284,
+      "sha256": "4cc68e017bd5545dcb2cf80e96474a75b5252649ab93d5f4cfee31b6c10f1705"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.10",
+      "url": "https://github.com/plasticbugs/parrot-plugin-padtest/releases/tag/v0.1.10",
+      "published": "2026-12-02",
+      "version": "0.1.10",
+      "notes": "Changes since 0.1.7:\n\n- Shows Xbox 360, Xbox One and Series pads, and the Logitech F310 in either mode. The Xbox pad support is ported from OGX-Mini (MIT).\n- Pads are now asked for their reports as often as they want to be asked, which got the Logitech F310 working on a hub. That's key 2 (EPX), now the default. Key 1 (SLOT) puts back the old way, to compare.\n- New rows follow pad 1's USB transfers, to show where a pad's reports stop.\n- A hub port that the hub keeps turning off is given up on instead of being tried again and again.\n- HID pads are asked to send their state every 32 ms even when nothing changes, so a lost press or release is put right.\n- The top line shows how long USB interrupts take.\n- Fixes the stray lines and screen glitches on consoles without the Super Game Module.\n\nSource: https://github.com/plasticbugs/parrot-plugin-padtest/tree/v0.1.10"
+    },
     {
       "tag": "v0.1.7",
       "url": "https://github.com/plasticbugs/parrot-plugin-padtest/releases/tag/v0.1.7",
@@ -95,7 +102,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-11-28",
+  "updated": "2026-12-01",
   "submission": null,
-  "credits": "TinyUSB by Ha Thach, under the MIT license. The source is at https://github.com/hathach/tinyusb; The plugin itself is by Parrot Cart."
+  "credits": "TinyUSB by Ha Thach, under the MIT license. The source is at https://github.com/hathach/tinyusb; The Xbox pad code is based on OGX-Mini's, under the MIT license: Copyright (c) 2024 wiredOpposite, (c) 2024 OpenStickCommunity, (c) 2021 Jason Skuby, (c) 2020 Ryan Wendland. The source is at https://git\u2026"
 }

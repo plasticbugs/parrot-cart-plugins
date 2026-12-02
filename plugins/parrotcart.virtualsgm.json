@@ -1,0 +1,87 @@
+{
+  "schema": 2,
+  "id": "parrotcart.virtualsgm",
+  "name": "virtualSGM",
+  "version": "0.1.3",
+  "by": "Parrot Cart",
+  "description": "Emulator for ColecoVision games with a Super Game Module",
+  "repo": "plasticbugs/parrot-plugin-virtualsgm",
+  "repo_id": 1480356056,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/SGM",
+  "opens": [
+    ".sgm"
+  ],
+  "uses": [
+    "psram",
+    "standalone"
+  ],
+  "tags": [
+    "consoles"
+  ],
+  "icon": "0054fefefefe5400",
+  "file_icon": "00fefefefe7c6c00",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/blob/v0.1.3/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/tree/v0.1.3",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/blob/v0.1.3/README.md",
+  "release": {
+    "tag": "v0.1.3",
+    "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/releases/tag/v0.1.3",
+    "published": "2026-12-02"
+  },
+  "download": {
+    "name": "SGM.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/releases/download/v0.1.3/SGM.CVP",
+    "size": 186716,
+    "sha256": "b698c64a1b619ffdc7a47b24073b262b616d1f1ae32007008f3f24089434361d"
+  },
+  "image": {
+    "size": 182784,
+    "sha256": "04f6288f294169920a8e4f2fe01c3449579ce273d8afc9a6a15e308ee17545c7",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 3420,
+      "sha256": "94b83446a06e61e5eedafec614c01ead94f4c9aa9984830130684f7e8d49d487",
+      "lines": 149
+    },
+    "web": {
+      "file": "README.md",
+      "size": 8916,
+      "sha256": "89716767ca0dc0eb53b060f1508643c27ec4598edab755f37680e2f16f623466",
+      "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/blob/v0.1.3/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 1488,
+      "sha256": "59c2af7d435e8eb16491af7bb21105684382f5fbfdc106c894c6210de1262377"
+    },
+    {
+      "file": "screenshot-2.png",
+      "size": 1279,
+      "sha256": "2132bcb7febf561e633293a5588200ec8f5e2a11e587545af98d1ea1842a550e"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.3",
+      "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/releases/tag/v0.1.3",
+      "published": "2026-12-02",
+      "version": "0.1.3",
+      "notes": "The first release of virtualSGM. It plays ColecoVision games with a Super Game Module built into the cart: games made for the module on a console without one, ordinary games, and MegaCart games up to 1 MB.\n\n- Put games in `/SGM` on the card and pick one from the list, or open a `.sgm` file from the card's folders.\n- It needs the ColecoVision BIOS in `/BIOS/COLECO.ROM`. Firmware 1.9 copies it there from your console. The BIOS can also go anywhere else on the card. The cart asks for it the first time if it isn't in `/BIOS/COLECO.ROM`, and remembers where it is (cart firmware 1.11).\n- When a game keeps a sprite hidden because more than 4 share its line, the sprites take turns so you still see it. Both fire buttons and # held for a second turn that off and on, and the cart remembers.\n\nIt's made with MAME 0.288's Z80 (BSD 3-Clause), and it works as MAME 0.288's ColecoVision, Super Game Module and MegaCart do. The plugin is under the MIT license. The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-virtualsgm/tree/v0.1.3"
+    }
+  ],
+  "added": "2026-12-01",
+  "updated": "2026-12-01",
+  "submission": null,
+  "credits": "The Z80 is MAME 0.288's, by Juergen Buchmueller and Andrei I. Holub, BSD 3-Clause:; The ColecoVision, the Super Game Module and the MegaCart work as MAME 0.288's do (the MAME team, BSD 3-Clause):; The video chip and the sound on the console come from the Parrot Cart MSX plugin, MIT:; Parrot Cart pl\u2026"
+}

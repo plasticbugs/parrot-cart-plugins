@@ -5,7 +5,7 @@ This plugin lets Parrot Cart play Konami's 1982 Time Pilot arcade game on the Co
 ## What goes on the card
 
 1. Copy `TIMEPLT.CVP` into the `/PLUGINS` folder.
-2. Make a folder named `/TIMEPLT` and put MAME's `timeplt.zip` in it as it is, or the 11 files from it loose. You can also put the zip in the card's top folder as `/TIMEPLT.ZIP`.
+2. Put MAME's `timeplt.zip` anywhere on the card, as it is, or its 11 files loose. The cart looks for `/ARCADE/timeplt.zip` first. If it isn't there, the cart asks you to pick it the first time and remembers where it is. For loose files, pick any one of them. Cart firmware older than 1.11 looks only in `/ARCADE`, `/TIMEPLT` and `/TIMEPLT.ZIP`.
 3. Start Time Pilot from the menu.
 
 The plugin knows each ROM by its size and contents, so the file names don't matter. If a ROM is missing, the screen names it. Only MAME's `timeplt` set works. The clones have different ROMs.
@@ -47,7 +47,7 @@ Parts of this plugin are ports of MAME's code, or were checked against it. That 
 - Aaron Giles and O. Galibert, for MAME's scheduler, screen timing and sound streams.
 - Miodrag Milanovic, AJR and Manuel Abadia, for the sound latch, the LS259 latch and Konami's input ports.
 
-You can find MAME at https://www.mamedev.org. The zip reader follows Mark Adler's puff, from zlib. USB support comes from TinyUSB by Ha Thach, under the MIT license. The plugin is built with the Raspberry Pi Pico SDK (BSD-3-Clause) and the Parrot Cart SDK (MIT).
+You can find MAME at https://www.mamedev.org. The zip reader follows Mark Adler's puff, from zlib. USB support comes from TinyUSB by Ha Thach, under the MIT license. The Xbox pad support is ported from OGX-Mini by wiredOpposite, OpenStickCommunity, Jason Skuby and Ryan Wendland, under the MIT license. The plugin is built with the Raspberry Pi Pico SDK (BSD-3-Clause) and the Parrot Cart SDK (MIT).
 
 The plugin is by Parrot Cart, and it's free. Its source is here: https://github.com/plasticbugs/parrot-plugin-timeplt
 

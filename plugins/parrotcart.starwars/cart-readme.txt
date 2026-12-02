@@ -11,13 +11,20 @@ SETUP
    /PLUGINS folder on the
    card.
 2. Put the ROMs from MAME's
-   starwars set in a folder
-   named /STARWARS. You can
-   copy the 13 files loose, or
-   copy starwars.zip as it is.
-   You can also put the zip in
-   the card's top folder as
-   /STARWARS.ZIP.
+   starwars set anywhere on
+   the card, as starwars.zip
+   or as its 13 loose files.
+   The cart looks for
+   /ARCADE/starwars.zip first.
+   If it isn't there, the cart
+   asks you to pick it the
+   first time and remembers
+   where it is. For loose
+   files, pick any one of
+   them. Cart firmware older
+   than 1.11 looks only in
+   /ARCADE and /STARWARS, and
+   at /STARWARS.ZIP.
 3. Start Star Wars from the
    Plugins page in the menu.
 
@@ -82,11 +89,18 @@ SAVES
 
 High scores and the game's
 settings are saved in
-/STARWARS/STARWARS.NV when you
+starwars.nv, in the same
+folder as the set, when you
 press RESET. Press RESET
 before you turn the console
 off, or new high scores are
-lost.
+lost. Versions before 0.1.14
+kept them in
+/STARWARS/STARWARS.NV, which
+is the same file while the set
+is in /STARWARS. If you move
+the set, move that file with
+it as starwars.nv.
 
 CREDITS
 
@@ -126,7 +140,12 @@ zip reader follows Mark
 Adler's puff, from zlib. USB
 support comes from TinyUSB by
 Ha Thach, under the MIT
-license.
+license. The Xbox pad support
+is ported from OGX-Mini by
+wiredOpposite,
+OpenStickCommunity, Jason
+Skuby and Ryan Wendland, under
+the MIT license.
 
 The plugin itself is by Parrot
 Cart, and it's free. Its

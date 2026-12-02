@@ -2,14 +2,14 @@
   "schema": 2,
   "id": "parrotcart.cloak",
   "name": "Cloak & Dagger",
-  "version": "0.1.6",
+  "version": "0.1.9",
   "by": "Parrot Cart",
   "description": "Emulator for the 1983 twin-stick spy arcade game",
   "repo": "plasticbugs/parrot-plugin-cloak",
   "repo_id": 1468024984,
   "owner": "plasticbugs",
   "api": 1,
-  "home": "/CLOAK",
+  "home": "",
   "opens": [],
   "uses": [
     "usb-host"
@@ -25,45 +25,45 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-cloak/blob/v0.1.6/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-cloak/blob/v0.1.9/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-cloak/tree/v0.1.6",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-cloak/blob/v0.1.6/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-cloak/tree/v0.1.9",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-cloak/blob/v0.1.9/README.md",
   "release": {
-    "tag": "v0.1.6",
-    "url": "https://github.com/plasticbugs/parrot-plugin-cloak/releases/tag/v0.1.6",
-    "published": "2026-11-29"
+    "tag": "v0.1.9",
+    "url": "https://github.com/plasticbugs/parrot-plugin-cloak/releases/tag/v0.1.9",
+    "published": "2026-12-02"
   },
   "download": {
     "name": "CLOAK.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-cloak/releases/download/v0.1.6/CLOAK.CVP",
-    "size": 269361,
-    "sha256": "b89441a097e6022180901755e4209ce655ea04a344e28c13a7d91c90caf01e9c"
+    "url": "https://github.com/plasticbugs/parrot-plugin-cloak/releases/download/v0.1.9/CLOAK.CVP",
+    "size": 281053,
+    "sha256": "a7d26aa9889c05de48c04b7f1ef80eaf30b3fad94eb001c9ff27e86729788696"
   },
   "image": {
-    "size": 265728,
-    "sha256": "f0299eef6f65519ce960bd5384d407a96b19e316c603ce579eca8e705b4401f0",
+    "size": 276992,
+    "sha256": "c9f87443ad44fe88fda570ab8a97b34909b0eb3ab142b5f587789ed2c961c182",
     "kind": "xip"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3121,
-      "sha256": "eafcb4e3200db83797b1c9fb0a673078623b47d5eb56b2a1d48a972939ad9c98",
-      "lines": 145
+      "size": 3549,
+      "sha256": "00c7f7a3f6563e7eb84c8e1226f01f1793f05d152f2d71b4e3a39dd224a53da6",
+      "lines": 161
     },
     "web": {
       "file": "README.md",
-      "size": 3897,
-      "sha256": "28b8d0c71ace8ae1d9ab7136b1cca07229edca1f0bd5ae5e399599f77e7c7f8e",
-      "url": "https://github.com/plasticbugs/parrot-plugin-cloak/blob/v0.1.6/README.md"
+      "size": 4318,
+      "sha256": "ab53c0a8922a8e8642984199b7d4be036a66d04a0f1ed908f2c62942c38c39e6",
+      "url": "https://github.com/plasticbugs/parrot-plugin-cloak/blob/v0.1.9/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1251,
-      "sha256": "6761b9c7750c3dc2e864b81fbb92ce84428932611139700614377456471cbb98"
+      "size": 1247,
+      "sha256": "4d544b7a9b8e62b22ca7dd5737ce1a897dc11b0ad2df20014c8d8e6a3d088083"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.9",
+      "url": "https://github.com/plasticbugs/parrot-plugin-cloak/releases/tag/v0.1.9",
+      "published": "2026-12-02",
+      "version": "0.1.9",
+      "notes": "Changes since 0.1.6:\n\n- Your MAME set can go anywhere on the card now. With cart firmware 1.11 or later, the cart looks for `/ARCADE/cloak.zip`, and if it isn't there it asks you to pick the set once and remembers where it is. With older firmware it looks only in `/ARCADE`, `/CLOAK` and `/CLOAK.ZIP`.\n- High scores are now saved as `cloak.nv` next to the set. While the set stays in `/CLOAK`, that's the same file as the old `/CLOAK/CLOAK.NV`. If you move the set, move that file with it as `cloak.nv`.\n- More USB pads work: Xbox 360, Xbox One and Series pads, and the Logitech F310 in either mode. Pads that showed up but never sent their buttons work now too. The Xbox pad support is ported from OGX-Mini (MIT).\n- Fixes the full-screen flashes and most of the stray lines on consoles without the Super Game Module.\n\nSource: https://github.com/plasticbugs/parrot-plugin-cloak/tree/v0.1.9"
+    },
     {
       "tag": "v0.1.6",
       "url": "https://github.com/plasticbugs/parrot-plugin-cloak/releases/tag/v0.1.6",
@@ -109,7 +116,7 @@
     }
   ],
   "added": "2026-11-22",
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "submission": null,
   "credits": "The arcade emulation is a port of MAME 0.288's code, under the BSD-3-Clause license. Its authors are:; Dan Boris and Mirko Buffoni, for the Cloak & Dagger driver.; Olivier Galibert, for the 6502 CPU.; Brad Oliver, Eric Smith and Juergen Buchmueller, for the POKEY sound chip.; Aaron Giles, for MAME'\u2026"
 }

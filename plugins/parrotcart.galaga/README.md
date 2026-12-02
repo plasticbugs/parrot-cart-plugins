@@ -14,7 +14,7 @@ Namco's Galaga (1981) on the ColecoVision, from your own MAME set. The board is 
 ## What it needs
 
 - The plugin goes in `/PLUGINS/ARCADE` on the card.
-- Your MAME set "galaga" goes in `/GALAGA`, as `galaga.zip` or as its loose files. It needs MAME 0.288's set, with `51xx.bin` and `54xx.bin`. Each file is found by its CRC, and the screen says which one is missing.
+- Your MAME set "galaga" can go anywhere on the card, as `galaga.zip` or as its loose files. The cart looks for `/ARCADE/galaga.zip` first. If it isn't there, the cart asks you to pick it the first time and remembers where it is. For loose files, pick any one of them. It needs MAME 0.288's set, with `51xx.bin` and `54xx.bin`. Each file is found by its CRC, and the screen says which one is missing. Cart firmware older than 1.11 looks only in `/ARCADE` and `/GALAGA`.
 - USB pads need a powered hub between them and the cart.
 
 ## The screen
@@ -26,6 +26,7 @@ The play area is scaled to 3/4. The scores, HIGH SCORE, CREDIT and the ships in 
 - MAME 0.288, BSD 3-Clause: the Galaga driver (Nicola Salmoria), the 06XX and 51XX (Mike Harris, Aaron Giles), the 54XX (Aaron Giles), the starfield (Robert Hildinger), the sound circuit (Derrick Renaud, K.Wilkins), the MB88 (Ernesto Corvi), the WSG (Nicola Salmoria, Aaron Giles), the Z80 (Juergen Buchmueller, Andrei I. Holub), the scheduler and screen timing (Aaron Giles), the 74LS259 (AJR), resistor weights (Couriersud): <https://github.com/mamedev/mame>
 - Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT: <https://github.com/plasticbugs/parrot-plugin-template>
 - TinyUSB, by Ha Thach and contributors, MIT: <https://github.com/hathach/tinyusb>
+- OGX-Mini's Xbox pad drivers, by wiredOpposite, OpenStickCommunity, Jason Skuby and Ryan Wendland, MIT: <https://github.com/wiredopposite/OGX-Mini>
 - Raspberry Pi Pico SDK, BSD 3-Clause: <https://github.com/raspberrypi/pico-sdk>
 
 Galaga is a trademark of its owner. This plugin isn't made or approved by them. It has no part of the game in it, and runs the ROMs you put on the card.
@@ -72,7 +73,7 @@ to build and run it).
 
 `test/run.sh` runs the plugin on the Mac and in MAME's ColecoVision. Without
 a card it checks the "no card" screen. With `GALAGA_CARD` set to a card
-image that holds your set in `/GALAGA` (`tools/mkcard.sh`), `galaga-play`
+image that holds your set in `/ARCADE` (`tools/mkcard.sh`), `galaga-play`
 plays a minute of the game and checks that no list is late. Then
 `galaga-heal` (`test/heal.sh`) plays that minute's lists twice in MAME. The
 second time, some lists run twice, as they do on the console when the cart

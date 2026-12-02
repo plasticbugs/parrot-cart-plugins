@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.psgsynth",
   "name": "PSG Synth",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "by": "Parrot Cart",
   "description": "Synth for USB MIDI keyboards",
   "repo": "plasticbugs/parrot-plugin-psgsynth",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/blob/v1.0.3/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/blob/v1.0.5/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/tree/v1.0.3",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/blob/v1.0.3/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/tree/v1.0.5",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/blob/v1.0.5/README.md",
   "release": {
-    "tag": "v1.0.3",
-    "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/releases/tag/v1.0.3",
-    "published": "2026-11-29"
+    "tag": "v1.0.5",
+    "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/releases/tag/v1.0.5",
+    "published": "2026-12-02"
   },
   "download": {
     "name": "PSGSYNTH.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/releases/download/v1.0.3/PSGSYNTH.CVP",
-    "size": 108684,
-    "sha256": "d47de6b9dca91efe712734fd956cec351f1d01c329d99a90445bbdb9942cfbf8"
+    "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/releases/download/v1.0.5/PSGSYNTH.CVP",
+    "size": 113036,
+    "sha256": "6c3d644e3239550f00bf84227ca33d7768efcf9eba4ebff41d1a2e474cdf5045"
   },
   "image": {
-    "size": 105984,
-    "sha256": "c1e9d014af3fc9111bf55166b3196fa091133abedb2ec3154cc56ffa7771a436",
+    "size": 110336,
+    "sha256": "82b83368f637554f67bccee9d8b8394c596f4e73de3da9e2251f75b64fe22fd7",
     "kind": "sram"
   },
   "readme": {
@@ -56,7 +56,7 @@
       "file": "README.md",
       "size": 2883,
       "sha256": "5beb122454d0ca86dd0f3da93e2b155bce9207f651284eb465bcb4c379b15daa",
-      "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/blob/v1.0.3/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/blob/v1.0.5/README.md"
     }
   },
   "screenshots": [
@@ -77,6 +77,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v1.0.5",
+      "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/releases/tag/v1.0.5",
+      "published": "2026-12-02",
+      "version": "1.0.5",
+      "notes": "Changes since 1.0.3:\n\n- Fixes the stray lines and screen glitches on consoles without the Super Game Module.\n- USB hubs are now polled in software, the fix that got some USB pads working behind a hub. A MIDI keyboard on a hub is found again when you unplug it and plug it straight back in.\n\nSource: https://github.com/plasticbugs/parrot-plugin-psgsynth/tree/v1.0.5"
+    },
     {
       "tag": "v1.0.3",
       "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/releases/tag/v1.0.3",
@@ -100,7 +107,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-11-28",
+  "updated": "2026-12-01",
   "submission": null,
   "credits": "TinyUSB by Ha Thach, under the MIT license. The source is at https://github.com/hathach/tinyusb; The plugin itself is by Parrot Cart."
 }

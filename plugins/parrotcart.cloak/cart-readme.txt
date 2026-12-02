@@ -11,15 +11,20 @@ SETUP
 1. Copy CLOAK.CVP into the
    /PLUGINS folder on the
    card.
-2. Make a folder named /CLOAK
-   and put MAME's cloak.zip in
-   it as it is, or the files
-   from it loose. You can also
-   put the zip in the card's
-   top folder as /CLOAK.ZIP,
-   but then the high scores
-   aren't saved. Saving them
-   needs the /CLOAK folder.
+2. Put MAME's cloak.zip
+   anywhere on the card, as it
+   is, or the files from it
+   loose. The cart looks for
+   /ARCADE/cloak.zip first. If
+   it isn't there, the cart
+   asks you to pick it the
+   first time and remembers
+   where it is. For loose
+   files, pick any one of
+   them. Cart firmware older
+   than 1.11 looks only in
+   /ARCADE, /CLOAK and
+   /CLOAK.ZIP.
 3. Start Cloak & Dagger from
    the Plugins page in the
    menu.
@@ -94,12 +99,18 @@ through the ColecoVision's
 sound chip as 5,962 samples a
 second.
 
-The high scores are saved in
-/CLOAK/CLOAK.NV when you press
-RESET to go back to the menu.
-The file is the same as MAME's
-nvram/cloak/nvram, so you can
-copy it either way.
+The high scores are saved as
+cloak.nv in the same folder as
+the set when you press RESET
+to go back to the menu.
+Versions before 0.1.9 kept
+them in /CLOAK/CLOAK.NV, which
+is the same file while the set
+is in /CLOAK. If you move the
+set, move that file with it as
+cloak.nv. The file is the same
+as MAME's nvram/cloak/nvram,
+so you can copy it either way.
 
 CREDITS
 
@@ -131,7 +142,12 @@ zip reader follows Mark
 Adler's puff, from zlib. USB
 support comes from TinyUSB by
 Ha Thach, under the MIT
-license.
+license. The Xbox pad support
+is ported from OGX-Mini by
+wiredOpposite,
+OpenStickCommunity, Jason
+Skuby and Ryan Wendland, under
+the MIT license.
 
 The plugin itself is by Parrot
 Cart, and it's free. Its

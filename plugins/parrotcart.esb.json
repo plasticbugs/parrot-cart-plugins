@@ -2,14 +2,14 @@
   "schema": 2,
   "id": "parrotcart.esb",
   "name": "Empire Strikes Back",
-  "version": "0.1.10",
+  "version": "0.1.13",
   "by": "Parrot Cart",
   "description": "Emulator for the vector-based arcade sequel",
   "repo": "plasticbugs/parrot-plugin-esb",
   "repo_id": 1461218701,
   "owner": "plasticbugs",
   "api": 1,
-  "home": "/ESB",
+  "home": "",
   "opens": [],
   "uses": [
     "usb-host"
@@ -25,45 +25,45 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-esb/blob/v0.1.10/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-esb/blob/v0.1.13/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-esb/tree/v0.1.10",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-esb/blob/v0.1.10/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-esb/tree/v0.1.13",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-esb/blob/v0.1.13/README.md",
   "release": {
-    "tag": "v0.1.10",
-    "url": "https://github.com/plasticbugs/parrot-plugin-esb/releases/tag/v0.1.10",
-    "published": "2026-11-29"
+    "tag": "v0.1.13",
+    "url": "https://github.com/plasticbugs/parrot-plugin-esb/releases/tag/v0.1.13",
+    "published": "2026-12-02"
   },
   "download": {
     "name": "ESB.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-esb/releases/download/v0.1.10/ESB.CVP",
-    "size": 203384,
-    "sha256": "f350bc55400cc906958f34b6e5fca34025c541258fa7553717e9b1168e12b66d"
+    "url": "https://github.com/plasticbugs/parrot-plugin-esb/releases/download/v0.1.13/ESB.CVP",
+    "size": 197226,
+    "sha256": "1fcfe463b861664423065b7bdebdf6e501c1ee59abc467c6a7da83f013dd0123"
   },
   "image": {
-    "size": 199936,
-    "sha256": "f20934c8a1224187f7c3d6493e50523916d9978ee6abb5ec80b2f35aa54c9745",
+    "size": 193280,
+    "sha256": "b1f8bbc0d0d7f3de746ab864df501d9610e5bd41ab529ad3922981b20f700f4c",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2936,
-      "sha256": "e3a12b012acbc2c38703981eaf2d022083a39aced0b586845533525f252c7a25",
-      "lines": 138
+      "size": 3434,
+      "sha256": "54685fc566851b809a8c23e10ed4eefd329a7928aee1ac5d194a1e0caed4ab81",
+      "lines": 155
     },
     "web": {
       "file": "README.md",
-      "size": 3701,
-      "sha256": "194c20b34154df867708593d3f7361c0097cba8d3a9c500e01c01b63516a6ffa",
-      "url": "https://github.com/plasticbugs/parrot-plugin-esb/blob/v0.1.10/README.md"
+      "size": 4191,
+      "sha256": "fb99c0de96f15b30ff8ef55ca908522c4dfa500d73d8860cdaa2265099fd934a",
+      "url": "https://github.com/plasticbugs/parrot-plugin-esb/blob/v0.1.13/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1291,
-      "sha256": "f8f214f9e7b7355c52e7bf3ded7f0545d5671591abe7d1aece9aa356f974f589"
+      "size": 1297,
+      "sha256": "f2e8dc6a71a8d3e52155dea7149e130d075e2237982f9f313ac29d32da00e2f1"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.13",
+      "url": "https://github.com/plasticbugs/parrot-plugin-esb/releases/tag/v0.1.13",
+      "published": "2026-12-02",
+      "version": "0.1.13",
+      "notes": "Changes since 0.1.10:\n\n- Your MAME set can go anywhere on the card now. With cart firmware 1.11 or later, the cart looks for `/ARCADE/esb.zip`, and if it isn't there it asks you to pick the set once and remembers where it is. With older firmware it looks only in `/ARCADE` and `/ESB`, and at `/ESB.ZIP`.\n- High scores and settings are now saved as `esb.nv` next to the set. While the set stays in `/ESB`, that's the same file as the old `/ESB/ESB.NV`. If you move the set, move that file with it as `esb.nv`.\n- More USB pads work: Xbox 360, Xbox One and Series pads, and the Logitech F310 in either mode. Pads that showed up but never sent their buttons work now too. The Xbox pad support is ported from OGX-Mini (MIT).\n- Fixes the full-screen flashes and most of the stray lines on consoles without the Super Game Module.\n\nSource: https://github.com/plasticbugs/parrot-plugin-esb/tree/v0.1.13"
+    },
     {
       "tag": "v0.1.10",
       "url": "https://github.com/plasticbugs/parrot-plugin-esb/releases/tag/v0.1.10",
@@ -109,7 +116,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "submission": null,
   "credits": "Parts of this plugin are ports of MAME's code, or were checked against it. That code is under the BSD-3-Clause license, and its authors are:; Steve Baines and Frank Palazzolo, for the Star Wars driver and the matrix processor.; Aaron Giles, for the slapstic chip.; Mathis Rosenhauer, for the vector\u2026"
 }

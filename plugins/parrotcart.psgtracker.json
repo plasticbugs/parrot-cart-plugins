@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.psgtracker",
   "name": "PSG Tracker",
-  "version": "0.1.1",
+  "version": "0.1.3",
   "by": "Parrot Cart",
   "description": "Step sequencer for the console's sound chip",
   "repo": "plasticbugs/parrot-plugin-psgtracker",
@@ -29,38 +29,38 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/blob/v0.1.1/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/blob/v0.1.3/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/tree/v0.1.1",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/blob/v0.1.1/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/tree/v0.1.3",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/blob/v0.1.3/README.md",
   "release": {
-    "tag": "v0.1.1",
-    "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/releases/tag/v0.1.1",
-    "published": "2026-11-29"
+    "tag": "v0.1.3",
+    "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/releases/tag/v0.1.3",
+    "published": "2026-12-02"
   },
   "download": {
     "name": "PSGTRACK.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/releases/download/v0.1.1/PSGTRACK.CVP",
-    "size": 178913,
-    "sha256": "131912857550d1298394b74bca7c58ebd88a32e2fa4ff012148a50ea0b92af41"
+    "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/releases/download/v0.1.3/PSGTRACK.CVP",
+    "size": 189825,
+    "sha256": "0df61dd8755985f18f5f1e52b85547768914c5df3cf983bfc8c3c9f18c56cb6c"
   },
   "image": {
-    "size": 168448,
-    "sha256": "51a55177bb38ed20f98eee9667bcd6176d53484effbcab19945f9acc98838dbb",
+    "size": 179200,
+    "sha256": "4c986bc0122e588b1b90455b4abbf79ecfbbb0a63927dba2620c16947ecb7dd4",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 9953,
-      "sha256": "16926b688569d131f4a9ff2aa441e83ab338e8fb70fb3464d25fd6470b902c6f",
-      "lines": 451
+      "size": 10113,
+      "sha256": "c099a1da3d2a8d0e78ce926f8434d06f95ce348c84a7d2d5fb91e5d15c6f1f09",
+      "lines": 458
     },
     "web": {
       "file": "README.md",
-      "size": 9642,
-      "sha256": "a64a147d09cee303afa408415f5aea2a33ce3f977b9d8ff0fa4dd106832bb6e7",
-      "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/blob/v0.1.1/README.md"
+      "size": 9791,
+      "sha256": "29f9a977196e5f8a53e883e3db90a170a4ae34c7af49bf6b67b1baa1bb2ac6a4",
+      "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/blob/v0.1.3/README.md"
     }
   },
   "screenshots": [
@@ -82,6 +82,13 @@
   ],
   "history": [
     {
+      "tag": "v0.1.3",
+      "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/releases/tag/v0.1.3",
+      "published": "2026-12-02",
+      "version": "0.1.3",
+      "notes": "Changes since 0.1.1:\n\n- Fixes the stray lines and screen glitches on consoles without the Super Game Module.\n- More USB pads work: Xbox 360, Xbox One and Series pads, and the Logitech F310 in either mode. Pads that showed up but never sent their buttons work now too. The Xbox pad support is ported from OGX-Mini (MIT).\n\nSource: https://github.com/plasticbugs/parrot-plugin-psgtracker/tree/v0.1.3"
+    },
+    {
       "tag": "v0.1.1",
       "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/releases/tag/v0.1.1",
       "published": "2026-11-29",
@@ -90,7 +97,7 @@
     }
   ],
   "added": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "submission": null,
-  "credits": "Every sound is made by this plugin's own code, from the chip's tones and noise. There are no samples. The screen art and the icon are its own too.; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by Ha Thach and contributors, MIT:; Raspberry Pi Pico SDK, BSD 3-C\u2026"
+  "credits": "Every sound is made by this plugin's own code, from the chip's tones and noise. There are no samples. The screen art and the icon are its own too.; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by Ha Thach and contributors, MIT:; OGX-Mini's Xbox pad drivers, b\u2026"
 }

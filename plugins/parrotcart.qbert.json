@@ -2,14 +2,14 @@
   "schema": 2,
   "id": "parrotcart.qbert",
   "name": "Q*bert",
-  "version": "0.1.10",
+  "version": "0.1.13",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 pyramid-hopping arcade game",
   "repo": "plasticbugs/parrot-plugin-qbert",
   "repo_id": 1468023155,
   "owner": "plasticbugs",
   "api": 1,
-  "home": "/QBERT",
+  "home": "",
   "opens": [],
   "uses": [
     "usb-host"
@@ -25,45 +25,45 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-qbert/blob/v0.1.10/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-qbert/blob/v0.1.13/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-qbert/tree/v0.1.10",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-qbert/blob/v0.1.10/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-qbert/tree/v0.1.13",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-qbert/blob/v0.1.13/README.md",
   "release": {
-    "tag": "v0.1.10",
-    "url": "https://github.com/plasticbugs/parrot-plugin-qbert/releases/tag/v0.1.10",
-    "published": "2026-11-29"
+    "tag": "v0.1.13",
+    "url": "https://github.com/plasticbugs/parrot-plugin-qbert/releases/tag/v0.1.13",
+    "published": "2026-12-02"
   },
   "download": {
     "name": "QBERT.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-qbert/releases/download/v0.1.10/QBERT.CVP",
-    "size": 241642,
-    "sha256": "07cd7c8d84afa7ada9f15d5d7bc44ccd24cd4b335b04ac7e2e6f876893d04e60"
+    "url": "https://github.com/plasticbugs/parrot-plugin-qbert/releases/download/v0.1.13/QBERT.CVP",
+    "size": 233833,
+    "sha256": "e9e163f29be973b279108314c6811e28ab141d34822b65838306db773572c959"
   },
   "image": {
-    "size": 237824,
-    "sha256": "de00ed8e09039e88f5a3b7b5e7b3aa6a6257ad9e020c9676d6ee3dfcd5c5c758",
+    "size": 229632,
+    "sha256": "bce859aa666dd8954a1aed310629d27adf91dcd3df17e8fca5847e436e764298",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3306,
-      "sha256": "119c9af264697b947b7b4c2148ac63d48c6e5334b919720f4f16cfdc2f0833d3",
-      "lines": 156
+      "size": 3689,
+      "sha256": "4549cee1982b66b712d871d647c7dc3ab60b9e9ed1705b384b175df8d0e11e29",
+      "lines": 171
     },
     "web": {
       "file": "README.md",
-      "size": 4095,
-      "sha256": "286db907f9fae515f4505dd18599b27707ce281ffc5ec14256e5c45a3f54978c",
-      "url": "https://github.com/plasticbugs/parrot-plugin-qbert/blob/v0.1.10/README.md"
+      "size": 4464,
+      "sha256": "4024ec60151328589768f4b8c5122b38936065df3d544fd7a22a015fb2747bf3",
+      "url": "https://github.com/plasticbugs/parrot-plugin-qbert/blob/v0.1.13/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1258,
-      "sha256": "126915b38006e7073f16561e3cd3d72c890f0c5d21c0a8da131f71eb937c7ddd"
+      "size": 1244,
+      "sha256": "fceeb54bf80571ed328d8a43151f9e9e546c77752de3491911b9d9b572094859"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.13",
+      "url": "https://github.com/plasticbugs/parrot-plugin-qbert/releases/tag/v0.1.13",
+      "published": "2026-12-02",
+      "version": "0.1.13",
+      "notes": "Changes since 0.1.10:\n\n- Your MAME set can go anywhere on the card now. With cart firmware 1.11 or later, the cart looks for `/ARCADE/qbert.zip`, and if it isn't there it asks you to pick the set once and remembers where it is. With older firmware it looks only in `/ARCADE`, `/QBERT` and `/QBERT.ZIP`.\n- High scores and settings are now saved as `qbert.nv` next to the set. While the set stays in `/QBERT`, that's the same file as the old `/QBERT/QBERT.NV`. If you move the set, move that file with it as `qbert.nv`.\n- More USB pads work: Xbox 360, Xbox One and Series pads, and the Logitech F310 in either mode. Pads that showed up but never sent their buttons work now too. The Xbox pad support is ported from OGX-Mini (MIT).\n- Fixes the full-screen flashes and most of the stray lines on consoles without the Super Game Module.\n\nSource: https://github.com/plasticbugs/parrot-plugin-qbert/tree/v0.1.13"
+    },
     {
       "tag": "v0.1.10",
       "url": "https://github.com/plasticbugs/parrot-plugin-qbert/releases/tag/v0.1.10",
@@ -109,7 +116,7 @@
     }
   ],
   "added": "2026-11-22",
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "submission": null,
   "credits": "The arcade emulation is a port of MAME 0.288's code, under the BSD-3-Clause license. Its authors are:; Fabrice Frances, Nicola Salmoria and Aaron Giles, for the Gottlieb driver.; Aaron Giles, for the Gottlieb sound board, MAME's scheduler and the watchdog.; Carl, for the 8088 CPU.; Olivier Galibert\u2026"
 }

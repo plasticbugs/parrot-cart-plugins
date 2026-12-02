@@ -2,14 +2,14 @@
   "schema": 2,
   "id": "parrotcart.docastle",
   "name": "Mr. Do's Castle",
-  "version": "0.1.5",
+  "version": "0.1.8",
   "by": "Parrot Cart",
   "description": "Emulator for the 1983 hammer-swinging castle arcade game",
   "repo": "plasticbugs/parrot-plugin-docastle",
   "repo_id": 1476887454,
   "owner": "plasticbugs",
   "api": 1,
-  "home": "/DOCASTLE",
+  "home": "",
   "opens": [],
   "uses": [
     "usb-host"
@@ -25,38 +25,38 @@
   "license": {
     "spdx": null,
     "name": "See the LICENSE file",
-    "url": "https://github.com/plasticbugs/parrot-plugin-docastle/blob/v0.1.5/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-docastle/blob/v0.1.8/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-docastle/tree/v0.1.5",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-docastle/blob/v0.1.5/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-docastle/tree/v0.1.8",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-docastle/blob/v0.1.8/README.md",
   "release": {
-    "tag": "v0.1.5",
-    "url": "https://github.com/plasticbugs/parrot-plugin-docastle/releases/tag/v0.1.5",
-    "published": "2026-11-29"
+    "tag": "v0.1.8",
+    "url": "https://github.com/plasticbugs/parrot-plugin-docastle/releases/tag/v0.1.8",
+    "published": "2026-12-02"
   },
   "download": {
     "name": "DOCASTLE.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-docastle/releases/download/v0.1.5/DOCASTLE.CVP",
-    "size": 261668,
-    "sha256": "5b35c6e7730614810ab9b86a0427927dfb8b4ca4c0de1bcc37dd825bcb8b9c0b"
+    "url": "https://github.com/plasticbugs/parrot-plugin-docastle/releases/download/v0.1.8/DOCASTLE.CVP",
+    "size": 253391,
+    "sha256": "bfbadea5606a1392eb56e9116e25369e45fbbb4f410fc642fecb6efdb02b41b7"
   },
   "image": {
-    "size": 258816,
-    "sha256": "2a62c0bb7746a39cc802cf0aea3e3cb7eb3e3c070a33a463ea0d0104e76b85fe",
+    "size": 250112,
+    "sha256": "abcb07e93ecab00856747009365900c4ba0d51cadf15762120525de28d1962e8",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2340,
-      "sha256": "1ba4d8c70a5cb810385ad085caae6bd077c68c7c2a44ccff960a43e16a6b795e",
-      "lines": 109
+      "size": 2767,
+      "sha256": "285e455d498d6925a4f45344822d39997090799ce48d2be3168bb5259d96eab1",
+      "lines": 125
     },
     "web": {
       "file": "README.md",
-      "size": 5605,
-      "sha256": "cef5838adb0590889d6a25b60e73baa96586d48dc880117d924e287562f03f6e",
-      "url": "https://github.com/plasticbugs/parrot-plugin-docastle/blob/v0.1.5/README.md"
+      "size": 6230,
+      "sha256": "2f10c6ea3a0efecbbc9165c602a19efdaa5aa093e10e9a862685584abc0853b0",
+      "url": "https://github.com/plasticbugs/parrot-plugin-docastle/blob/v0.1.8/README.md"
     }
   },
   "screenshots": [
@@ -67,6 +67,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.8",
+      "url": "https://github.com/plasticbugs/parrot-plugin-docastle/releases/tag/v0.1.8",
+      "published": "2026-12-02",
+      "version": "0.1.8",
+      "notes": "Changes since 0.1.5:\n\n- Your MAME set can go anywhere on the card now. With cart firmware 1.11 or later, the cart looks for `/ARCADE/docastle.zip`, and if it isn't there it asks you to pick the set once and remembers where it is. With older firmware it looks only in `/ARCADE` and `/DOCASTLE`.\n- More USB pads work: Xbox 360, Xbox One and Series pads, and the Logitech F310 in either mode. Pads that showed up but never sent their buttons work now too. The Xbox pad support is ported from OGX-Mini (MIT).\n- Fixes the full-screen flashes and most of the stray lines on consoles without the Super Game Module.\n\nIt's made with MAME 0.288's docastle driver and chips (BSD 3-Clause), the Parrot Cart plugin template and SDK (MIT), TinyUSB (MIT), OGX-Mini's Xbox pad drivers (MIT) and the Raspberry Pi Pico SDK (BSD 3-Clause). The README and THIRD-PARTY.md have the full credits. The plugin has no ROMs in it.\n\nSource: https://github.com/plasticbugs/parrot-plugin-docastle/tree/v0.1.8"
+    },
     {
       "tag": "v0.1.5",
       "url": "https://github.com/plasticbugs/parrot-plugin-docastle/releases/tag/v0.1.5",
@@ -83,7 +90,7 @@
     }
   ],
   "added": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "submission": null,
   "credits": "MAME 0.288: the docastle driver (Brad Oliver, Nicola Salmoria and others), the HD6845S, the SN76489A, the TMS1025, the input merger, the screen's timing, the Z80 (Juergen Buchmueller, Andrei I. Holub) and the scheduler (Aaron Giles), BSD 3-Clause:; Parrot Cart plugin template and SDK, by the Parrot\u2026"
 }

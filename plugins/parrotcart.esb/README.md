@@ -5,7 +5,7 @@ This plugin plays Atari's 1985 The Empire Strikes Back arcade game on the Coleco
 ## Setup
 
 1. Copy `ESB.CVP` into the `/PLUGINS` folder on the card.
-2. Put the ROMs from MAME's `esb` set in a folder named `/ESB`. You can copy the 14 files loose, or copy `esb.zip` as it is. You can also put the zip in the card's top folder as `/ESB.ZIP`.
+2. Put the ROMs from MAME's `esb` set anywhere on the card, as `esb.zip` or as its 14 loose files. The cart looks for `/ARCADE/esb.zip` first. If it isn't there, the cart asks you to pick it the first time and remembers where it is. For loose files, pick any one of them. Cart firmware older than 1.11 looks only in `/ARCADE` and `/ESB`, and at `/ESB.ZIP`.
 3. Start Empire Strikes Back from the Plugins page in the menu.
 
 The files can have any names, because the plugin knows each ROM by its size and contents. If a ROM is missing, the screen names it. Only MAME's `esb` set works.
@@ -34,7 +34,7 @@ About five seconds after the game starts, the stick does nothing for three secon
 
 ## Saves
 
-High scores and the game's settings are saved in `/ESB/ESB.NV` when you press RESET. Press RESET before you turn the console off, or new high scores are lost.
+High scores and the game's settings are saved in `esb.nv`, in the same folder as the set, when you press RESET. Press RESET before you turn the console off, or new high scores are lost. Versions before 0.1.13 kept them in `/ESB/ESB.NV`, which is the same file while the set is in `/ESB`. If you move the set, move that file with it as `esb.nv`.
 
 ## Credits
 
@@ -48,7 +48,7 @@ Parts of this plugin are ports of MAME's code, or were checked against it. That 
 - Nathan Woods, for the 6809 CPU.
 - Brad Oliver, Eric Smith and Juergen Buchmueller, for the POKEY sound chip.
 
-You can find MAME at https://www.mamedev.org. The zip reader follows Mark Adler's puff, from zlib. USB support comes from TinyUSB by Ha Thach, under the MIT license.
+You can find MAME at https://www.mamedev.org. The zip reader follows Mark Adler's puff, from zlib. USB support comes from TinyUSB by Ha Thach, under the MIT license. The Xbox pad support is ported from OGX-Mini by wiredOpposite, OpenStickCommunity, Jason Skuby and Ryan Wendland, under the MIT license.
 
 The plugin itself is by Parrot Cart, and it's free. Its source is in this repository, https://github.com/plasticbugs/parrot-plugin-esb.
 

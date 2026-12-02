@@ -108,6 +108,13 @@ CREDITS
   Source:
   https://github.com/hathach/t
   inyusb
+- OGX-Mini's Xbox pad drivers
+  by wiredOpposite,
+  OpenStickCommunity, Jason
+  Skuby and Ryan Wendland.
+  MIT. Source:
+  https://github.com/wiredoppo
+  site/OGX-Mini
 - The plugin itself is by
   Parrot Cart, and it's free.
   Its source is linked next to
@@ -115,3 +122,7 @@ CREDITS
 - It contains no Vectrex ROM.
   The system ROM and the games
   are yours to supply.
+
+Vectrex is a trademark of its
+owner. This plugin isn't made
+or approved by them.

@@ -2,14 +2,14 @@
   "schema": 2,
   "id": "parrotcart.dkong",
   "name": "Donkey Kong",
-  "version": "0.1.6",
+  "version": "0.1.9",
   "by": "Parrot Cart",
   "description": "Emulator for the 1981 barrel-dodging arcade game",
   "repo": "plasticbugs/parrot-plugin-dkong",
   "repo_id": 1468018250,
   "owner": "plasticbugs",
   "api": 1,
-  "home": "/DKONG",
+  "home": "",
   "opens": [],
   "uses": [
     "usb-host"
@@ -25,45 +25,45 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-dkong/blob/v0.1.6/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-dkong/blob/v0.1.9/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-dkong/tree/v0.1.6",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-dkong/blob/v0.1.6/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-dkong/tree/v0.1.9",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-dkong/blob/v0.1.9/README.md",
   "release": {
-    "tag": "v0.1.6",
-    "url": "https://github.com/plasticbugs/parrot-plugin-dkong/releases/tag/v0.1.6",
-    "published": "2026-11-29"
+    "tag": "v0.1.9",
+    "url": "https://github.com/plasticbugs/parrot-plugin-dkong/releases/tag/v0.1.9",
+    "published": "2026-12-02"
   },
   "download": {
     "name": "DKONG.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-dkong/releases/download/v0.1.6/DKONG.CVP",
-    "size": 276366,
-    "sha256": "6468ccb1d1a1e03027c1577b318d7887578183d0eeaeabf6463106e5d2038e89"
+    "url": "https://github.com/plasticbugs/parrot-plugin-dkong/releases/download/v0.1.9/DKONG.CVP",
+    "size": 269272,
+    "sha256": "e095f9f6e296f955d98cc4aa479e1904daff691982cf1c277472837f6fccbed4"
   },
   "image": {
-    "size": 272896,
-    "sha256": "f65da3af6eb3ef86ee43fb11f3be82acb4e73016b4999b2bd16bf23251a4a945",
+    "size": 265472,
+    "sha256": "f3a54f0c57b87f37b85710095681f4a0e993f0a1bebb9869a096e8e2b9f8830f",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2958,
-      "sha256": "bf92a66d8d12073e1f2d75ad093a4dc02cd4d7ea29faa7a0f349f3523608962e",
-      "lines": 138
+      "size": 3288,
+      "sha256": "9ea60ebd2186c2773721f8295849094c556b559467e489a3d0d1cc4fd1049310",
+      "lines": 151
     },
     "web": {
       "file": "README.md",
-      "size": 3754,
-      "sha256": "9b3bc06834e82486f8a15bb0643e8731ec0bd99933eabd5a6ffc1fe0919d450b",
-      "url": "https://github.com/plasticbugs/parrot-plugin-dkong/blob/v0.1.6/README.md"
+      "size": 4064,
+      "sha256": "9754962615a3170b6d522900deda6c77bb2ecf855d847952d6cb97a8b6f67755",
+      "url": "https://github.com/plasticbugs/parrot-plugin-dkong/blob/v0.1.9/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1251,
-      "sha256": "5911586613dd06b22ce74af57ddc5a7f987cb35dc0e17d88e616def04a717462"
+      "size": 1242,
+      "sha256": "e62e797e61d8740c12ee6ed0fd1f6110bf0481a471d7dad3c6c5d948b5948a95"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.9",
+      "url": "https://github.com/plasticbugs/parrot-plugin-dkong/releases/tag/v0.1.9",
+      "published": "2026-12-02",
+      "version": "0.1.9",
+      "notes": "Changes since 0.1.6:\n\n- Your MAME set can go anywhere on the card now. With cart firmware 1.11 or later, the cart looks for `/ARCADE/dkong.zip`, and if it isn't there it asks you to pick the set once and remembers where it is. With older firmware it looks only in `/ARCADE`, `/DKONG` and `/DKONG.ZIP`.\n- More USB pads work: Xbox 360, Xbox One and Series pads, and the Logitech F310 in either mode. Pads that showed up but never sent their buttons work now too. The Xbox pad support is ported from OGX-Mini (MIT).\n- Fixes the full-screen flashes and most of the stray lines on consoles without the Super Game Module.\n- When the console misreads a byte from the cart, the stray line or tile it leaves now goes away within about a second.\n\nSource: https://github.com/plasticbugs/parrot-plugin-dkong/tree/v0.1.9"
+    },
     {
       "tag": "v0.1.6",
       "url": "https://github.com/plasticbugs/parrot-plugin-dkong/releases/tag/v0.1.6",
@@ -109,7 +116,7 @@
     }
   ],
   "added": "2026-11-22",
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "submission": null,
   "credits": "The arcade emulation is a port of MAME 0.288's code, under the BSD-3-Clause license. Its authors are:; Couriersud, for the Donkey Kong driver, its sound board and the latches.; K.Wilkins, Couriersud and Derrick Renaud, for the discrete sound circuits.; Curt Coder and Carl, for the 8257 DMA controll\u2026"
 }

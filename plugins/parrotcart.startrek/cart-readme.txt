@@ -13,13 +13,20 @@ SETUP
    /PLUGINS folder on the
    card.
 2. Put the ROMs from MAME's
-   startrek set in a folder
-   named /STARTREK. You can
-   copy the files loose, or
-   copy startrek.zip as it is.
-   You can also put the zip in
-   the card's top folder as
-   /STARTREK.ZIP.
+   startrek set anywhere on
+   the card, as startrek.zip
+   or as its loose files. The
+   cart looks for
+   /ARCADE/startrek.zip first.
+   If it isn't there, the cart
+   asks you to pick it the
+   first time and remembers
+   where it is. For loose
+   files, pick any one of
+   them. Cart firmware older
+   than 1.11 looks only in
+   /ARCADE and /STARTREK, and
+   at /STARTREK.ZIP.
 3. Start Star Trek from the
    Plugins page in the menu.
 
@@ -133,10 +140,15 @@ zip reader follows Mark
 Adler's puff, from zlib. USB
 support comes from TinyUSB by
 Ha Thach, under the MIT
-license. The plugin is built
-with the Raspberry Pi Pico SDK
-(BSD-3-Clause) and the Parrot
-Cart SDK (MIT).
+license. The Xbox pad support
+is ported from OGX-Mini by
+wiredOpposite,
+OpenStickCommunity, Jason
+Skuby and Ryan Wendland, under
+the MIT license. The plugin is
+built with the Raspberry Pi
+Pico SDK (BSD-3-Clause) and
+the Parrot Cart SDK (MIT).
 
 The plugin itself is by Parrot
 Cart, and it's free. Its

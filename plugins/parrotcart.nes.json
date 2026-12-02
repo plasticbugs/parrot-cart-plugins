@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.nes",
   "name": "NES",
-  "version": "0.4.11",
+  "version": "0.4.14",
   "by": "Parrot Cart",
   "description": "Emulator for Nintendo's 8-bit console",
   "repo": "plasticbugs/parrot-plugin-nes",
@@ -28,45 +28,45 @@
   "license": {
     "spdx": "LGPL-2.1",
     "name": "GNU Lesser General Public License v2.1",
-    "url": "https://github.com/plasticbugs/parrot-plugin-nes/blob/v0.4.11/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-nes/blob/v0.4.14/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-nes/tree/v0.4.11",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-nes/blob/v0.4.11/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-nes/tree/v0.4.14",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-nes/blob/v0.4.14/README.md",
   "release": {
-    "tag": "v0.4.11",
-    "url": "https://github.com/plasticbugs/parrot-plugin-nes/releases/tag/v0.4.11",
-    "published": "2026-11-29"
+    "tag": "v0.4.14",
+    "url": "https://github.com/plasticbugs/parrot-plugin-nes/releases/tag/v0.4.14",
+    "published": "2026-12-02"
   },
   "download": {
     "name": "NES.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-nes/releases/download/v0.4.11/NES.CVP",
-    "size": 208932,
-    "sha256": "2922a88a9cb7208af42538e9580ece3b08c73a3afaf613a9541afabcb2174437"
+    "url": "https://github.com/plasticbugs/parrot-plugin-nes/releases/download/v0.4.14/NES.CVP",
+    "size": 219190,
+    "sha256": "34dc743c149ccc9254a099ade7abde6e1172c104924a677fa56812b31b8d49b7"
   },
   "image": {
-    "size": 206336,
-    "sha256": "b021d93eef803ff27bade33d89c90877ff82798e5ed3ea17dc524f3163dc9879",
+    "size": 216320,
+    "sha256": "dd6f4b2e0d80e078f16eeacedd9f7ee9fd3564eaf8f743a14be80773b1c89c65",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2084,
-      "sha256": "936cc34fd5e939fa6b345b4fba3bdb88c9e05adadb714c433cf328aa5d53470e",
-      "lines": 102
+      "size": 2358,
+      "sha256": "caff5ae81b2d84642a6ec8c5cb2c6309158a1c0d5f147aa8c0c4d8dcbf710eff",
+      "lines": 114
     },
     "web": {
       "file": "README.md",
-      "size": 2799,
-      "sha256": "38be6c3afc616db6c3aafdc12d0f923df3534c34bcdb00a67b242060db56322c",
-      "url": "https://github.com/plasticbugs/parrot-plugin-nes/blob/v0.4.11/README.md"
+      "size": 3058,
+      "sha256": "54340ebb3969affda1fd971089beeed0f012cd5f6fc7b3829450e81c2bc6c328",
+      "url": "https://github.com/plasticbugs/parrot-plugin-nes/blob/v0.4.14/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1434,
-      "sha256": "b541829618aa3b7fc86279c95424255485c7223f309e0853483c83e1c54b363d"
+      "size": 1435,
+      "sha256": "72d4af7c09b12f7c98ffec189c06e904c8a9cbc0c7b70aa63930dcdc874058e5"
     },
     {
       "file": "screenshot-2.png",
@@ -75,6 +75,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.4.14",
+      "url": "https://github.com/plasticbugs/parrot-plugin-nes/releases/tag/v0.4.14",
+      "published": "2026-12-02",
+      "version": "0.4.14",
+      "notes": "Changes since 0.4.11:\n\n- Fixes the full-screen flashes and most of the stray lines on consoles without the Super Game Module.\n- When the console misreads a byte from the cart, the stray line or wrong colour it leaves now goes away by itself within a second or two.\n- More USB pads work: Xbox 360, Xbox One and Series pads, and the Logitech F310 in either mode. Pads that showed up but never sent their buttons work now too. The Xbox pad support is ported from OGX-Mini (MIT).\n\nIt's made with QuickNES by Shay Green (blargg), from the frank-nes fork (LGPL-2.1-or-later), emu2413 by Mitsutaka Okazaki, TinyUSB (MIT) and OGX-Mini's Xbox pad drivers (MIT). The plugin is under the LGPL-2.1. The README and THIRD-PARTY.md have the full credits, and the source below has the changes made to QuickNES.\n\nSource: https://github.com/plasticbugs/parrot-plugin-nes/tree/v0.4.14"
+    },
     {
       "tag": "v0.4.11",
       "url": "https://github.com/plasticbugs/parrot-plugin-nes/releases/tag/v0.4.11",
@@ -105,7 +112,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-11-28",
+  "updated": "2026-12-01",
   "submission": null,
   "credits": "QuickNES, from NesEmu 0.7.0 by Shay Green (blargg), in the frank-nes fork, under the LGPL-2.1-or-later. The source is at https://github.com/rh1tech/frank-nes; emu2413 by Mitsutaka Okazaki, changed for VRC7 by xodnizel, under its own permissive license.; TinyUSB by Ha Thach, under the MIT license. T\u2026"
 }

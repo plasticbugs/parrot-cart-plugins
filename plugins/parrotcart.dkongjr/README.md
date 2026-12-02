@@ -13,7 +13,7 @@ Nintendo's 1982 arcade game on the ColecoVision. The cart runs the arcade's own 
 
 ## What it needs
 
-- MAME's `dkongjr` set, as `dkongjr.zip` or its loose files, in `/DKONGJR` on the card. The plugin finds the files by their CRC, so their names don't matter. If any are missing, it lists them on the screen.
+- MAME's `dkongjr` set can go anywhere on the card, as `dkongjr.zip` or as its loose files. The cart looks for `/ARCADE/dkongjr.zip` first. If it isn't there, the cart asks you to pick it the first time and remembers where it is. For loose files, pick any one of them. The plugin finds the files by their CRC, so their names don't matter. If any are missing, it lists them on the screen. Cart firmware older than 1.11 looks only in `/ARCADE` and `/DKONGJR`.
 - A USB pad is optional. It needs a powered hub between it and the cart.
 
 ## The picture
@@ -25,6 +25,7 @@ The play area is three quarters of the arcade's size, in the middle of the scree
 - The board, its sound circuits, the 8035 and the Z80 follow MAME 0.288: `dkong.cpp`, `dkong_a.cpp` and `dkong_v.cpp` by Couriersud, the discrete sound modules by K. Wilkins, Couriersud, Derrick Renaud and Frank Palazzolo, `mcs48.cpp` by Dan Boris, Mirko Buffoni, Aaron Giles and Couriersud, and `z80.cpp` by Juergen Buchmueller. BSD 3-Clause: <https://github.com/mamedev/mame/tree/mame0288>
 - Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT: <https://github.com/plasticbugs/parrot-plugin-template>
 - TinyUSB, by Ha Thach and contributors, MIT: <https://github.com/hathach/tinyusb>
+- OGX-Mini's Xbox pad drivers, by wiredOpposite, OpenStickCommunity, Jason Skuby and Ryan Wendland, MIT: <https://github.com/wiredopposite/OGX-Mini>
 - Raspberry Pi Pico SDK, BSD 3-Clause: <https://github.com/raspberrypi/pico-sdk>
 
 Donkey Kong Jr. is a trademark of its owner. This plugin isn't made or approved by them. It contains none of the game and reads your ROM set from the card each time it starts.

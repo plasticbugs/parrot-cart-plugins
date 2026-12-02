@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.odyssey2",
   "name": "Odyssey 2",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "by": "Parrot Cart",
   "description": "Emulator for Odyssey 2 and Videopac games",
   "repo": "plasticbugs/parrot-plugin-odyssey2",
@@ -28,38 +28,38 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/blob/v0.1.0/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/blob/v0.1.2/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/tree/v0.1.0",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/blob/v0.1.0/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/tree/v0.1.2",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/blob/v0.1.2/README.md",
   "release": {
-    "tag": "v0.1.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/releases/tag/v0.1.0",
-    "published": "2026-11-29"
+    "tag": "v0.1.2",
+    "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/releases/tag/v0.1.2",
+    "published": "2026-12-02"
   },
   "download": {
     "name": "ODYSSEY2.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/releases/download/v0.1.0/ODYSSEY2.CVP",
-    "size": 152295,
-    "sha256": "0e72b8d98028cb126d54846127c8c965c510fcb3328d1458e5ae9af6b05f45e1"
+    "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/releases/download/v0.1.2/ODYSSEY2.CVP",
+    "size": 143083,
+    "sha256": "1bcb7a075f69d3667cf86e2fa95c6c9dd287c7afb9ffeec0362f9fdbaf6b6153"
   },
   "image": {
-    "size": 147968,
-    "sha256": "5e22a9f8ee2159d60b861b1cac2b02fc4e66487d9131a6c6870a4061acb4eb82",
+    "size": 138496,
+    "sha256": "2431197cddc31833ba7ad8298cef2004efde0c14ad68b93ec017801195add68f",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3815,
-      "sha256": "2bb4fd35884e80754f4cd175221135b8871c8cec5d78286c2434240014f565bb",
-      "lines": 176
+      "size": 4075,
+      "sha256": "2725f1ed8107370580d4c505ff51c93634de51b13d6ba0da5b7c63b3388013ba",
+      "lines": 188
     },
     "web": {
       "file": "README.md",
-      "size": 3762,
-      "sha256": "2fc9fd243cd1a25758e6315f0467788bd5f2b5e7cf9993009def584e21612210",
-      "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/blob/v0.1.0/README.md"
+      "size": 4011,
+      "sha256": "f2fd8b526ff295658c65f0783d1a4932cd5e65d59ccf5b187ae296d1fa410747",
+      "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/blob/v0.1.2/README.md"
     }
   },
   "screenshots": [
@@ -76,6 +76,13 @@
   ],
   "history": [
     {
+      "tag": "v0.1.2",
+      "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/releases/tag/v0.1.2",
+      "published": "2026-12-02",
+      "version": "0.1.2",
+      "notes": "Changes since 0.1.0:\n\n- Fixes the full-screen flashes and most of the stray lines on consoles without the Super Game Module.\n- More USB pads work: Xbox 360, Xbox One and Series pads, and the Logitech F310 in either mode. Pads that showed up but never sent their buttons work now too. The Xbox pad support is ported from OGX-Mini (MIT).\n\nIt's made with O2EM (Daniel Boris, Andre de la Rocha and Arlindo M. de Oliveira) and O2EM 2 (LABBE Corentin) under the Clarified Artistic License, as pico-pacPlus ports them to the RP2350. The 8244's sound follows MAME's i8244 (BSD 3-Clause). It also uses the Parrot Cart plugin template and SDK (MIT), TinyUSB (MIT), OGX-Mini's Xbox pad drivers (MIT) and the Raspberry Pi Pico SDK (BSD 3-Clause). The plugin's code is MIT. `vendor/o2em/VENDORED.md` lists the changes to O2EM, and the README and THIRD-PARTY.md have the full credits. The plugin has no BIOS or games in it.\n\nSource: https://github.com/plasticbugs/parrot-plugin-odyssey2/tree/v0.1.2"
+    },
+    {
       "tag": "v0.1.0",
       "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/releases/tag/v0.1.0",
       "published": "2026-11-29",
@@ -84,7 +91,7 @@
     }
   ],
   "added": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "submission": null,
   "credits": "O2EM, by Daniel Boris, Andre de la Rocha and Arlindo M. de Oliveira, and O2EM 2, by LABBE Corentin, Clarified Artistic License:; pico-pacPlus, the RP2350 port of O2EM 2 that this copy comes from (changes listed in vendor/o2em/VENDORED.md):; The 8244's sound follows MAME's i8244, by Wilbert Pol and\u2026"
 }

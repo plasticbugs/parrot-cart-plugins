@@ -30,13 +30,23 @@ WHAT IT NEEDS
 
 - Copy JUNGLEK.CVP to
   /PLUGINS/ARCADE on the card.
-- Copy your MAME junglek.zip
+- Your MAME set "junglek"
   (MAME 0.288's set, 21 files)
-  to /JUNGLEK. The files can
-  also go there loose,
-  unzipped. The plugin checks
-  each one and names the first
-  that's missing or wrong.
+  can go anywhere on the card,
+  as junglek.zip or as its
+  loose files. The cart looks
+  for /ARCADE/junglek.zip
+  first. If it isn't there,
+  the cart asks you to pick it
+  the first time and remembers
+  where it is. For loose
+  files, pick any one of them.
+  The plugin checks each one
+  and names the first that's
+  missing or wrong. Cart
+  firmware older than 1.11
+  looks only in /ARCADE and
+  /JUNGLEK.
 - For a USB pad, you need a
   powered USB hub between it
   and the cart, because the
@@ -106,6 +116,13 @@ CREDITS
   contributors, MIT:
   https://github.com/hathach/t
   inyusb
+- OGX-Mini's Xbox pad drivers,
+  by wiredOpposite,
+  OpenStickCommunity, Jason
+  Skuby and Ryan Wendland,
+  MIT:
+  https://github.com/wiredoppo
+  site/OGX-Mini
 - Raspberry Pi Pico SDK, BSD
   3-Clause:
   https://github.com/raspberry
@@ -160,6 +177,14 @@ into the repository.
   MAME. MAME_ROMPATH is a
   folder with the ColecoVision
   BIOS.
+- JUNGLEK_ZIP=junglek.zip
+  test/run.sh junglek-need
+  junglek-wrong: the set where
+  the menu found it, in a
+  folder of its own, and a zip
+  that isn't Jungle King's
+  set. junglek-wrong needs no
+  ROMs.
 - test/bench.c: each list's
   time on the cart's CPU with
   tools/armcount. The top of

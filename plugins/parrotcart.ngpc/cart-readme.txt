@@ -106,6 +106,13 @@ CREDITS
   contributors, MIT:
   https://github.com/hathach/t
   inyusb
+- OGX-Mini's Xbox pad drivers,
+  by wiredOpposite,
+  OpenStickCommunity, Jason
+  Skuby and Ryan Wendland,
+  MIT:
+  https://github.com/wiredoppo
+  site/OGX-Mini
 - Raspberry Pi Pico SDK, BSD
   3-Clause:
   https://github.com/raspberry
@@ -122,6 +129,12 @@ use it.
 Source:
 https://github.com/plasticbugs
 /parrot-plugin-ngpc
+
+Neo Geo Pocket and Neo Geo
+Pocket Color are trademarks of
+their owners. This plugin
+isn't made or approved by
+them.
 
 LICENSE
 

@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.msx",
   "name": "MSX",
-  "version": "0.1.4",
+  "version": "0.1.6",
   "by": "Parrot Cart",
   "description": "Emulator for MSX1 cartridge games",
   "repo": "plasticbugs/parrot-plugin-msx",
@@ -32,38 +32,38 @@
   "license": {
     "spdx": "GPL-3.0",
     "name": "GNU General Public License v3.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-msx/blob/v0.1.4/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-msx/blob/v0.1.6/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-msx/tree/v0.1.4",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-msx/blob/v0.1.4/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-msx/tree/v0.1.6",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-msx/blob/v0.1.6/README.md",
   "release": {
-    "tag": "v0.1.4",
-    "url": "https://github.com/plasticbugs/parrot-plugin-msx/releases/tag/v0.1.4",
-    "published": "2026-11-29"
+    "tag": "v0.1.6",
+    "url": "https://github.com/plasticbugs/parrot-plugin-msx/releases/tag/v0.1.6",
+    "published": "2026-12-02"
   },
   "download": {
     "name": "MSX.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-msx/releases/download/v0.1.4/MSX.CVP",
-    "size": 249518,
-    "sha256": "a3554b1574b7c161698385f92d5266d6999f6fd7ba6b89fd42d906f778dcf40d"
+    "url": "https://github.com/plasticbugs/parrot-plugin-msx/releases/download/v0.1.6/MSX.CVP",
+    "size": 260288,
+    "sha256": "5aed8c1129292250af6b22a038a7232bf77f729f8fb7625f11833899211916c2"
   },
   "image": {
-    "size": 243968,
-    "sha256": "8b12dc0fda5dfe0856b52ad7663ad9821e146d7af9153ab0916c5e3a734a086c",
+    "size": 254464,
+    "sha256": "a71ab891ccf365bc90bd24cb53052c5b09e444557134d35432772b08ae24cc17",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 5038,
-      "sha256": "119f47cfb8e8b278c8971392c1e85d890577de53ea270413a6371c2a620962bc",
-      "lines": 227
+      "size": 5312,
+      "sha256": "38b4dac91d569bf76735c4f32d2bf43127fc9ab3e6e70f005481168150b6f285",
+      "lines": 239
     },
     "web": {
       "file": "README.md",
-      "size": 6165,
-      "sha256": "dd91e7b13ecd55a5ba944abc93c5907cad58a1d014e1cf6c96d6ce741b4e1924",
-      "url": "https://github.com/plasticbugs/parrot-plugin-msx/blob/v0.1.4/README.md"
+      "size": 6424,
+      "sha256": "58aaf848f74a582849c818ad80e3c3a1fee623950a3efc07c5a134ea0cafa32e",
+      "url": "https://github.com/plasticbugs/parrot-plugin-msx/blob/v0.1.6/README.md"
     }
   },
   "screenshots": [
@@ -84,6 +84,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.6",
+      "url": "https://github.com/plasticbugs/parrot-plugin-msx/releases/tag/v0.1.6",
+      "published": "2026-12-02",
+      "version": "0.1.6",
+      "notes": "Changes since 0.1.4:\n\n- Fixes the full-screen flashes and most of the stray lines on consoles without the Super Game Module.\n- More USB pads work: Xbox 360, Xbox One and Series pads, and the Logitech F310 in either mode. Pads that showed up but never sent their buttons work now too. The Xbox pad support is ported from OGX-Mini (MIT).\n\nIt's made with the Z80 core by Juergen Buchmueller from MAME, by way of pico-smsplus (GPL-3.0), C-BIOS 0.29 (BSD), openMSX's software database, TinyUSB (MIT) and OGX-Mini's Xbox pad drivers (MIT). The plugin is under the GPL-3.0. The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-msx/tree/v0.1.6"
+    },
     {
       "tag": "v0.1.4",
       "url": "https://github.com/plasticbugs/parrot-plugin-msx/releases/tag/v0.1.4",
@@ -107,7 +114,7 @@
     }
   ],
   "added": "2026-11-19",
-  "updated": "2026-11-28",
+  "updated": "2026-12-01",
   "submission": null,
   "credits": "The Z80 core by Juergen Buchmueller, from MAME, free for non-commercial use. It came by way of pico-smsplus by Frank Hoedemakers, under the GPL-3.0. The source is at https://github.com/PicoPlus-devel/pico-smsplus; C-BIOS 0.29 by the C-BIOS team, under a BSD license. Its notice is below. The source\u2026"
 }

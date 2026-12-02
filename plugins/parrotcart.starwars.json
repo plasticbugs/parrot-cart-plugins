@@ -2,14 +2,14 @@
   "schema": 2,
   "id": "parrotcart.starwars",
   "name": "Star Wars",
-  "version": "0.1.11",
+  "version": "0.1.14",
   "by": "Parrot Cart",
   "description": "Emulator for the vector-based arcade game",
   "repo": "plasticbugs/parrot-plugin-starwars",
   "repo_id": 1461218538,
   "owner": "plasticbugs",
   "api": 1,
-  "home": "/STARWARS",
+  "home": "",
   "opens": [],
   "uses": [
     "usb-host"
@@ -25,45 +25,45 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-starwars/blob/v0.1.11/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-starwars/blob/v0.1.14/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-starwars/tree/v0.1.11",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-starwars/blob/v0.1.11/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-starwars/tree/v0.1.14",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-starwars/blob/v0.1.14/README.md",
   "release": {
-    "tag": "v0.1.11",
-    "url": "https://github.com/plasticbugs/parrot-plugin-starwars/releases/tag/v0.1.11",
-    "published": "2026-11-29"
+    "tag": "v0.1.14",
+    "url": "https://github.com/plasticbugs/parrot-plugin-starwars/releases/tag/v0.1.14",
+    "published": "2026-12-02"
   },
   "download": {
     "name": "STARWARS.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-starwars/releases/download/v0.1.11/STARWARS.CVP",
-    "size": 185507,
-    "sha256": "742733a8f8b2383436f45dad27ad4de14fbe0fdd6084ca41f9fe9624e26a0ef5"
+    "url": "https://github.com/plasticbugs/parrot-plugin-starwars/releases/download/v0.1.14/STARWARS.CVP",
+    "size": 178092,
+    "sha256": "05b5486e39a8ad3233d60660ed42bd3eb5bc2fde1f03c1569aeb8a3c5e16ad9e"
   },
   "image": {
-    "size": 182016,
-    "sha256": "4b1ac499f3c48b66307ebccd1dd7dcd73a297e66d0c7a160557d699040a10a35",
+    "size": 174080,
+    "sha256": "1cc29a9d9d4a5ca8d8cb64477b540e1284a6de5030e3ec9e39dd725a98613ea6",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2979,
-      "sha256": "c8d041cc81aa38b6a5b1376170ad0d68803e8724c78b64be34a6613ffc9c3d2e",
-      "lines": 139
+      "size": 3500,
+      "sha256": "8520530e486829ad9b4362971bd390374184c0d1aa75b3bf14e0b5ad5ae16f3e",
+      "lines": 158
     },
     "web": {
       "file": "README.md",
-      "size": 3763,
-      "sha256": "b192865776d8557856d326932e2b9f594b310541273f9f5f52715e23ba3c0358",
-      "url": "https://github.com/plasticbugs/parrot-plugin-starwars/blob/v0.1.11/README.md"
+      "size": 4273,
+      "sha256": "0ccc79bebe09cf2506265c9102a669fddd5c4b6ca8df82a174186cbd3a758fce",
+      "url": "https://github.com/plasticbugs/parrot-plugin-starwars/blob/v0.1.14/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1295,
-      "sha256": "b5c2cc00d1e724b656ebb37c3932f2025d69cd1cb57be2320682a35c6046137d"
+      "size": 1293,
+      "sha256": "06e00e4bcbec8a783126fbb2bf31aacc74d6dc5af5d5d2ebd3568e8a9cce3578"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.14",
+      "url": "https://github.com/plasticbugs/parrot-plugin-starwars/releases/tag/v0.1.14",
+      "published": "2026-12-02",
+      "version": "0.1.14",
+      "notes": "Changes since 0.1.11:\n\n- Your MAME set can go anywhere on the card now. With cart firmware 1.11 or later, the cart looks for `/ARCADE/starwars.zip`, and if it isn't there it asks you to pick the set once and remembers where it is. With older firmware it looks only in `/ARCADE` and `/STARWARS`, and at `/STARWARS.ZIP`.\n- High scores and settings are now saved as `starwars.nv` next to the set. While the set stays in `/STARWARS`, that's the same file as the old `/STARWARS/STARWARS.NV`. If you move the set, move that file with it as `starwars.nv`.\n- More USB pads work: Xbox 360, Xbox One and Series pads, and the Logitech F310 in either mode. Pads that showed up but never sent their buttons work now too. The Xbox pad support is ported from OGX-Mini (MIT).\n- Fixes the full-screen flashes and most of the stray lines on consoles without the Super Game Module.\n\nSource: https://github.com/plasticbugs/parrot-plugin-starwars/tree/v0.1.14"
+    },
     {
       "tag": "v0.1.11",
       "url": "https://github.com/plasticbugs/parrot-plugin-starwars/releases/tag/v0.1.11",
@@ -116,7 +123,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "submission": null,
   "credits": "Parts of this plugin are ports of MAME's code, or were checked against it. That code is under the BSD-3-Clause license, and its authors are:; Steve Baines and Frank Palazzolo, for the Star Wars driver and the matrix processor.; Mathis Rosenhauer, for the vector generator, with thanks to Eric Smith,\u2026"
 }

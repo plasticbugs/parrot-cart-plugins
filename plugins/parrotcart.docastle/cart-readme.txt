@@ -31,9 +31,18 @@ WHAT IT NEEDS
 - The docastle set from MAME
   0.288 (Mr. Do's Castle, set
   1), as docastle.zip or its
-  11 files, in /DOCASTLE on
-  the card. The screen says
-  which file is missing.
+  11 files. It can go anywhere
+  on the card. The cart looks
+  for /ARCADE/docastle.zip
+  first. If it isn't there,
+  the cart asks you to pick it
+  the first time and remembers
+  where it is. For loose
+  files, pick any one of them.
+  The screen says which file
+  is missing. Cart firmware
+  older than 1.11 looks only
+  in /ARCADE and /DOCASTLE.
 - The plugin goes in
   /PLUGINS/ARCADE with the
   other arcade games.
@@ -86,6 +95,13 @@ CREDITS
   contributors, MIT:
   https://github.com/hathach/t
   inyusb
+- OGX-Mini's Xbox pad drivers,
+  by wiredOpposite,
+  OpenStickCommunity, Jason
+  Skuby and Ryan Wendland,
+  MIT:
+  https://github.com/wiredoppo
+  site/OGX-Mini
 - Raspberry Pi Pico SDK, BSD
   3-Clause:
   https://github.com/raspberry

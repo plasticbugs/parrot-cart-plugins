@@ -15,7 +15,7 @@ arcade.
 
 ## What it needs
 
-- MAME's `popeye.zip` (the "popeye" set, MAME 0.288) in `/POPEYE` on the card. `/POPEYE.ZIP` works too, or the 13 ROM files on their own in `/POPEYE`.
+- MAME's `popeye.zip` (the "popeye" set, MAME 0.288), anywhere on the card, as the zip or as its 13 loose files. The cart looks for `/ARCADE/popeye.zip` first. If it isn't there, the cart asks you to pick it the first time and remembers where it is. For loose files, pick any one of them. Cart firmware older than 1.11 looks only in `/ARCADE` and `/POPEYE`, and at `/POPEYE.ZIP`.
 - Without them it shows which ROMs are missing.
 - For a USB pad, a powered USB hub between the pad and the cart.
 
@@ -25,6 +25,7 @@ arcade.
 - MAME 0.288's Z80 (Juergen Buchmueller, Andrei I. Holub), scheduler (Aaron Giles) and AY-3-8910 (Couriersud), in C in the plugin kit's `lib/`, BSD 3-Clause: <https://github.com/mamedev/mame>
 - Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT: <https://github.com/plasticbugs/parrot-plugin-template>
 - TinyUSB, by Ha Thach and contributors, MIT: <https://github.com/hathach/tinyusb>
+- OGX-Mini's Xbox pad drivers, by wiredOpposite, OpenStickCommunity, Jason Skuby and Ryan Wendland, MIT: <https://github.com/wiredopposite/OGX-Mini>
 - Raspberry Pi Pico SDK, BSD 3-Clause: <https://github.com/raspberrypi/pico-sdk>
 
 Popeye is a trademark of its owner. This plugin isn't made or approved by them. No ROMs come with this plugin.

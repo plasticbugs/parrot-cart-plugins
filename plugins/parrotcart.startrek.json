@@ -2,14 +2,14 @@
   "schema": 2,
   "id": "parrotcart.startrek",
   "name": "Star Trek",
-  "version": "0.1.4",
+  "version": "0.1.7",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 vector-based starship arcade game",
   "repo": "plasticbugs/parrot-plugin-startrek",
   "repo_id": 1469758002,
   "owner": "plasticbugs",
   "api": 1,
-  "home": "/STARTREK",
+  "home": "",
   "opens": [],
   "uses": [
     "usb-host"
@@ -25,45 +25,45 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-startrek/blob/v0.1.4/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-startrek/blob/v0.1.7/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-startrek/tree/v0.1.4",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-startrek/blob/v0.1.4/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-startrek/tree/v0.1.7",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-startrek/blob/v0.1.7/README.md",
   "release": {
-    "tag": "v0.1.4",
-    "url": "https://github.com/plasticbugs/parrot-plugin-startrek/releases/tag/v0.1.4",
-    "published": "2026-11-29"
+    "tag": "v0.1.7",
+    "url": "https://github.com/plasticbugs/parrot-plugin-startrek/releases/tag/v0.1.7",
+    "published": "2026-12-02"
   },
   "download": {
     "name": "STARTREK.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-startrek/releases/download/v0.1.4/STARTREK.CVP",
-    "size": 253406,
-    "sha256": "d87cefca0975f17ca3ab3a726a88f898598f238365076f554cf57f53a34cb7f2"
+    "url": "https://github.com/plasticbugs/parrot-plugin-startrek/releases/download/v0.1.7/STARTREK.CVP",
+    "size": 245540,
+    "sha256": "343f668ef741074708214c8712fbdc45e48884b8b501be3b49cfd6a259618c3b"
   },
   "image": {
-    "size": 249600,
-    "sha256": "c633cb3e91a333dc333ced0f832c42677ee589dad0e12a29a90dc04ad3a9bd24",
+    "size": 241408,
+    "sha256": "45d3875362bbcab132399ca4975490994c93898aff72c87bfe2e74dfca0b0ffd",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3294,
-      "sha256": "730e985e2f1c1fefd28c5d438492a985fd4416102d29ba9901df0614e98ce824",
-      "lines": 149
+      "size": 3620,
+      "sha256": "fdbda210a6434449477f8492a4fc7134cd39ddfd710a7133cc506ab25e7cd04e",
+      "lines": 161
     },
     "web": {
       "file": "README.md",
-      "size": 4334,
-      "sha256": "b524ef16d39355d5ccf6c1f913847fb78ec0f5837c15363a41d81ad672af48c3",
-      "url": "https://github.com/plasticbugs/parrot-plugin-startrek/blob/v0.1.4/README.md"
+      "size": 4642,
+      "sha256": "ece573ee5c8a02095207c19af98745400591f3503b97998cf74f7bcab48d8c8e",
+      "url": "https://github.com/plasticbugs/parrot-plugin-startrek/blob/v0.1.7/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1282,
-      "sha256": "86efa6d3b643cdd49b0fac1a49ab196d0bf3c51f4970533547666f9cbb4703e3"
+      "size": 1279,
+      "sha256": "d8d3e30bf1b7a98155c840fa49fe8e573e9420adc713ab9ac84b745cbdf2f22e"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.7",
+      "url": "https://github.com/plasticbugs/parrot-plugin-startrek/releases/tag/v0.1.7",
+      "published": "2026-12-02",
+      "version": "0.1.7",
+      "notes": "Changes since 0.1.4:\n\n- Your MAME set can go anywhere on the card now. With cart firmware 1.11 or later, the cart looks for `/ARCADE/startrek.zip`, and if it isn't there it asks you to pick the set once and remembers where it is. With older firmware it looks only in `/ARCADE` and `/STARTREK`, and at `/STARTREK.ZIP`.\n- More USB pads work: Xbox 360, Xbox One and Series pads, and the Logitech F310 in either mode. Pads that showed up but never sent their buttons work now too. The Xbox pad support is ported from OGX-Mini (MIT).\n- Fixes the full-screen flashes and most of the stray lines on consoles without the Super Game Module.\n\nSource: https://github.com/plasticbugs/parrot-plugin-startrek/tree/v0.1.7"
+    },
     {
       "tag": "v0.1.4",
       "url": "https://github.com/plasticbugs/parrot-plugin-startrek/releases/tag/v0.1.4",
@@ -95,7 +102,7 @@
     }
   ],
   "added": "2026-11-23",
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "submission": null,
   "credits": "Parts of this plugin are ports of MAME's code, or were checked against it. That code is under the BSD-3-Clause license, and its authors are:; Aaron Giles, for the Sega G80 vector driver, its vector generator, its security chip, the Universal Sound Board and the speech board.; Olivier Galibert, for\u2026"
 }
