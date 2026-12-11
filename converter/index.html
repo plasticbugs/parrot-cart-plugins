@@ -6,14 +6,15 @@
   <meta name="color-scheme" content="dark">
   <title>Parrot Cart movie converter</title>
   <meta name="description" content="Turn a video into a ROM for the ColecoVision SD cart, in your browser.">
-  <script type="module" crossorigin src="./assets/main-B5cND4_R.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/main-DIbSUcK8.css">
+  <link rel="icon" type="image/svg+xml" href="./assets/parrot-cart-mark-h9F3OTay.svg">
+  <script type="module" crossorigin src="./assets/main-Dnva32hs.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-DdBd33fd.css">
 </head>
 <body>
   <header class="bar">
     <div class="bar-in">
       <div class="bar-brand">
-        <span class="wordmark">Movie converter</span>
+        <span class="bar-name"><img class="bar-mark" src="./assets/parrot-cart-mark-h9F3OTay.svg" width="24" height="28" alt="Parrot Cart"><span class="wordmark">Movie converter</span></span>
         <a class="bar-link" href="../">Parrot Cart plugins</a>
       </div>
       <div class="bar-file">
@@ -73,7 +74,7 @@
     </section>
 
     <section class="settings" aria-label="Settings">
-      <fieldset class="choice">
+      <fieldset class="choice look">
         <legend>Look</legend>
         <div class="seg" id="lookSeg"></div>
         <p class="about"><span class="swatches" id="lookSw" aria-hidden="true"></span><span id="lookAbout"></span></p>
@@ -103,17 +104,26 @@
             <input type="range" id="black" min="0" max="0.3" step="0.01" value="0" autocomplete="off">
             <output class="num" id="blackOut" for="black">0%</output>
           </div>
+          <div class="check" id="darkRow" hidden>
+            <label><input type="checkbox" id="keepDark" checked aria-describedby="darkHint"> Keep shadows dark</label>
+            <p class="about" id="darkHint">Off: brighter color in dark scenes, a few more skipped frames.</p>
+          </div>
         </div>
       </fieldset>
-      <fieldset class="choice">
+      <fieldset class="choice sound">
         <legend>Sound</legend>
         <div class="seg" id="soundSeg"></div>
         <p class="about" id="soundAbout"></p>
       </fieldset>
-      <fieldset class="choice">
+      <fieldset class="choice fit">
         <legend>Fit</legend>
         <div class="seg" id="fitSeg"></div>
         <p class="about" id="fitAbout"></p>
+      </fieldset>
+      <fieldset class="choice size">
+        <legend>Size</legend>
+        <div class="seg" id="sizeSeg"></div>
+        <p class="about" id="sizeAbout"></p>
       </fieldset>
       <button class="btn btn--primary make" id="makeBtn" type="button" disabled>Make ROM</button>
     </section>
