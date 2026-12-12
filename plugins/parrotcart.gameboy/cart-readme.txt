@@ -8,7 +8,8 @@ SETUP
 
 Copy GB.CVP into the /PLUGINS
 folder on the card. Put your
-.gb and .gbc files in /gb, or
+.gb and .gbc files in /Game
+Boy or /Game Boy Color, or
 anywhere else on the card.
 Pick one in the menu to play
 it.

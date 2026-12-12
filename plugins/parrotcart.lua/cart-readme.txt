@@ -10,7 +10,7 @@ sound and read the
 controllers.
 
 Scripts are .lua files in the
-/LUA folder of the card. Open
+/Lua folder of the card. Open
 one from the cart's menu, or
 start Lua from Apps on the
 menu's Home page to see the
@@ -29,7 +29,7 @@ keypad:
   the script and run it
 - Ctrl+S, or keypad 1: save
 - Ctrl+O, or keypad 2: open
-  another script from /LUA
+  another script from /Lua
 - Ctrl+N, or keypad 3: start a
   new script
 - Arrow keys, Home, End, Page
@@ -60,7 +60,7 @@ WHAT YOU NEED
   into the cart. Game pads and
   a mouse go in the same hub.
 - Scripts and their saves live
-  in /LUA on the card. Lua
+  in /Lua on the card. Lua
   makes the folder the first
   time it saves a new script.
 

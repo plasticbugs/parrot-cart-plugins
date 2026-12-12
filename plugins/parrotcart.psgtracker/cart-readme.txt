@@ -208,7 +208,7 @@ a second press.
 SAVING
 
 Projects are on the card in
-/PSGTRACK/, PROJ01.PST to
+/PSGTrack/, PROJ01.PST to
 PROJ16.PST, and the plugin
 makes the folder. A change
 saves on its own a moment

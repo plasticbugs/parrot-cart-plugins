@@ -8,7 +8,7 @@ SETUP
 
 Copy PCE.CVP into the /PLUGINS
 folder on the card. Put your
-.pce files in /PCE, or
+.pce files in /PC Engine, or
 anywhere else on the card.
 Pick one in the menu to play
 it.

@@ -9,7 +9,7 @@
   "repo_id": 1463313870,
   "owner": "plasticbugs",
   "api": 1,
-  "home": "/VECTREX",
+  "home": "/Vectrex",
   "opens": [
     ".vec",
     ".gam"
@@ -53,26 +53,26 @@
     "cart": {
       "file": "cart-readme.txt",
       "size": 2742,
-      "sha256": "5c6546615acb6817fd2a276745f6a0154145b15bf1e70d8a3d93c0f935810f65",
+      "sha256": "587ae837dd34d85ca53639d8cf9485171c93fd1b41f233c7e1c8f2df8f60540e",
       "lines": 128
     },
     "web": {
       "file": "README.md",
       "size": 3419,
-      "sha256": "6710f08277cbdebbcf5cfd72d396410320d650737f4b2bc939d0f88ed6d19519",
+      "sha256": "49f3c98be548cb48f72c85a7d439d1041babf1033b94288ab4a3c987e02ccaf5",
       "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/blob/v0.1.10/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1274,
-      "sha256": "c951f08627d96421d86daa6fae24743bb048673870cdd0816dcc11f027972ea6"
+      "size": 1268,
+      "sha256": "adb295cb77cebb92714ff2403a78dff3a49b218bda890a170e1662e30e463ce0"
     },
     {
       "file": "screenshot-2.png",
-      "size": 544,
-      "sha256": "c5c6d58f141719d358c0f3de120e073896a01175c8cb4350a128f915361cbf90"
+      "size": 551,
+      "sha256": "390bafdef9daf8a232d23e7d6c0dc592c59965e44a7852c7eb01a7cbf6963c36"
     }
   ],
   "history": [
@@ -108,5 +108,5 @@
   "added": "2026-11-18",
   "updated": "2026-12-01",
   "submission": null,
-  "credits": "The Vectrex's VIA, beam and cartridge follow MAME's Vectrex driver by Mathis Rosenhauer and others. BSD-3-Clause. Source: https://github.com/mamedev/mame; The 6809 was written for the cart's Star Wars plugin and checked against MAME's.; MAME's licence text is in the plugin's source.; TinyUSB by Ha\u2026"
+  "credits": "The Vectrex's VIA, beam and cartridge follow MAME's Vectrex driver by Mathis Rosenhauer and others. BSD-3-Clause. Source: https://github.com/mamedev/mame; The 6809 was written for the cart's Star Wars plugin and checked against MAME's.; MAME's licence text is in the plugin's source.; TinyUSB by Ha…"
 }

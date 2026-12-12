@@ -3,7 +3,7 @@ VECTREX
 Vectrex games on the
 ColecoVision. It opens .vec
 and .gam files from anywhere
-on the card; /VECTREX is its
+on the card; /Vectrex is its
 home folder.
 
 SETTING IT UP
@@ -11,7 +11,7 @@ SETTING IT UP
 1. VECTREX.CVP into the card's
    /PLUGINS folder.
 2. The Vectrex's system ROM
-   into /VECTREX. It is one 8K
+   into /Vectrex. It is one 8K
    file, often named
    exec_rom.bin or Mine Storm
    (1982).vec. The name

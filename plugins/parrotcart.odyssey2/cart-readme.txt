@@ -47,13 +47,14 @@ CONTROLS
 WHAT IT NEEDS
 
 - The BIOS, o2rom.bin (1K), in
-  the card's /ODYSSEY2 folder.
-  Any name works, and so does
-  MAME's odyssey2.zip in that
+  the card's /BIOS or
+  /Odyssey2 folder. Any name
+  works, and so does MAME's
+  odyssey2.zip in either
   folder. The French C52 BIOS
   works too.
 - Games are .bin files. Put
-  them in /ODYSSEY2 or any
+  them in /Odyssey2 or any
   folder, and press A on one
   in the menu.
 - For game pads and a

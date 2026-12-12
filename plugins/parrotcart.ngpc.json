@@ -9,7 +9,7 @@
   "repo_id": 1475235986,
   "owner": "plasticbugs",
   "api": 1,
-  "home": "/NGPC",
+  "home": "/NG Pocket",
   "opens": [
     ".ngc",
     ".ngp"
@@ -52,27 +52,27 @@
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3995,
-      "sha256": "17c3e8cf3c621b2a203b9954bd516283b9e2752fb83a1c7e3dc7f8dad5e98857",
+      "size": 4000,
+      "sha256": "e2610915193561247e6ca73938ef59cf532c4d034661a32d2392029a2ca379c8",
       "lines": 178
     },
     "web": {
       "file": "README.md",
-      "size": 3881,
-      "sha256": "4af94956349d4dd963d7ba9b0c9de7ce605bbeaf3298a45943bcc1c0cb25d576",
+      "size": 3886,
+      "sha256": "2abd943a1e0259b99007890bb1f74f373be6792eac4f11dc5b6568963933e278",
       "url": "https://github.com/plasticbugs/parrot-plugin-ngpc/blob/v0.1.5/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1511,
-      "sha256": "5c2d340aef06a98b324ea487bf6339d8cbac3654f601a295b8d94baf9de147ec"
+      "size": 1543,
+      "sha256": "616dcad3c911bab16fba44e61ecc116b2fa76de1a7d860bda8af0cc106f5489b"
     },
     {
       "file": "screenshot-2.png",
-      "size": 519,
-      "sha256": "d57d7458741b1c91639103ede04cc8a37ae8aba729f6b995d27dd484286417e2"
+      "size": 548,
+      "sha256": "ac0e11c127efb92eb9c59a309ac897d021ab790d54a1e9c571d61b4290fe2564"
     }
   ],
   "history": [
@@ -101,5 +101,5 @@
   "added": "2026-11-27",
   "updated": "2026-12-01",
   "submission": null,
-  "credits": "NeoPop 0.71 by neopopuk, GPL-2.0-or-later, as ported to the Raspberry Pi Pico by xrip:; The picture encoder from the Parrot Cart NES plugin, LGPL-2.1:; The colour matching uses the Oklab colour space by Bj\u00f6rn Ottosson:; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; Tin\u2026"
+  "credits": "NeoPop 0.71 by neopopuk, GPL-2.0-or-later, as ported to the Raspberry Pi Pico by xrip:; The picture encoder from the Parrot Cart NES plugin, LGPL-2.1:; The colour matching uses the Oklab colour space by Björn Ottosson:; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; Tin…"
 }

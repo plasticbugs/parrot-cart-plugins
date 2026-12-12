@@ -1,11 +1,11 @@
 # Vectrex
 
-Vectrex games on the ColecoVision. It opens `.vec` and `.gam` files from anywhere on the card; `/VECTREX` is its home folder.
+Vectrex games on the ColecoVision. It opens `.vec` and `.gam` files from anywhere on the card; `/Vectrex` is its home folder.
 
 ## Setting it up
 
 1. `VECTREX.CVP` into the card's `/PLUGINS` folder.
-2. The Vectrex's system ROM into `/VECTREX`. It is one 8K file, often named `exec_rom.bin` or `Mine Storm (1982).vec`. The name doesn't matter. Without it nothing runs, and the screen says so.
+2. The Vectrex's system ROM into `/Vectrex`. It is one 8K file, often named `exec_rom.bin` or `Mine Storm (1982).vec`. The name doesn't matter. Without it nothing runs, and the screen says so.
 3. Games anywhere on the card, named `.vec` or `.gam`. Rename a game that ends in `.bin`.
 
 Started from the Plugins page with no game, it plays Mine Storm, the game inside the system ROM.
