@@ -9,7 +9,7 @@
   "repo_id": 1461218101,
   "owner": "plasticbugs",
   "api": 1,
-  "home": "/gb",
+  "home": "/Game Boy",
   "opens": [
     ".gb",
     ".gbc"
@@ -52,27 +52,27 @@
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2493,
-      "sha256": "7c2c9bd2e716da7bd5735659a788b8210aece69f4236ba6498b2c0defb889860",
-      "lines": 117
+      "size": 2518,
+      "sha256": "2b906a5c36bb79fd096ff5135a99aa8df99918a3d4c35bd50473595b9d2c3dd9",
+      "lines": 118
     },
     "web": {
       "file": "README.md",
-      "size": 3178,
-      "sha256": "7eda191d69095bc4e1ab6f873a1808d0722f2e65f5019797cbd4faa03f875343",
+      "size": 3205,
+      "sha256": "067f92017236bd12ac7a8f5be3de476ca72c0f3e6f2f502f93cec956b9c82e25",
       "url": "https://github.com/plasticbugs/parrot-plugin-gameboy/blob/v0.1.9/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1506,
-      "sha256": "6619c7ec3389bdc7d6b5205c1e964f0a6384e01176336688660b4232fa244dd5"
+      "size": 1512,
+      "sha256": "ea7196dabb0145a89a5660b075f444971a379e5db2c19c5bb56dfe375cb95bec"
     },
     {
       "file": "screenshot-2.png",
-      "size": 496,
-      "sha256": "d28f101d60106ee11f65549ac9066a7cbdefbebb427a9d88d6f215777345b742"
+      "size": 537,
+      "sha256": "9df49a3b12ee41b7999952de0bdf84dfb08156897f563a2f2a8073772eb0107e"
     }
   ],
   "history": [
@@ -115,5 +115,5 @@
   "added": "2026-11-18",
   "updated": "2026-12-01",
   "submission": null,
-  "credits": "Peanut-GB 1.3.0 by Mahyar Koshkouei, under the MIT license. The source is at https://github.com/deltabeard/Peanut-GB; Game Boy Color support from Peanut-GB's cgb branch, by froggestspirit, adapted by Tomas Vecera.; minigbapu by Alex Baines and Mahyar Koshkouei, from Peanut-GB's examples, under the\u2026"
+  "credits": "Peanut-GB 1.3.0 by Mahyar Koshkouei, under the MIT license. The source is at https://github.com/deltabeard/Peanut-GB; Game Boy Color support from Peanut-GB's cgb branch, by froggestspirit, adapted by Tomas Vecera.; minigbapu by Alex Baines and Mahyar Koshkouei, from Peanut-GB's examples, under the…"
 }

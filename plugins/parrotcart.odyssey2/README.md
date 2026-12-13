@@ -15,8 +15,8 @@ Plays Magnavox Odyssey 2 and Philips Videopac games on the ColecoVision.
 
 ## What it needs
 
-- The BIOS, o2rom.bin (1K), in the card's `/ODYSSEY2` folder. Any name works, and so does MAME's `odyssey2.zip` in that folder. The French C52 BIOS works too.
-- Games are `.bin` files. Put them in `/ODYSSEY2` or any folder, and press A on one in the menu.
+- The BIOS, o2rom.bin (1K), in the card's `/BIOS` or `/Odyssey2` folder. Any name works, and so does MAME's `odyssey2.zip` in either folder. The French C52 BIOS works too.
+- Games are `.bin` files. Put them in `/Odyssey2` or any folder, and press A on one in the menu.
 - For game pads and a keyboard, you need a powered USB hub between them and the cart, because the cart can't power them.
 
 ## What's missing

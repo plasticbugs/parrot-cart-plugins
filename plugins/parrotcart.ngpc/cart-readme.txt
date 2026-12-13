@@ -26,9 +26,9 @@ CONTROLS
 WHAT IT NEEDS
 
 - Your games on the card, in
-  /NGPC or any folder. Press A
-  on one in the menu to play
-  it.
+  /NG Pocket or any folder.
+  Press A on one in the menu
+  to play it.
 - A game's saves go in a .ngf
   file next to the game, with
   the game's name, in NeoPop's

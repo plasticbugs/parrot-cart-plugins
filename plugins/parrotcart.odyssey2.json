@@ -9,7 +9,7 @@
   "repo_id": 1476898924,
   "owner": "plasticbugs",
   "api": 1,
-  "home": "/ODYSSEY2",
+  "home": "/Odyssey2",
   "opens": [
     ".bin"
   ],
@@ -51,14 +51,14 @@
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 4075,
-      "sha256": "2725f1ed8107370580d4c505ff51c93634de51b13d6ba0da5b7c63b3388013ba",
-      "lines": 188
+      "size": 4088,
+      "sha256": "5c51e29ac0bbd1a65ffab48e4c7459680b049b40aadb405c078ce6d9d899cf68",
+      "lines": 189
     },
     "web": {
       "file": "README.md",
-      "size": 4011,
-      "sha256": "f2fd8b526ff295658c65f0783d1a4932cd5e65d59ccf5b187ae296d1fa410747",
+      "size": 4024,
+      "sha256": "2e121f8e21188468456cf1e4fd813eb90ca84fe933569b96088be77dd058d39a",
       "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/blob/v0.1.2/README.md"
     }
   },
@@ -93,5 +93,5 @@
   "added": "2026-11-29",
   "updated": "2026-12-01",
   "submission": null,
-  "credits": "O2EM, by Daniel Boris, Andre de la Rocha and Arlindo M. de Oliveira, and O2EM 2, by LABBE Corentin, Clarified Artistic License:; pico-pacPlus, the RP2350 port of O2EM 2 that this copy comes from (changes listed in vendor/o2em/VENDORED.md):; The 8244's sound follows MAME's i8244, by Wilbert Pol and\u2026"
+  "credits": "O2EM, by Daniel Boris, Andre de la Rocha and Arlindo M. de Oliveira, and O2EM 2, by LABBE Corentin, Clarified Artistic License:; pico-pacPlus, the RP2350 port of O2EM 2 that this copy comes from (changes listed in vendor/o2em/VENDORED.md):; The 8244's sound follows MAME's i8244, by Wilbert Pol and…"
 }

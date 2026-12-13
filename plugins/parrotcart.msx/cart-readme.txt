@@ -23,6 +23,7 @@ The plugin has its own BIOS,
 C-BIOS, built in. To use a
 real MSX1 BIOS instead, put
 the 32K file at
+/BIOS/MSXBIOS.BIN or
 /MSX/MSXBIOS.BIN.
 
 A USB pad, keyboard or mouse

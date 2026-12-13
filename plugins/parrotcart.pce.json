@@ -9,7 +9,7 @@
   "repo_id": 1463314289,
   "owner": "plasticbugs",
   "api": 1,
-  "home": "/PCE",
+  "home": "/PC Engine",
   "opens": [
     ".pce"
   ],
@@ -51,27 +51,27 @@
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3449,
-      "sha256": "827b01c636fd824a4090333c179cce674420bd8542f9d1a59d58f9d496dfdb1d",
+      "size": 3455,
+      "sha256": "8c0ba87af798d1c9e2428a7accbb73616e97553cc85dac6f09435c36aafbe21c",
       "lines": 156
     },
     "web": {
       "file": "README.md",
-      "size": 4092,
-      "sha256": "abc5746ae28e7b2cd5f01e7d2ef27e6c6b9a580026519828a6a409c8b5542d35",
+      "size": 4098,
+      "sha256": "0158bd36c9d554321931a23b5ff51e19cf4ca651bf6c66a814fa4e1aa95c7518",
       "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/blob/v0.1.7/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1467,
-      "sha256": "1c35246337ab38a41402e5e0310a1c26457548e3d601a5d5481175c7c5d083ec"
+      "size": 1469,
+      "sha256": "91f9b2c6e351629353cd81a81a51fb52543c4bd2d7a2bdbcff13ac3b6e44fcb7"
     },
     {
       "file": "screenshot-2.png",
-      "size": 498,
-      "sha256": "8803ea22c1fc8af2cd89b88efadb8008f85bd403b15f3fb0f41f026d19c6615c"
+      "size": 537,
+      "sha256": "f6a9a37021777714655543d50d0bc665b9a2de75fc11ccdc47fa0fff6f093ec2"
     }
   ],
   "history": [
@@ -107,5 +107,5 @@
   "added": "2026-11-18",
   "updated": "2026-12-01",
   "submission": null,
-  "credits": "PCE-GO by Alex Duchesne, from retro-go, under the GPL-2.0. It comes from HuExpress, Hu-Go! and Bero's PCE emulator.; This copy of PCE-GO is from pico-pcePlus, under the GPL-3.0. The source is at; TinyUSB by Ha Thach, under the MIT license. The source is at; OGX-Mini's Xbox pad drivers by wiredOppos\u2026"
+  "credits": "PCE-GO by Alex Duchesne, from retro-go, under the GPL-2.0. It comes from HuExpress, Hu-Go! and Bero's PCE emulator.; This copy of PCE-GO is from pico-pcePlus, under the GPL-3.0. The source is at; TinyUSB by Ha Thach, under the MIT license. The source is at; OGX-Mini's Xbox pad drivers by wiredOppos…"
 }
