@@ -2,14 +2,14 @@
   "schema": 2,
   "id": "parrotcart.lua",
   "name": "Lua",
-  "version": "0.1.8",
+  "version": "0.1.10",
   "by": "Parrot Cart",
   "description": "Write and run Lua programs on the console",
   "repo": "plasticbugs/parrot-plugin-lua",
   "repo_id": 1463314970,
   "owner": "plasticbugs",
   "api": 1,
-  "home": "/LUA",
+  "home": "/Lua",
   "opens": [
     ".lua"
   ],
@@ -29,38 +29,38 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-lua/blob/v0.1.8/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-lua/blob/v0.1.10/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-lua/tree/v0.1.8",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-lua/blob/v0.1.8/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-lua/tree/v0.1.10",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-lua/blob/v0.1.10/README.md",
   "release": {
-    "tag": "v0.1.8",
-    "url": "https://github.com/plasticbugs/parrot-plugin-lua/releases/tag/v0.1.8",
-    "published": "2026-12-02"
+    "tag": "v0.1.10",
+    "url": "https://github.com/plasticbugs/parrot-plugin-lua/releases/tag/v0.1.10",
+    "published": "2026-12-13"
   },
   "download": {
     "name": "LUA.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-lua/releases/download/v0.1.8/LUA.CVP",
-    "size": 270134,
-    "sha256": "04c849188ae8b235f6495808282de8563cf51b5b2873ec9d8f8ed7fa70a6b46a"
+    "url": "https://github.com/plasticbugs/parrot-plugin-lua/releases/download/v0.1.10/LUA.CVP",
+    "size": 255542,
+    "sha256": "98887924f8497abf7a648d69534934cba8330f3e60cc3fc96d800c7d7ac8865e"
   },
   "image": {
-    "size": 267264,
-    "sha256": "0d940009146e58265ff2b3894f3282952df8a969658fc276f991967a47b93f8c",
+    "size": 252672,
+    "sha256": "3b562d617b3b005f11827dffaa44ce269b9131e062bc9c31b143f79b96dd8fe3",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
       "size": 2358,
-      "sha256": "58f57750f4bab39aa35c3244bdeec2d2cde0b3607726d4182549a48f806a2c76",
+      "sha256": "975c0b83815384a3fb0a821528aab08a4a480af239570d9715e6fa5e3c447a76",
       "lines": 117
     },
     "web": {
       "file": "README.md",
-      "size": 3768,
-      "sha256": "affec6afa685621c2a2fd71ac39efe2642d89352006101cab726b6eeded94db0",
-      "url": "https://github.com/plasticbugs/parrot-plugin-lua/blob/v0.1.8/README.md"
+      "size": 3971,
+      "sha256": "1e729edc178bd9058d5f09d808633a4f5399b6b987a535c05982a3d875b18313",
+      "url": "https://github.com/plasticbugs/parrot-plugin-lua/blob/v0.1.10/README.md"
     }
   },
   "screenshots": [
@@ -81,6 +81,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.10",
+      "url": "https://github.com/plasticbugs/parrot-plugin-lua/releases/tag/v0.1.10",
+      "published": "2026-12-13",
+      "version": "0.1.10",
+      "notes": "Changes since 0.1.8:\n\n- `cls()` and filled boxes are about 8 times quicker, so a script that redraws the whole screen each frame has more time for its game.\n- `lines()` draws a whole shape from a list of points in one call, and can turn and size it.\n- `volume()` turns a sound up or down while it plays, so it can fade out.\n- New example: Pieces of Eight, a pirate video poker game with a voyage to win. It's `lua/examples/poker.lua`.\n- Scripts live in `/Lua` on the card now (it was `/LUA`). Folder names match in any case, so a card with `/LUA` keeps using it.\n- The Switch 2 Pro Controller works, plugged in with a cable.\n- New USB pads work as soon as the cart's firmware knows them (firmware 1.17 and later), without a new version of this plugin.\n- When the cart's light is turned off in the menu (firmware 1.18), it stays off while a script runs.\n- Files stored on the card in more than 1,024 pieces open now.\n\nSource: https://github.com/plasticbugs/parrot-plugin-lua/tree/v0.1.10"
+    },
     {
       "tag": "v0.1.8",
       "url": "https://github.com/plasticbugs/parrot-plugin-lua/releases/tag/v0.1.8",
@@ -118,7 +125,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-13",
   "submission": null,
   "credits": "Lua 5.4.8, by Roberto Ierusalimschy, Luiz Henrique de Figueiredo and Waldemar Celes at PUC-Rio, MIT:; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by Ha Thach and contributors, MIT:; OGX-Mini's Xbox pad drivers, by wiredOpposite, OpenStickCommunity, Jason Sku\u2026"
 }
