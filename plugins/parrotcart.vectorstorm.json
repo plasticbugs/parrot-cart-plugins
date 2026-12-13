@@ -1,0 +1,94 @@
+{
+  "schema": 2,
+  "id": "parrotcart.vectorstorm",
+  "name": "Vector Storm",
+  "version": "0.1.0",
+  "by": "Parrot Cart",
+  "description": "Twin stick shooter made of neon lines",
+  "repo": "plasticbugs/parrot-plugin-vectorstorm",
+  "repo_id": 1495460442,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/Vector Storm",
+  "opens": [],
+  "uses": [
+    "usb-host",
+    "psram"
+  ],
+  "tags": [
+    "games"
+  ],
+  "works_with": [
+    "gamepad",
+    "keyboard"
+  ],
+  "icon": "00000104f0604000",
+  "file_icon": "0000000000000000",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-vectorstorm/blob/v0.1.0/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-vectorstorm/tree/v0.1.0",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-vectorstorm/blob/v0.1.0/README.md",
+  "release": {
+    "tag": "v0.1.0",
+    "url": "https://github.com/plasticbugs/parrot-plugin-vectorstorm/releases/tag/v0.1.0",
+    "published": "2026-12-13"
+  },
+  "download": {
+    "name": "VECTOR.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-vectorstorm/releases/download/v0.1.0/VECTOR.CVP",
+    "size": 281565,
+    "sha256": "a4cd1be750a6df71f4b9368e80a5654d443da12f47e9815302bddbb0cb28cb93"
+  },
+  "image": {
+    "size": 279040,
+    "sha256": "12ce203af17e19e89a4b09320daa6511192f72d2cedb027ad1d96ef756ce40f4",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 2013,
+      "sha256": "bf454c9a2046ff7325e72f72ed8231ad67270c70d4696736fab0f1c5f4d395f8",
+      "lines": 105
+    },
+    "web": {
+      "file": "README.md",
+      "size": 2852,
+      "sha256": "9736fc0d9c5e0246339b25f56a04b18b6d247f86a2e6aa601151163cfd73e28f",
+      "url": "https://github.com/plasticbugs/parrot-plugin-vectorstorm/blob/v0.1.0/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 1153,
+      "sha256": "bea6ca82bc7f25823003306bad4c454649b9517ab2a8595db24eb8d519832c01"
+    },
+    {
+      "file": "screenshot-2.png",
+      "size": 741,
+      "sha256": "d715f68a39b9776391fef65992a0c954609087504efcc8688b889d0483dac5bc"
+    },
+    {
+      "file": "screenshot-3.png",
+      "size": 893,
+      "sha256": "2aa5287073bd4f79514095daab06970d52bfdf4c9e74c5be02a5e612518e2214"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.0",
+      "url": "https://github.com/plasticbugs/parrot-plugin-vectorstorm/releases/tag/v0.1.0",
+      "published": "2026-12-13",
+      "version": "0.1.0",
+      "notes": "The first release. Vector Storm is a twin stick shooter made of neon lines, and you start it from Apps on the menu's Home page.\n\n- Shoot the shapes and fly through their shards to climb the colors from red to white. Each color multiplies your points and powers up your shots.\n- Your ship drifts a little, like a ship in space.\n- Play with the ColecoVision controller, a USB pad with two sticks, or a USB keyboard.\n- Make the folder `/Vector Storm` on the card to keep the five best scores.\n- It's the same game as `vector.lua` for the Lua plugin, built in.\n\nSource: https://github.com/plasticbugs/parrot-plugin-vectorstorm/tree/v0.1.0"
+    }
+  ],
+  "added": "2026-12-13",
+  "updated": "2026-12-13",
+  "submission": null,
+  "credits": "Lua 5.4.8, by Roberto Ierusalimschy, Luiz Henrique de Figueiredo and Waldemar Celes at PUC-Rio, MIT:; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by Ha Thach and contributors, MIT:; OGX-Mini's Xbox pad drivers, by wiredOpposite, OpenStickCommunity, Jason Sku\u2026"
+}
