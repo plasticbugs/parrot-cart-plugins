@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.mastersystem",
   "name": "SMS & Game Gear",
-  "version": "0.2.12",
+  "version": "0.3.1",
   "by": "Parrot Cart",
   "description": "Emulator for Sega Master System and Game Gear",
   "repo": "plasticbugs/parrot-plugin-sms-gamegear",
@@ -30,45 +30,45 @@
   "license": {
     "spdx": "GPL-3.0",
     "name": "GNU General Public License v3.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/blob/v0.2.12/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/blob/v0.3.1/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/tree/v0.2.12",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/blob/v0.2.12/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/tree/v0.3.1",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/blob/v0.3.1/README.md",
   "release": {
-    "tag": "v0.2.12",
-    "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/releases/tag/v0.2.12",
-    "published": "2026-12-02"
+    "tag": "v0.3.1",
+    "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/releases/tag/v0.3.1",
+    "published": "2026-12-13"
   },
   "download": {
     "name": "SMS.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/releases/download/v0.2.12/SMS.CVP",
-    "size": 219538,
-    "sha256": "aaf97feccaebde21aeb56babd93dc00a44a2bc3313e2e12f28d023038c396115"
+    "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/releases/download/v0.3.1/SMS.CVP",
+    "size": 209012,
+    "sha256": "9407deea4c02f7af0651faeff005c03455dc8582d6ae14756bcf265c82ae338f"
   },
   "image": {
-    "size": 216064,
-    "sha256": "eac131072a3fc1b1b2c6ed45f1bc75c1eb59e20539879197e5ebc8c46ca1fe34",
+    "size": 205056,
+    "sha256": "ea1bbb7704c7acd23036f0124ba24560987b867b569e2732c037a08063d51857",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2962,
-      "sha256": "105f9d7dc396efdb8e528b1b26e9475cb912d8f161e680067144f2b1dfd311c9",
-      "lines": 139
+      "size": 3444,
+      "sha256": "aff96db592ce9b6f18c30fdea5e0e26cfbee90ba10b5983a85147f91d3168bc6",
+      "lines": 159
     },
     "web": {
       "file": "README.md",
-      "size": 3638,
-      "sha256": "a2beb578bf890d5136951ea38d206183a828b7175800f387d8f0a553906f74e4",
-      "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/blob/v0.2.12/README.md"
+      "size": 4091,
+      "sha256": "c9bcb6f05f700b9cfa985d7d14faadf6344781c8b0c323fb8f1f14604e613ea7",
+      "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/blob/v0.3.1/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1588,
-      "sha256": "13967e6c66e1bb7989fc4b6875e8b4e4dbc043dcdd0768fd504a7d577e13b98f"
+      "size": 1630,
+      "sha256": "7425d0603ae5391a77de4cd97e2f62bcd822e52ce68235d5ea323a442b540697"
     },
     {
       "file": "screenshot-2.png",
@@ -77,6 +77,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.3.1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/releases/tag/v0.3.1",
+      "published": "2026-12-13",
+      "version": "0.3.1",
+      "notes": "Changes since 0.2.12:\n\n- Fixes 0.2.12, which had no memory left to start a game.\n- Two players with any mix of controllers: the ColecoVision controllers in ports 1 and 2, and two USB pads.\n- Hold Select (minus) on a USB pad and press R to make it player 2, or L to make it player 1. One pad is enough to be player 2.\n- The Switch 2 Pro Controller works, plugged in with a cable.\n- New USB pads work as soon as the cart's firmware knows them (firmware 1.17 and later), without a new version of this plugin.\n- When the cart's light is turned off in the menu (firmware 1.18), it stays off while you play.\n- Files stored on the card in more than 1,024 pieces open now.\n- The READMEs suggest a /Game Gear folder for Game Gear games. Games still open from anywhere on the card.\n\nIt's made with SMS Plus by Charles MacDonald (GPL-2.0-or-later), its Pico port pico-smsplus by Frank Hoedemakers (GPL-3.0), the SG-1000 support from SMS Plus GX (GPL-2.0), the Z80 core by Juergen Buchmueller from MAME, TinyUSB (MIT) and OGX-Mini's Xbox pad drivers (MIT). The plugin is under the GPL-3.0. The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-sms-gamegear/tree/v0.3.1"
+    },
     {
       "tag": "v0.2.12",
       "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/releases/tag/v0.2.12",
@@ -121,7 +128,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-13",
   "submission": null,
   "credits": "SMS Plus by Charles MacDonald, under the GPL-2.0-or-later.; pico-smsplus, the Pico port by Frank Hoedemakers, under the GPL-3.0. The source used here is at https://github.com/PicoPlus-devel/pico-smsplus; SG-1000 support (tms.c) from SMS Plus GX, under the GPL-2.0.; The Z80 core by Juergen Buchmuell\u2026"
 }

@@ -50,7 +50,10 @@ controller:
   scrolling by tiles.
 - Keypad 7 turns rapid fire on
   I on and off. Keypad 9 does
-  the same for II.
+  the same for II. Each
+  controller has its own.
+- The other keypad keys are on
+  the controller in port 1.
 - Press RESET on the console
   to go back to the menu, or
   hold both fire buttons and *
@@ -74,10 +77,28 @@ On a USB pad:
   middle.
 - ZR switches the scrolling.
 
-The first pad plays along with
-the console's controller as
-player 1. A second pad is
-player 2.
+TWO PLAYERS
+
+- Player 1 has the
+  ColecoVision controller in
+  port 1, or the first USB
+  pad.
+- Player 2 has the controller
+  in port 2, or the second USB
+  pad. Any mix works. Player 2
+  is the second pad on a
+  multitap, so it works in
+  games that support one.
+- To make a USB pad player 2,
+  hold Select (minus) on it
+  and press R. To make it
+  player 1, hold Select and
+  press L. The other pad
+  becomes the other player.
+  With only one pad, this lets
+  one person use the pad and
+  the other a ColecoVision
+  controller.
 
 NOTES
 

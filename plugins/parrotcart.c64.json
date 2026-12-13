@@ -1,0 +1,93 @@
+{
+  "schema": 2,
+  "id": "parrotcart.c64",
+  "name": "C64",
+  "version": "0.1.1",
+  "by": "Parrot Cart",
+  "description": "Emulator for the Commodore 64 computer",
+  "repo": "plasticbugs/parrot-plugin-c64",
+  "repo_id": 1494819433,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/C64",
+  "opens": [
+    ".crt",
+    ".prg"
+  ],
+  "uses": [
+    "usb-host",
+    "psram",
+    "standalone"
+  ],
+  "tags": [
+    "computers"
+  ],
+  "works_with": [
+    "gamepad",
+    "keyboard"
+  ],
+  "icon": "006286caafa24200",
+  "file_icon": "007e42427e7e3c24",
+  "license": {
+    "spdx": "GPL-2.0",
+    "name": "GNU General Public License v2.0",
+    "url": "https://github.com/plasticbugs/parrot-plugin-c64/blob/v0.1.1/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-c64/tree/v0.1.1",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-c64/blob/v0.1.1/README.md",
+  "release": {
+    "tag": "v0.1.1",
+    "url": "https://github.com/plasticbugs/parrot-plugin-c64/releases/tag/v0.1.1",
+    "published": "2026-12-13"
+  },
+  "download": {
+    "name": "C64.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-c64/releases/download/v0.1.1/C64.CVP",
+    "size": 156844,
+    "sha256": "e33345d6fbb759650a9b5f46bbae7c07b82afdb0d19054efb1d28eddf1b6c1f2"
+  },
+  "image": {
+    "size": 151808,
+    "sha256": "4d3ddf0b1e4dd0cd00436e46d5b0846f3b70ba0602534473eb6f674881b86fb9",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 4524,
+      "sha256": "e37700d90999168e8d1187497f1451dbb52f7f55d281184e55ffd3e41a4e8f55",
+      "lines": 213
+    },
+    "web": {
+      "file": "README.md",
+      "size": 4499,
+      "sha256": "13f4b7ad3ebe101330b587447590c503638b0d9b81b228eb40e3fea46da37f7e",
+      "url": "https://github.com/plasticbugs/parrot-plugin-c64/blob/v0.1.1/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 1248,
+      "sha256": "f5a4ac5bd160488c411266f2f089d49ff0ef6bf4a0cbc3230cd7ade388f51880"
+    },
+    {
+      "file": "screenshot-2.png",
+      "size": 502,
+      "sha256": "db79f0e4c651d83aba7b6ec0bbde53eaecb12d0aadf8f46566448ba3ae5301ee"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-c64/releases/tag/v0.1.1",
+      "published": "2026-12-13",
+      "version": "0.1.1",
+      "notes": "The first release. C64 is a Commodore 64 that plays cartridge games (.crt) and single-file programs (.prg). There are no disks or tapes.\n\n- It needs the C64's ROMs in `/BIOS`: `C64_Kernal.bin`, `C64_Basic.bin` and `C64_Chargen.bin`. No ROMs or games come with it.\n- Put games in `/C64` or any folder and open one from the menu. Started on its own, it goes to BASIC.\n- Most cartridge types work, EasyFlash too (without saving to it).\n- The controllers are the joysticks, with function keys, SPACE and RUN/STOP on the keypad. A USB keyboard is the C64's keyboard.\n- Keypad 8 switches between the whole picture and a close-up.\n- The Switch 2 Pro Controller works, plugged in with a cable, and new USB pads work as soon as the cart's firmware knows them (firmware 1.17 and later).\n\nSource: https://github.com/plasticbugs/parrot-plugin-c64/tree/v0.1.1"
+    }
+  ],
+  "added": "2026-12-13",
+  "updated": "2026-12-13",
+  "submission": null,
+  "credits": "Frodo, the C64 emulator this is built on, by Christian Bauer, GPL 2.0 or later:; FRANK C64, the RP2350 port of Frodo this started from, by Mikhail Matveev and DnCraptor, GPL 2.0 or later:; VICE, which FRANK C64's VIC-II follows:; Parrot Cart plugin template and SDK, by the Parrot Cart contributors,\u2026"
+}

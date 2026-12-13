@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.timeplt",
   "name": "Time Pilot",
-  "version": "0.1.8",
+  "version": "0.1.10",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 air combat arcade game",
   "repo": "plasticbugs/parrot-plugin-timeplt",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/blob/v0.1.8/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/blob/v0.1.10/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-timeplt/tree/v0.1.8",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-timeplt/blob/v0.1.8/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-timeplt/tree/v0.1.10",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-timeplt/blob/v0.1.10/README.md",
   "release": {
-    "tag": "v0.1.8",
-    "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/releases/tag/v0.1.8",
-    "published": "2026-12-02"
+    "tag": "v0.1.10",
+    "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/releases/tag/v0.1.10",
+    "published": "2026-12-13"
   },
   "download": {
     "name": "TIMEPLT.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/releases/download/v0.1.8/TIMEPLT.CVP",
-    "size": 233661,
-    "sha256": "12c13a4e3830b6b7da1863e373d81d7b93aaa78903247980527a8d30acc54d87"
+    "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/releases/download/v0.1.10/TIMEPLT.CVP",
+    "size": 241853,
+    "sha256": "552c2360287707eab7a53745be8c9a8837b8b59d1e13a1579a741e12db78584e"
   },
   "image": {
-    "size": 229888,
-    "sha256": "91066cf1abf42a7aefb0568df24dd7e1c49b8988378fd4296a7c66100fd03ad6",
+    "size": 238080,
+    "sha256": "e311879044381b5ea8db1ca432aacad682f11186998078776d066da96affbf1d",
     "kind": "sram"
   },
   "readme": {
@@ -56,14 +56,14 @@
       "file": "README.md",
       "size": 4505,
       "sha256": "e91716bffdaa29dfd31a234c4215f30b030dab7f49e17fc1add746b430c8abb8",
-      "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/blob/v0.1.8/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/blob/v0.1.10/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1275,
-      "sha256": "12fef9c2bb3016255f9912dd5801de4e588aa58cb78817419a956a5fbe7aed7a"
+      "size": 1268,
+      "sha256": "9a712c1098f4c4dd0dcec2a715a958dac9ef2025def8b77ff2bdb2bb84f62408"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.10",
+      "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/releases/tag/v0.1.10",
+      "published": "2026-12-13",
+      "version": "0.1.10",
+      "notes": "Changes since 0.1.8:\n\n- Fixes a bar across the sky under your plane at the start of a game and of each new stage. It was black in 1910 and dark blue in 1940 and 1982, and it stayed until a cloud passed over it. The year that flashes in that spot has no dark box behind it now.\n- The Switch 2 Pro Controller works, plugged in with a cable.\n- New USB pads work as soon as the cart's firmware knows them (firmware 1.17 and later), without a new version of this plugin.\n- When the cart's light is turned off in the menu (firmware 1.18), it stays off while you play.\n- ROM sets stored on the card in more than 1,024 pieces open now.\n\nSource: https://github.com/plasticbugs/parrot-plugin-timeplt/tree/v0.1.10"
+    },
     {
       "tag": "v0.1.8",
       "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/releases/tag/v0.1.8",
@@ -123,7 +130,7 @@
     }
   ],
   "added": "2026-11-22",
-  "updated": "2026-12-02",
+  "updated": "2026-12-13",
   "submission": null,
   "credits": "Parts of this plugin are ports of MAME's code, or were checked against it. That code is under the BSD-3-Clause license, and its authors are:; Nicola Salmoria, for the Time Pilot driver and its sound board.; Juergen Buchmueller, for the Z80 CPU, and Andrei I. Holub for its instruction list.; Courier\u2026"
 }

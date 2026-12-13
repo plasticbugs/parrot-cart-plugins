@@ -1,0 +1,82 @@
+{
+  "schema": 2,
+  "id": "parrotcart.spyhunt",
+  "name": "Spy Hunter",
+  "version": "0.1.1",
+  "by": "Parrot Cart",
+  "description": "Emulator for the 1983 spy car arcade game",
+  "repo": "plasticbugs/parrot-plugin-spyhunt",
+  "repo_id": 1494818948,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "",
+  "opens": [],
+  "uses": [
+    "usb-host"
+  ],
+  "tags": [
+    "arcade"
+  ],
+  "works_with": [
+    "gamepad"
+  ],
+  "icon": "0038fe2838fe3800",
+  "file_icon": "0000000000000000",
+  "license": {
+    "spdx": "BSD-3-Clause",
+    "name": "BSD 3-Clause \"New\" or \"Revised\" License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-spyhunt/blob/v0.1.1/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-spyhunt/tree/v0.1.1",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-spyhunt/blob/v0.1.1/README.md",
+  "release": {
+    "tag": "v0.1.1",
+    "url": "https://github.com/plasticbugs/parrot-plugin-spyhunt/releases/tag/v0.1.1",
+    "published": "2026-12-13"
+  },
+  "download": {
+    "name": "SPYHUNT.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-spyhunt/releases/download/v0.1.1/SPYHUNT.CVP",
+    "size": 176531,
+    "sha256": "a9860566843bd62c3c9631ef310139d2714566c898fd1b3fe2feced633ede062"
+  },
+  "image": {
+    "size": 172800,
+    "sha256": "3fc8910693f23d02b82639d0240026d52ea3f23855b7a38a30d3c41787712bfa",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 3219,
+      "sha256": "3b210d50f407b7b095b9e5e34da62eae002cae28b611281ad565f10e04d97ad6",
+      "lines": 153
+    },
+    "web": {
+      "file": "README.md",
+      "size": 5545,
+      "sha256": "5c713bd5c0c85c39c6f1cc7a289521ed8a5b82c9c9eca1bbc5bffb8979e96d81",
+      "url": "https://github.com/plasticbugs/parrot-plugin-spyhunt/blob/v0.1.1/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 1533,
+      "sha256": "44fcb901a92e15755f850347f1349559619569a9bb353fc554e057e230b6e5d1"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-spyhunt/releases/tag/v0.1.1",
+      "published": "2026-12-13",
+      "version": "0.1.1",
+      "notes": "The first release. Spy Hunter runs the 1983 arcade game from your own MAME set, `spyhunt.zip`, at the arcade's speed, with its music, sound effects and weapons.\n\n- Put `spyhunt.zip` in `/ARCADE` on the SD card. It's the only file the plugin needs.\n- Play with the ColecoVision controller or a USB pad. A pad's left stick steers as far as you push it.\n- Press 3 on the keypad, or Home on a pad, for the game's settings: the game timer, automatic gears, demo sounds and coins.\n- The settings and high scores are saved next to the ROM set.\n- The Switch 2 Pro Controller works, plugged in with a cable, and new USB pads work as soon as the cart's firmware knows them (firmware 1.17 and later).\n\nSource: https://github.com/plasticbugs/parrot-plugin-spyhunt/tree/v0.1.1"
+    }
+  ],
+  "added": "2026-12-13",
+  "updated": "2026-12-13",
+  "submission": null,
+  "credits": "Spy Hunter is a trademark of its owner. This plugin isn't made or approved by them.; MAME's Spy Hunter, SSIO and Cheap Squeak Deluxe drivers, by Aaron Giles, BSD 3-Clause: how the boards work; MAME's AY-3-8910, by Couriersud, BSD 3-Clause: the sound chips' code; Parrot Cart plugin template and SDK,\u2026"
+}

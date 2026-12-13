@@ -21,13 +21,26 @@ CONTROLS
 - Controller 2, or a second
   USB pad: player 2, or the
   second stick in Robotron
-  2084.
+  2084. Any mix of controllers
+  and pads works.
 - A USB pad: the d-pad or left
   stick is the stick, B and A
   are buttons 1 and 2, + is
   Reset, - is Select, L or R
-  is Pause. The right stick is
-  the second stick.
+  is Pause. Player 1's right
+  stick is the second stick.
+- To make a USB pad player 2,
+  hold Select (minus) on it
+  and press R. To make it
+  player 1, hold Select and
+  press L. The other pad
+  becomes the other player.
+  With only one pad, this lets
+  one person use the pad and
+  the other a ColecoVision
+  controller. The game sees
+  Select too, so do it before
+  you start a game.
 - RESET, or both fire buttons
   and * held for 2 seconds:
   back to the cart's menu.
@@ -39,9 +52,9 @@ WHAT IT NEEDS
   card. Its folder is /A7800.
 - The 7800 BIOS isn't needed.
   With MAME's 7800.u7 (CRC-32
-  5d13730c) in /A7800, games
-  start through it as on a
-  real 7800.
+  5d13730c) in /BIOS or
+  /A7800, games start through
+  it as on a real 7800.
 - For game pads, a powered USB
   hub between them and the
   cart.

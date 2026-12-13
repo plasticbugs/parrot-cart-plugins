@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.mappy",
   "name": "Mappy",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "by": "Parrot Cart",
   "description": "Emulator for the 1983 police mouse arcade game",
   "repo": "plasticbugs/parrot-plugin-mappy",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mappy/blob/v0.1.8/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-mappy/blob/v0.1.9/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-mappy/tree/v0.1.8",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mappy/blob/v0.1.8/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-mappy/tree/v0.1.9",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mappy/blob/v0.1.9/README.md",
   "release": {
-    "tag": "v0.1.8",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mappy/releases/tag/v0.1.8",
-    "published": "2026-12-02"
+    "tag": "v0.1.9",
+    "url": "https://github.com/plasticbugs/parrot-plugin-mappy/releases/tag/v0.1.9",
+    "published": "2026-12-13"
   },
   "download": {
     "name": "MAPPY.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mappy/releases/download/v0.1.8/MAPPY.CVP",
-    "size": 190881,
-    "sha256": "2178afc1817ec459e2d1da2b0ea85ef1cb5961aa0bf8b3fff745b03b61232aca"
+    "url": "https://github.com/plasticbugs/parrot-plugin-mappy/releases/download/v0.1.9/MAPPY.CVP",
+    "size": 199073,
+    "sha256": "dcf0f40698e4545428bcdde05a603ddc9ca19a95ce7a46ed8644c7b831d6fc8d"
   },
   "image": {
-    "size": 185600,
-    "sha256": "d471a7bb2ba252608211974662bbbb3063eb8c57e35bc4df559169a8ed446606",
+    "size": 193792,
+    "sha256": "fd22fd48b98c63d5a6d005ad5152bbc27b682e4c179021deb453fd3d6e10c710",
     "kind": "sram"
   },
   "readme": {
@@ -56,14 +56,14 @@
       "file": "README.md",
       "size": 4771,
       "sha256": "3d5724f76abef71d14c0de00098b6b70652b16094ebbbc7022fc9465f61ad338",
-      "url": "https://github.com/plasticbugs/parrot-plugin-mappy/blob/v0.1.8/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-mappy/blob/v0.1.9/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1234,
-      "sha256": "7440786ace5fe953a33dfd4b27b4c87611bc1d16e4311b0a5c0f82ebe2e08a37"
+      "size": 1216,
+      "sha256": "5bfadefb7c6ba63f887fef6c34c455eee53479e3a744398c7928a9d3c14276db"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.9",
+      "url": "https://github.com/plasticbugs/parrot-plugin-mappy/releases/tag/v0.1.9",
+      "published": "2026-12-13",
+      "version": "0.1.9",
+      "notes": "Changes since 0.1.8:\n\n- The Switch 2 Pro Controller works, plugged in with a cable.\n- New USB pads work as soon as the cart's firmware knows them (firmware 1.17 and later), without a new version of this plugin.\n- When the cart's light is turned off in the menu (firmware 1.18), it stays off while you play.\n- ROM sets stored on the card in more than 1,024 pieces open now.\n\nSource: https://github.com/plasticbugs/parrot-plugin-mappy/tree/v0.1.9"
+    },
     {
       "tag": "v0.1.8",
       "url": "https://github.com/plasticbugs/parrot-plugin-mappy/releases/tag/v0.1.8",
@@ -109,7 +116,7 @@
     }
   ],
   "added": "2026-11-23",
-  "updated": "2026-12-02",
+  "updated": "2026-12-13",
   "submission": null,
   "credits": "Parts of this plugin are ports of MAME's code, or were checked against it. That code is under the BSD-3-Clause license, and its authors are:; Nicola Salmoria, for the Mappy driver, its video and the Namco I/O chips.; Nicola Salmoria and Aaron Giles, for the Namco sound chip.; Nathan Woods, for the\u2026"
 }

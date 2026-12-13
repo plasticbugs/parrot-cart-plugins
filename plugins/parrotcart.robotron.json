@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.robotron",
   "name": "Robotron: 2084",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 twin-stick arcade shooter",
   "repo": "plasticbugs/parrot-plugin-robotron",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-robotron/blob/v0.1.7/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-robotron/blob/v0.1.8/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-robotron/tree/v0.1.7",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-robotron/blob/v0.1.7/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-robotron/tree/v0.1.8",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-robotron/blob/v0.1.8/README.md",
   "release": {
-    "tag": "v0.1.7",
-    "url": "https://github.com/plasticbugs/parrot-plugin-robotron/releases/tag/v0.1.7",
-    "published": "2026-12-02"
+    "tag": "v0.1.8",
+    "url": "https://github.com/plasticbugs/parrot-plugin-robotron/releases/tag/v0.1.8",
+    "published": "2026-12-13"
   },
   "download": {
     "name": "ROBOTRON.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-robotron/releases/download/v0.1.7/ROBOTRON.CVP",
-    "size": 178956,
-    "sha256": "36e8d1b514134f7be7967cc9e1cc39ff3bde28d640c514903a00292196584b14"
+    "url": "https://github.com/plasticbugs/parrot-plugin-robotron/releases/download/v0.1.8/ROBOTRON.CVP",
+    "size": 167436,
+    "sha256": "b6e591b2cb69e8ccd82305c3d28cd6a0772cfdde92004bcc11275f36fae6ec8e"
   },
   "image": {
-    "size": 174592,
-    "sha256": "b02e60983eaff2c4bd2b387efa121c6b2d8e414fbc302cdbee4e97ab39985c76",
+    "size": 163072,
+    "sha256": "764b0d00626913111d77ee942c2602103b03d4ca5b0bb9b574c44066d84f933c",
     "kind": "sram"
   },
   "readme": {
@@ -56,14 +56,14 @@
       "file": "README.md",
       "size": 5109,
       "sha256": "8b1179ce541528237ebc6876cd555f7cca321a4ae4530aea7757fdf931e5edeb",
-      "url": "https://github.com/plasticbugs/parrot-plugin-robotron/blob/v0.1.7/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-robotron/blob/v0.1.8/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1283,
-      "sha256": "06a9fb7e1b2a55ef04cdf0b0baad6e7819266ef17abdd288098456e9b694c4bc"
+      "size": 1253,
+      "sha256": "08991b7ce448eae010f415358a5bec759db055f4043e205b31d204bfedbda523"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.8",
+      "url": "https://github.com/plasticbugs/parrot-plugin-robotron/releases/tag/v0.1.8",
+      "published": "2026-12-13",
+      "version": "0.1.8",
+      "notes": "Changes since 0.1.7:\n\n- The Switch 2 Pro Controller works, plugged in with a cable.\n- New USB pads work as soon as the cart's firmware knows them (firmware 1.17 and later), without a new version of this plugin.\n- When the cart's light is turned off in the menu (firmware 1.18), it stays off while you play.\n- ROM sets stored on the card in more than 1,024 pieces open now.\n\nSource: https://github.com/plasticbugs/parrot-plugin-robotron/tree/v0.1.8"
+    },
     {
       "tag": "v0.1.7",
       "url": "https://github.com/plasticbugs/parrot-plugin-robotron/releases/tag/v0.1.7",
@@ -102,7 +109,7 @@
     }
   ],
   "added": "2026-11-23",
-  "updated": "2026-12-01",
+  "updated": "2026-12-13",
   "submission": null,
   "credits": "Parts of this plugin are ports of MAME's code, or were checked against it. That code is under the BSD-3-Clause license, and its authors are:; Aaron Giles, for the Williams driver, its blitter and video, the 6800 CPU family (which plays the sound) and MAME's screen timing.; Nathan Woods, for the 680\u2026"
 }

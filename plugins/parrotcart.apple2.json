@@ -1,0 +1,101 @@
+{
+  "schema": 2,
+  "id": "parrotcart.apple2",
+  "name": "Apple IIe",
+  "version": "0.1.0",
+  "by": "Parrot Cart",
+  "description": "Emulator for the Apple IIe computer",
+  "repo": "plasticbugs/parrot-plugin-apple2",
+  "repo_id": 1494819159,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/Apple II",
+  "opens": [
+    ".dsk",
+    ".do",
+    ".po",
+    ".nib",
+    ".woz"
+  ],
+  "uses": [
+    "usb-host",
+    "psram",
+    "standalone"
+  ],
+  "tags": [
+    "computers"
+  ],
+  "works_with": [
+    "gamepad",
+    "keyboard"
+  ],
+  "icon": "7e4252427e00ffab",
+  "file_icon": "ff8199a5998199ff",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-apple2/blob/v0.1.0/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-apple2/tree/v0.1.0",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-apple2/blob/v0.1.0/README.md",
+  "release": {
+    "tag": "v0.1.0",
+    "url": "https://github.com/plasticbugs/parrot-plugin-apple2/releases/tag/v0.1.0",
+    "published": "2026-12-13"
+  },
+  "download": {
+    "name": "APPLE2E.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-apple2/releases/download/v0.1.0/APPLE2E.CVP",
+    "size": 148804,
+    "sha256": "1177a171b80d0d8c7466fcc5def8ed2b6f9bbedd68e776fff70f382ac72e4171"
+  },
+  "image": {
+    "size": 144640,
+    "sha256": "4ae3c50eea1bba40970752088e17464a86e5dcb043bb0466beadc0dbdfff4a25",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 3652,
+      "sha256": "081e5dbd8ac2b6225f7b5d7dabb92f58282629c14544075744da1f341ecb89a8",
+      "lines": 168
+    },
+    "web": {
+      "file": "README.md",
+      "size": 6488,
+      "sha256": "0ed77045778cd38341115c80bf70f288d18732aa3ce2f210c5e10034e4534d14",
+      "url": "https://github.com/plasticbugs/parrot-plugin-apple2/blob/v0.1.0/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 885,
+      "sha256": "ebeda46c5d4c4d7c8d59e34ee4c2126bea097a6a2b1aad8bfe108c7f19d1916d"
+    },
+    {
+      "file": "screenshot-2.png",
+      "size": 2407,
+      "sha256": "ca7c508ddce70f414dad4dc36699637bcebcc69d35173197c5eea06b56f55335"
+    },
+    {
+      "file": "screenshot-3.png",
+      "size": 770,
+      "sha256": "f1a8fa36d63c2b7715834b0ba996e1e23d220de9bf466d7e87693d9400a8c148"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.0",
+      "url": "https://github.com/plasticbugs/parrot-plugin-apple2/releases/tag/v0.1.0",
+      "published": "2026-12-13",
+      "version": "0.1.0",
+      "notes": "The first release. Apple IIe is an enhanced Apple IIe with 128K that boots disk images from the SD card in two Disk II drives.\n\n- It needs the enhanced Apple IIe's ROM as `APPLE2E.ROM` in `/BIOS`. No ROMs or disks come with it.\n- Put disks in `/Apple II` on the card: .dsk, .do, .po, .nib and .woz. Open one to boot it, or start the plugin on its own for the BASIC prompt.\n- The disk you open is saved as the Apple writes to it. Disks you put in from the disk page start write protected.\n- 40 and 80-column text, lo-res, hi-res and double hi-res. Hi-res fits the screen, or shows the middle 256 dots on the disk page.\n- The speaker plays through the console's sound chip.\n- A USB keyboard is the Apple's keyboard. The controller or a USB pad is the joystick, and a pad's left stick is an analog one.\n\nSource: https://github.com/plasticbugs/parrot-plugin-apple2/tree/v0.1.0"
+    }
+  ],
+  "added": "2026-12-13",
+  "updated": "2026-12-13",
+  "submission": null,
+  "credits": "MII's 65C02 and floppy code, by Michel Pollet, MIT:; FRANK Apple, the RP2350 Apple IIe this is ported from, by Mikhail Matveev, MIT:; FRANK Apple credits Apple2TS for Apple II details, by Chris Torrence and Michael Morrison, CC BY-SA 4.0:; Parrot Cart SDK, by the Parrot Cart contributors, MIT:; Tin\u2026"
+}

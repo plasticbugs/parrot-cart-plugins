@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.psgtracker",
   "name": "PSG Tracker",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "by": "Parrot Cart",
   "description": "Step sequencer for the console's sound chip",
   "repo": "plasticbugs/parrot-plugin-psgtracker",
@@ -29,24 +29,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/blob/v0.1.3/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/blob/v0.1.4/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/tree/v0.1.3",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/blob/v0.1.3/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/tree/v0.1.4",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/blob/v0.1.4/README.md",
   "release": {
-    "tag": "v0.1.3",
-    "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/releases/tag/v0.1.3",
-    "published": "2026-12-02"
+    "tag": "v0.1.4",
+    "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/releases/tag/v0.1.4",
+    "published": "2026-12-13"
   },
   "download": {
     "name": "PSGTRACK.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/releases/download/v0.1.3/PSGTRACK.CVP",
-    "size": 189825,
-    "sha256": "0df61dd8755985f18f5f1e52b85547768914c5df3cf983bfc8c3c9f18c56cb6c"
+    "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/releases/download/v0.1.4/PSGTRACK.CVP",
+    "size": 171905,
+    "sha256": "c788a7fdd71a4f33685f0c3f08dfef3cbcaaf34cfef5cd4706778a020f16339f"
   },
   "image": {
-    "size": 179200,
-    "sha256": "4c986bc0122e588b1b90455b4abbf79ecfbbb0a63927dba2620c16947ecb7dd4",
+    "size": 161280,
+    "sha256": "c53984c626006abb2af105ba1997191fede7b6f6bfb7a1942578f013e2fbf749",
     "kind": "sram"
   },
   "readme": {
@@ -60,7 +60,7 @@
       "file": "README.md",
       "size": 9791,
       "sha256": "3e8deef22734183e7f0899c3b9da6ba41f1356aaf0c8da43df9fc640c0254f47",
-      "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/blob/v0.1.3/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/blob/v0.1.4/README.md"
     }
   },
   "screenshots": [
@@ -82,6 +82,13 @@
   ],
   "history": [
     {
+      "tag": "v0.1.4",
+      "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/releases/tag/v0.1.4",
+      "published": "2026-12-13",
+      "version": "0.1.4",
+      "notes": "Changes since 0.1.3:\n\n- The Switch 2 Pro Controller works, plugged in with a cable.\n- New USB pads work as soon as the cart's firmware knows them (firmware 1.17 and later), without a new version of this plugin.\n- When the cart's light is turned off in the menu (firmware 1.18), it stays off while you play.\n- Files stored on the card in more than 1,024 pieces open now.\n- Projects are saved in /PSGTrack on the card now (it was /PSGTRACK). Folder names match in any case, so a card with /PSGTRACK keeps using it.\n\nSource: https://github.com/plasticbugs/parrot-plugin-psgtracker/tree/v0.1.4"
+    },
+    {
       "tag": "v0.1.3",
       "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/releases/tag/v0.1.3",
       "published": "2026-12-02",
@@ -97,7 +104,7 @@
     }
   ],
   "added": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-13",
   "submission": null,
-  "credits": "Every sound is made by this plugin's own code, from the chip's tones and noise. There are no samples. The screen art and the icon are its own too.; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by Ha Thach and contributors, MIT:; OGX-Mini's Xbox pad drivers, b…"
+  "credits": "Every sound is made by this plugin's own code, from the chip's tones and noise. There are no samples. The screen art and the icon are its own too.; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by Ha Thach and contributors, MIT:; OGX-Mini's Xbox pad drivers, b\u2026"
 }

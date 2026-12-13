@@ -1,0 +1,95 @@
+{
+  "schema": 2,
+  "id": "parrotcart.ti99",
+  "name": "TI-99/4A",
+  "version": "0.2.0",
+  "by": "Parrot Cart",
+  "description": "Emulator for the TI-99/4A computer",
+  "repo": "plasticbugs/parrot-plugin-ti99",
+  "repo_id": 1494819584,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/TI99",
+  "opens": [
+    ".rpk",
+    ".bin",
+    ".ctg",
+    ".dsk"
+  ],
+  "uses": [
+    "usb-host",
+    "psram",
+    "standalone"
+  ],
+  "tags": [
+    "computers"
+  ],
+  "works_with": [
+    "gamepad",
+    "keyboard"
+  ],
+  "icon": "007c7c7c10feaafe",
+  "file_icon": "00fefec6c6fe7c6c",
+  "license": {
+    "spdx": null,
+    "name": "See the LICENSE file",
+    "url": "https://github.com/plasticbugs/parrot-plugin-ti99/blob/v0.2.0/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-ti99/tree/v0.2.0",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-ti99/blob/v0.2.0/README.md",
+  "release": {
+    "tag": "v0.2.0",
+    "url": "https://github.com/plasticbugs/parrot-plugin-ti99/releases/tag/v0.2.0",
+    "published": "2026-12-13"
+  },
+  "download": {
+    "name": "TI99.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-ti99/releases/download/v0.2.0/TI99.CVP",
+    "size": 180185,
+    "sha256": "14cd5cc14b9d4f0e5869c5a79f1ecb9c6953f1d90080deeb941bb3564d758291"
+  },
+  "image": {
+    "size": 175616,
+    "sha256": "db1e42932b22aa6c92878986bf90bc8361c5505d7f67d6d358a2d3a5d3df3896",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 4057,
+      "sha256": "5fed608d16af233b0e253c81d42e840f114be3706a6d31de1673e3dc4af28092",
+      "lines": 179
+    },
+    "web": {
+      "file": "README.md",
+      "size": 7928,
+      "sha256": "1f3666908aba8cc46ddedda97f19dcb72d03d4eb4c727e3259be760bc209d98f",
+      "url": "https://github.com/plasticbugs/parrot-plugin-ti99/blob/v0.2.0/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 612,
+      "sha256": "a8e935a8716c5d2538dd3b4850846e638d6f8f78213c7f3b4cd4dcd5f46bddf4"
+    },
+    {
+      "file": "screenshot-2.png",
+      "size": 821,
+      "sha256": "d0acd8bf41ca5d48039be4a8baa5972b0715b265c60e75baa0928321c3f9581b"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.2.0",
+      "url": "https://github.com/plasticbugs/parrot-plugin-ti99/releases/tag/v0.2.0",
+      "published": "2026-12-13",
+      "version": "0.2.0",
+      "notes": "The first release. TI-99/4A runs TI BASIC, cartridges and disks from the SD card.\n\n- It needs the TI's ROMs as `/BIOS/ti99_4a.zip` (MAME's set). The menu asks for it if it's missing. No ROMs, cartridges or disks come with it.\n- Cartridges open as .rpk, .ctg (ti99sim's) and .bin sets. Put them in `/TI99`.\n- Disks: DSK1 to DSK3 with .dsk files, and TI's disk controller ROM from `/BIOS` (ti99sim's `ti-disk.ctg` or MAME's `ti99_fdc.zip`). What the TI writes to a disk is saved in its file on the card.\n- Press A on a disk and it starts, with the cartridge it needs and the keys typed for you.\n- A USB keyboard is the TI's keyboard. The controllers and USB pads are the joysticks.\n- There's no speech, cassette, SAMS memory or p-code card yet.\n\nSource: https://github.com/plasticbugs/parrot-plugin-ti99/tree/v0.2.0"
+    }
+  ],
+  "added": "2026-12-13",
+  "updated": "2026-12-13",
+  "submission": null,
+  "credits": "The TMS9900 and TMS9901 come from DS99/4a by Dave Bernazzani (wavemotion-dave). Thanks profusely, Dave. Free for non-commercial use:; Parts of its CPU core come from Classic99 by Mike Brent, used with his permission; They came here through pico-994A, Frank Hoedemakers' port to the Raspberry Pi Pico\u2026"
+}

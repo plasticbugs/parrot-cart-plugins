@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.padtest",
   "name": "Pad Test",
-  "version": "0.1.10",
+  "version": "0.1.14",
   "by": "Parrot Cart",
   "description": "Tester for USB gamepads",
   "repo": "plasticbugs/parrot-plugin-padtest",
@@ -25,45 +25,45 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-padtest/blob/v0.1.10/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-padtest/blob/v0.1.14/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-padtest/tree/v0.1.10",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-padtest/blob/v0.1.10/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-padtest/tree/v0.1.14",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-padtest/blob/v0.1.14/README.md",
   "release": {
-    "tag": "v0.1.10",
-    "url": "https://github.com/plasticbugs/parrot-plugin-padtest/releases/tag/v0.1.10",
-    "published": "2026-12-02"
+    "tag": "v0.1.14",
+    "url": "https://github.com/plasticbugs/parrot-plugin-padtest/releases/tag/v0.1.14",
+    "published": "2026-12-13"
   },
   "download": {
     "name": "PADTEST.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-padtest/releases/download/v0.1.10/PADTEST.CVP",
-    "size": 121422,
-    "sha256": "b9c99523431408480f32c7b3008ddd3ae8b723e595224153ac3252ba11cd7ca8"
+    "url": "https://github.com/plasticbugs/parrot-plugin-padtest/releases/download/v0.1.14/PADTEST.CVP",
+    "size": 133881,
+    "sha256": "37e6e9054392ced0c80c1004f243686866b00171ca6c5d8e57bdb7602cea2b7d"
   },
   "image": {
-    "size": 117248,
-    "sha256": "ddc73b31ab98d84b7716191a0612a2ac5ec0b573e9a5502ccd49974653f3e06d",
+    "size": 128000,
+    "sha256": "951b6bf4afd0e8d2823a0050a6eff183b1a941e945d4f6e868cf3481488c4eba",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3662,
-      "sha256": "0626930a4d538c33453f5cf47885b1e995a2f9e48418272e054f81925c4e03df",
-      "lines": 154
+      "size": 5369,
+      "sha256": "ebd6ca69cc8c6a3161f6f1a5ebd85e0da568850226775d49f603124d20646a6a",
+      "lines": 217
     },
     "web": {
       "file": "README.md",
-      "size": 4286,
-      "sha256": "123bd6ddfb4b202cde5b7c1429f2b1774f30c17e6cb8a65eb6f9a3e80fb96715",
-      "url": "https://github.com/plasticbugs/parrot-plugin-padtest/blob/v0.1.10/README.md"
+      "size": 5876,
+      "sha256": "0e67172e755ad8ac1eeba10195b03c90c96084a038231f8283b63658f0456608",
+      "url": "https://github.com/plasticbugs/parrot-plugin-padtest/blob/v0.1.14/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1284,
-      "sha256": "4cc68e017bd5545dcb2cf80e96474a75b5252649ab93d5f4cfee31b6c10f1705"
+      "size": 1251,
+      "sha256": "f5f176ba0dfc2d565bc52b24f722d9ccaeb6c4bd7a293af202a10b5e53e9c22b"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.14",
+      "url": "https://github.com/plasticbugs/parrot-plugin-padtest/releases/tag/v0.1.14",
+      "published": "2026-12-13",
+      "version": "0.1.14",
+      "notes": "Changes since 0.1.10:\n\n- The Switch 2 Pro Controller works, plugged in with a cable. Pad Test shows it as SW2, with the step its setup is on, its reports and the replies to the setup. On it, the BTN line also shows C, GL and GR.\n- A Switch Pro or Switch 2 Pro Controller's lights show its slot: one light for pad 1, two for pad 2.\n- A pad that the cart's firmware knows from its pad table (firmware 1.17 and later) shows T: and the table's name for it. With no second pad, pad 2's line shows the pad table's revision, or NO PAD TABLE on older firmware.\n- When the cart's light is turned off in the menu (firmware 1.18), it stays off while Pad Test runs.\n\nSource: https://github.com/plasticbugs/parrot-plugin-padtest/tree/v0.1.14"
+    },
     {
       "tag": "v0.1.10",
       "url": "https://github.com/plasticbugs/parrot-plugin-padtest/releases/tag/v0.1.10",
@@ -102,7 +109,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-13",
   "submission": null,
   "credits": "TinyUSB by Ha Thach, under the MIT license. The source is at https://github.com/hathach/tinyusb; The Xbox pad code is based on OGX-Mini's, under the MIT license: Copyright (c) 2024 wiredOpposite, (c) 2024 OpenStickCommunity, (c) 2021 Jason Skuby, (c) 2020 Ryan Wendland. The source is at https://git\u2026"
 }

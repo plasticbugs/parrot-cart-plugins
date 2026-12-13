@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.mspacman",
   "name": "Ms. Pac-Man",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "by": "Parrot Cart",
   "description": "Emulator for the 1981 maze arcade sequel",
   "repo": "plasticbugs/parrot-plugin-mspacman",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mspacman/blob/v0.1.8/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-mspacman/blob/v0.1.9/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-mspacman/tree/v0.1.8",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mspacman/blob/v0.1.8/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-mspacman/tree/v0.1.9",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mspacman/blob/v0.1.9/README.md",
   "release": {
-    "tag": "v0.1.8",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mspacman/releases/tag/v0.1.8",
-    "published": "2026-12-02"
+    "tag": "v0.1.9",
+    "url": "https://github.com/plasticbugs/parrot-plugin-mspacman/releases/tag/v0.1.9",
+    "published": "2026-12-13"
   },
   "download": {
     "name": "MSPACMAN.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mspacman/releases/download/v0.1.8/MSPACMAN.CVP",
-    "size": 250770,
-    "sha256": "8d7f355dfc72de3e63ab846a313362d3d6ac789019f873028f9bab006e419d10"
+    "url": "https://github.com/plasticbugs/parrot-plugin-mspacman/releases/download/v0.1.9/MSPACMAN.CVP",
+    "size": 258962,
+    "sha256": "d47339a5089dca0437c78482e43f16ba5729ec5f5b5195d1c4e1cbe0efdca9b7"
   },
   "image": {
-    "size": 246016,
-    "sha256": "2908136853bfb2f6fb96644a880ec7cabe4b1b36957228518a4c54ce07966397",
+    "size": 254208,
+    "sha256": "2a4753619784fbe278734ce2010435df5473660acb37ef10b5348487ec3536c4",
     "kind": "sram"
   },
   "readme": {
@@ -56,14 +56,14 @@
       "file": "README.md",
       "size": 5160,
       "sha256": "2c84ef308cb6a4519d037b16d0dcad35b96662ed927a9b08e2db4a2d74df04e7",
-      "url": "https://github.com/plasticbugs/parrot-plugin-mspacman/blob/v0.1.8/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-mspacman/blob/v0.1.9/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1303,
-      "sha256": "7afcd5e5058dcf03d5e94020c3ac51abd21ae112cff4e69fd68cb00b8c2e01b8"
+      "size": 1266,
+      "sha256": "43246ee8fa2d54526dc5647924d002cfc956880a1628b5e29056336fe4c153f5"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.9",
+      "url": "https://github.com/plasticbugs/parrot-plugin-mspacman/releases/tag/v0.1.9",
+      "published": "2026-12-13",
+      "version": "0.1.9",
+      "notes": "Changes since 0.1.8:\n\n- The Switch 2 Pro Controller works, plugged in with a cable.\n- New USB pads work as soon as the cart's firmware knows them (firmware 1.17 and later), without a new version of this plugin.\n- When the cart's light is turned off in the menu (firmware 1.18), it stays off while you play.\n- ROM sets stored on the card in more than 1,024 pieces open now.\n\nSource: https://github.com/plasticbugs/parrot-plugin-mspacman/tree/v0.1.9"
+    },
     {
       "tag": "v0.1.8",
       "url": "https://github.com/plasticbugs/parrot-plugin-mspacman/releases/tag/v0.1.8",
@@ -123,7 +130,7 @@
     }
   ],
   "added": "2026-11-22",
-  "updated": "2026-12-02",
+  "updated": "2026-12-13",
   "submission": null,
   "credits": "The arcade emulation is a port of MAME 0.288's code, under the BSD-3-Clause license. Its authors are:; Nicola Salmoria and Stephane Humbert, for the Pac-Man and Ms. Pac-Man driver.; Nicola Salmoria and Aaron Giles, for the Namco sound chip.; Aaron Giles, for MAME's scheduler and the watchdog.; Juer\u2026"
 }

@@ -9,10 +9,11 @@ SETUP
 
 Copy SMS.CVP into the /PLUGINS
 folder on the card. Put your
-.sms, .gg and .sg files in
-/SMS, or anywhere else on the
-card. Pick one in the menu to
-play it.
+.sms and .sg files in /SMS and
+your .gg files in /Game Gear,
+or anywhere else on the card.
+Pick one in the menu to play
+it.
 
 USB pads need a powered hub on
 the cart's USB port, because
@@ -40,6 +41,10 @@ controller:
 - Hold keypad 7 for a second
   to save a state, or 9 to
   load it.
+- The controller in port 2 has
+  the joystick, the fire
+  buttons and #. The other
+  keys are on port 1.
 - Press RESET on the console
   to go back to the menu, or
   hold both fire buttons and *
@@ -61,10 +66,25 @@ On a USB pad:
 - Hold ZL for a second to save
   a state, or ZR to load it.
 
-The first pad plays along with
-the console's controller as
-player 1. A second pad is
-player 2.
+TWO PLAYERS
+
+- Player 1 has the
+  ColecoVision controller in
+  port 1, or the first USB
+  pad.
+- Player 2 has the controller
+  in port 2, or the second USB
+  pad. Any mix works.
+- To make a USB pad player 2,
+  hold Select (minus) on it
+  and press R. To make it
+  player 1, hold Select and
+  press L. The other pad
+  becomes the other player.
+  With only one pad, this lets
+  one person use the pad and
+  the other a ColecoVision
+  controller.
 
 SAVES
 

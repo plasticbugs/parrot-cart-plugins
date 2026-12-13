@@ -69,16 +69,52 @@ WHAT THE SCREEN SHOWS
   or press 1 or 2, to try
   again.
 - P1 is pad 1. It says SWITCH,
-  HID, X360 (an Xbox 360 pad,
-  or a Logitech pad in X
-  mode), X360W (a pad on the
-  Xbox 360 wireless receiver),
-  XONE (Xbox One or Series) or
-  XBOX (the original Xbox). It
-  turns green once a report
-  from the pad has been read.
-  A Switch pad says READY once
-  it's set up.
+  SW2 (the Switch 2 Pro
+  Controller), HID, X360 (an
+  Xbox 360 pad, or a Logitech
+  pad in X mode), X360W (a pad
+  on the Xbox 360 wireless
+  receiver), XONE (Xbox One or
+  Series) or XBOX (the
+  original Xbox). It turns
+  green once a report from the
+  pad has been read. A Switch
+  pad says READY once it's set
+  up. Its lights show its
+  slot: one light for pad 1,
+  two for pad 2.
+- A Switch 2 Pro Controller
+  shows the step its setup is
+  on. T counts the tries since
+  it last worked, and R the
+  times it started over. Its
+  next lines count its reports
+  (09) and the replies to the
+  setup (RE), and show the
+  player light (L). If a reply
+  never came, NR counts those
+  and names the step. After 3
+  tries in a row with no
+  reports, it says GAVE UP.
+  Unplug it and plug it in
+  again to try once more.
+- A pad that the cart's
+  firmware knows from its pad
+  table shows T: and the
+  table's name for it, such as
+  T:SWITCH 2 PRO. That means
+  the firmware's list read it,
+  not a driver built into Pad
+  Test. It shows the step its
+  setup is on (S1, S2 and so
+  on), then RUN, or X if it
+  gave up. Its next lines show
+  the table's revision (T),
+  the reports read (OK) and
+  the setup's replies (RE),
+  then the setup's steps the
+  same way as a Switch 2 Pro
+  Controller.
 - Some pads send nothing until
   you press something. Until
   then the pad reads as at
@@ -88,7 +124,10 @@ WHAT THE SCREEN SHOWS
 - Next is the pad's last
   report, in hex.
 - BTN shows the buttons you're
-  pressing, or the sticks.
+  pressing, or the sticks. On
+  a Switch 2 Pro Controller it
+  also shows C, GL and GR.
+  Games don't use those three.
 - The next seven lines follow
   the USB transfers that bring
   pad 1's reports, to show
@@ -109,6 +148,12 @@ WHAT THE SCREEN SHOWS
   side, so the new way takes
   effect.
 - P2 is pad 2, in one line.
+  With no second pad, it shows
+  the pad table the firmware
+  passed on, as PAD TABLE and
+  its revision. Firmware older
+  than 1.17 has none, and then
+  it says NO PAD TABLE.
 - The last four lines are a
   log of what happened, with
   times.
@@ -118,6 +163,9 @@ PADS IT READS
 - The Nintendo Switch Pro
   Controller, and 8BitDo pads
   in Switch mode.
+- The Nintendo Switch 2 Pro
+  Controller, with a USB
+  cable.
 - Plain HID pads, such as
   8BitDo pads in D-input mode,
   the DualShock 4, and
@@ -133,6 +181,10 @@ PADS IT READS
   adapter.
 - Logitech F310, F510 and F710
   pads in X mode.
+- Any pad in the firmware's
+  pad table, from firmware
+  1.17 on. The table is read
+  first.
 
 CREDITS
 
@@ -150,5 +202,16 @@ CREDITS
   Wendland. The source is at
   https://github.com/wiredoppo
   site/OGX-Mini
+- The Switch 2 Pro
+  Controller's setup commands
+  and report layout come from
+  SDL's Switch 2 driver, under
+  the zlib license: Copyright
+  (C) 1997-2026 Sam Lantinga,
+  with code and logic by Valve
+  Corporation. The source is
+  at
+  https://github.com/libsdl-or
+  g/SDL
 - The plugin itself is by
   Parrot Cart.

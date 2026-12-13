@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.dkongjr",
   "name": "Donkey Kong Jr.",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 vine-climbing arcade sequel",
   "repo": "plasticbugs/parrot-plugin-dkongjr",
@@ -26,24 +26,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/blob/v0.1.8/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/blob/v0.1.9/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/tree/v0.1.8",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/blob/v0.1.8/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/tree/v0.1.9",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/blob/v0.1.9/README.md",
   "release": {
-    "tag": "v0.1.8",
-    "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/releases/tag/v0.1.8",
-    "published": "2026-12-02"
+    "tag": "v0.1.9",
+    "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/releases/tag/v0.1.9",
+    "published": "2026-12-13"
   },
   "download": {
     "name": "DKONGJR.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/releases/download/v0.1.8/DKONGJR.CVP",
-    "size": 153234,
-    "sha256": "df99b745d0db7ee2638ed1165115fb5d0dfc9f683534898d818ba2e4cb8846aa"
+    "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/releases/download/v0.1.9/DKONGJR.CVP",
+    "size": 161682,
+    "sha256": "d7d73713a551099a2f7bb952e6e1c34ab93cfa9c54f561d056ef619cc4e528ed"
   },
   "image": {
-    "size": 147712,
-    "sha256": "5a22b8371a54b487f1ad0faf295d9a4ffd143f594b872196b687d08a11792e49",
+    "size": 156160,
+    "sha256": "f5305d64d610b6fd1ae7d4ab48a9d31b5ce2f2dd749a9396b2e16077245168e1",
     "kind": "sram"
   },
   "readme": {
@@ -57,14 +57,14 @@
       "file": "README.md",
       "size": 4847,
       "sha256": "7b31a99a28a02b1ca44c7e7dae17ada11ccd09a22f026f259046349ce2990d10",
-      "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/blob/v0.1.8/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/blob/v0.1.9/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1311,
-      "sha256": "0c82b95d7f8b6a1e47ffe356e3c8256a36c0a81894fd404d589fed4fffe12c2f"
+      "size": 1302,
+      "sha256": "36f60774791210a881374175d14226ad7b7f4bb1129c33d7506a03ca523fc176"
     },
     {
       "file": "screenshot-2.png",
@@ -73,6 +73,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.9",
+      "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/releases/tag/v0.1.9",
+      "published": "2026-12-13",
+      "version": "0.1.9",
+      "notes": "Changes since 0.1.8:\n\n- The Switch 2 Pro Controller works, plugged in with a cable.\n- New USB pads work as soon as the cart's firmware knows them (firmware 1.17 and later), without a new version of this plugin.\n- When the cart's light is turned off in the menu (firmware 1.18), it stays off while you play.\n- ROM sets stored on the card in more than 1,024 pieces open now.\n\nSource: https://github.com/plasticbugs/parrot-plugin-dkongjr/tree/v0.1.9"
+    },
     {
       "tag": "v0.1.8",
       "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/releases/tag/v0.1.8",
@@ -110,7 +117,7 @@
     }
   ],
   "added": "2026-11-23",
-  "updated": "2026-12-02",
+  "updated": "2026-12-13",
   "submission": null,
   "credits": "The board, its sound circuits, the 8035 and the Z80 follow MAME 0.288: dkong.cpp, dkonga.cpp and dkongv.cpp by Couriersud, the discrete sound modules by K. Wilkins, Couriersud, Derrick Renaud and Frank Palazzolo, mcs48.cpp by Dan Boris, Mirko Buffoni, Aaron Giles and Couriersud, and z80.cpp by Juer\u2026"
 }

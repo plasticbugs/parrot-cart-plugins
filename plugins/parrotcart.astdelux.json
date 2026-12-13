@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.astdelux",
   "name": "Asteroids Deluxe",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "by": "Parrot Cart",
   "description": "Emulator for the 1980 vector-based asteroid arcade game",
   "repo": "plasticbugs/parrot-plugin-astdelux",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/blob/v0.1.6/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/blob/v0.1.7/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-astdelux/tree/v0.1.6",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-astdelux/blob/v0.1.6/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-astdelux/tree/v0.1.7",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-astdelux/blob/v0.1.7/README.md",
   "release": {
-    "tag": "v0.1.6",
-    "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/releases/tag/v0.1.6",
-    "published": "2026-12-02"
+    "tag": "v0.1.7",
+    "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/releases/tag/v0.1.7",
+    "published": "2026-12-13"
   },
   "download": {
     "name": "ASTDELUX.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/releases/download/v0.1.6/ASTDELUX.CVP",
-    "size": 273306,
-    "sha256": "b3eaceaeec429e825b9acaf6512d5458a48f1bda618e739bcdabec3ddf8b3228"
+    "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/releases/download/v0.1.7/ASTDELUX.CVP",
+    "size": 261786,
+    "sha256": "e1d57f12212a2b7c5e6d946b087ea6a6d3faea71bce85be2c7bd7d5d797dbbf7"
   },
   "image": {
-    "size": 269056,
-    "sha256": "52cad0d6a58d8a6175a491e68f9da95268e74a6f47d960cf6d6130968b990442",
+    "size": 257536,
+    "sha256": "8f69354dc61c54fdc0aa6571327b6fbd187ea5c3b884e9762e1e3994aa4c2434",
     "kind": "sram"
   },
   "readme": {
@@ -56,7 +56,7 @@
       "file": "README.md",
       "size": 6403,
       "sha256": "5c9e94c4f9280fb6e101d208705d0b1ae2f617509d7d1927af8d38fe51d59996",
-      "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/blob/v0.1.6/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/blob/v0.1.7/README.md"
     }
   },
   "screenshots": [
@@ -67,6 +67,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.7",
+      "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/releases/tag/v0.1.7",
+      "published": "2026-12-13",
+      "version": "0.1.7",
+      "notes": "Changes since 0.1.6:\n\n- The Switch 2 Pro Controller works, plugged in with a cable.\n- New USB pads work as soon as the cart's firmware knows them (firmware 1.17 and later), without a new version of this plugin.\n- When the cart's light is turned off in the menu (firmware 1.18), it stays off while you play.\n- ROM sets stored on the card in more than 1,024 pieces open now.\n\nSource: https://github.com/plasticbugs/parrot-plugin-astdelux/tree/v0.1.7"
+    },
     {
       "tag": "v0.1.6",
       "url": "https://github.com/plasticbugs/parrot-plugin-astdelux/releases/tag/v0.1.6",
@@ -97,7 +104,7 @@
     }
   ],
   "added": "2026-11-29",
-  "updated": "2026-12-02",
+  "updated": "2026-12-13",
   "submission": null,
   "credits": "Asteroids Deluxe's machine, from MAME 0.288's asteroid.cpp (Brad Oliver, Bernd Wiebelt, Allard van der Bas), its sound from asteroida.cpp (K.Wilkins) and its EAROM from er2055.cpp (Aaron Giles), BSD 3-Clause:; The 6502 (Olivier Galibert), POKEY (Brad Oliver, Eric Smith, Juergen Buchmueller), vector\u2026"
 }

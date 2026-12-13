@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.popeye",
   "name": "Popeye",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 heart-catching arcade game",
   "repo": "plasticbugs/parrot-plugin-popeye",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-popeye/blob/v0.1.6/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-popeye/blob/v0.1.7/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-popeye/tree/v0.1.6",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-popeye/blob/v0.1.6/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-popeye/tree/v0.1.7",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-popeye/blob/v0.1.7/README.md",
   "release": {
-    "tag": "v0.1.6",
-    "url": "https://github.com/plasticbugs/parrot-plugin-popeye/releases/tag/v0.1.6",
-    "published": "2026-12-02"
+    "tag": "v0.1.7",
+    "url": "https://github.com/plasticbugs/parrot-plugin-popeye/releases/tag/v0.1.7",
+    "published": "2026-12-13"
   },
   "download": {
     "name": "POPEYE.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-popeye/releases/download/v0.1.6/POPEYE.CVP",
-    "size": 246366,
-    "sha256": "a5113e5623f1762b6212e68b52a7d547676d96abd1ae4109777be86b1d91d56d"
+    "url": "https://github.com/plasticbugs/parrot-plugin-popeye/releases/download/v0.1.7/POPEYE.CVP",
+    "size": 254558,
+    "sha256": "0bb80dc9f07f0f948d35f1d2ebd3945c3ffee6aea5971c2c8a6ae173b7dd1bb4"
   },
   "image": {
-    "size": 241152,
-    "sha256": "c1bedcd6c8c0248f7eda6b132982e889ad03d2b47205cfc6e27c5bca67d64f1e",
+    "size": 249344,
+    "sha256": "5b630726019153b5c084effabe010a63e7581b5356ea05630fe5742da2dfd8e7",
     "kind": "sram"
   },
   "readme": {
@@ -56,7 +56,7 @@
       "file": "README.md",
       "size": 4670,
       "sha256": "1d25c59e4195ab550259b77c2b2ca5ccafcda982325927853c501f0742b5e626",
-      "url": "https://github.com/plasticbugs/parrot-plugin-popeye/blob/v0.1.6/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-popeye/blob/v0.1.7/README.md"
     }
   },
   "screenshots": [
@@ -67,6 +67,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.7",
+      "url": "https://github.com/plasticbugs/parrot-plugin-popeye/releases/tag/v0.1.7",
+      "published": "2026-12-13",
+      "version": "0.1.7",
+      "notes": "Changes since 0.1.6:\n\n- The Switch 2 Pro Controller works, plugged in with a cable.\n- New USB pads work as soon as the cart's firmware knows them (firmware 1.17 and later), without a new version of this plugin.\n- When the cart's light is turned off in the menu (firmware 1.18), it stays off while you play.\n- ROM sets stored on the card in more than 1,024 pieces open now.\n\nSource: https://github.com/plasticbugs/parrot-plugin-popeye/tree/v0.1.7"
+    },
     {
       "tag": "v0.1.6",
       "url": "https://github.com/plasticbugs/parrot-plugin-popeye/releases/tag/v0.1.6",
@@ -97,7 +104,7 @@
     }
   ],
   "added": "2026-11-29",
-  "updated": "2026-12-02",
+  "updated": "2026-12-13",
   "submission": null,
   "credits": "MAME 0.288's Popeye driver (popeye.cpp, nlpopeye.cpp), by smf, Nicola Salmoria and Couriersud, BSD 3-Clause:; MAME 0.288's Z80 (Juergen Buchmueller, Andrei I. Holub), scheduler (Aaron Giles) and AY-3-8910 (Couriersud), in C in the plugin kit's lib/, BSD 3-Clause:; Parrot Cart plugin template and SD\u2026"
 }

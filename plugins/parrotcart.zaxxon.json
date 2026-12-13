@@ -1,0 +1,88 @@
+{
+  "schema": 2,
+  "id": "parrotcart.zaxxon",
+  "name": "Zaxxon",
+  "version": "0.1.1",
+  "by": "Parrot Cart",
+  "description": "Emulator for the 1982 isometric space shooter arcade game",
+  "repo": "plasticbugs/parrot-plugin-zaxxon",
+  "repo_id": 1494819056,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "",
+  "opens": [],
+  "uses": [
+    "usb-host",
+    "psram"
+  ],
+  "tags": [
+    "arcade"
+  ],
+  "works_with": [
+    "gamepad"
+  ],
+  "icon": "183c661818007e3c",
+  "file_icon": "0000000000000000",
+  "license": {
+    "spdx": "BSD-3-Clause",
+    "name": "BSD 3-Clause \"New\" or \"Revised\" License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/blob/v0.1.1/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/tree/v0.1.1",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/blob/v0.1.1/README.md",
+  "release": {
+    "tag": "v0.1.1",
+    "url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/releases/tag/v0.1.1",
+    "published": "2026-12-13"
+  },
+  "download": {
+    "name": "ZAXXON.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/releases/download/v0.1.1/ZAXXON.CVP",
+    "size": 233985,
+    "sha256": "9ec3f7b3a8ebf457196ed83c3ae93a6ef78f068255480df844e1131aded08449"
+  },
+  "image": {
+    "size": 232192,
+    "sha256": "120f9159834656b4a08c6c3c7d909233bcac98c9d0e20ef57541c661ecbc726c",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 1281,
+      "sha256": "d5497a144032a729a1b70be44e3e52e5ad5ddcc2bf2bbda56049fe93a72f2fd2",
+      "lines": 62
+    },
+    "web": {
+      "file": "README.md",
+      "size": 4347,
+      "sha256": "8842086051e7dfdb926b267a7999ea4846e181eb4baef9a680a286b19cbb6f60",
+      "url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/blob/v0.1.1/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 1606,
+      "sha256": "df89ebd7fa9d27a2bc745fea119c98a1032bdcdb6f315001aaf38b9095455b1f"
+    },
+    {
+      "file": "screenshot-2.png",
+      "size": 1316,
+      "sha256": "50bec24478c26174a59800978d9ef9bb64a2fdc44934989c9bb363de4fa1b00c"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/releases/tag/v0.1.1",
+      "published": "2026-12-13",
+      "version": "0.1.1",
+      "notes": "The first release. Zaxxon runs the 1982 arcade game from your own MAME set, `zaxxon.zip`.\n\n- The menu asks for `zaxxon.zip` the first time. You can also put it in `/ARCADE` on the SD card yourself.\n- The picture is at 3/4 size and scrolls smoothly.\n- The sounds are made by the plugin on the console's sound chip. They aren't recordings of the arcade machine.\n- Press 3 on the keypad, or Home on a USB pad, for the game's DIP switches. They're saved on the card.\n- Play with the ColecoVision controller or a USB pad. The Switch 2 Pro Controller works, plugged in with a cable, and new USB pads work as soon as the cart's firmware knows them (firmware 1.17 and later).\n\nSource: https://github.com/plasticbugs/parrot-plugin-zaxxon/tree/v0.1.1"
+    }
+  ],
+  "added": "2026-12-13",
+  "updated": "2026-12-13",
+  "submission": null,
+  "credits": "How the board works, its video and what sets off its sounds: MAME 0.288's Zaxxon driver, by Nicola Salmoria and Stephane Humbert, BSD 3-Clause. The notes on its sound board are by Frank Palazzolo.; The Z80: MAME 0.288's, by Juergen Buchmueller and Andrei I. Holub, BSD 3-Clause, from the starter kit\u2026"
+}

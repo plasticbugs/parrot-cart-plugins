@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.psgsynth",
   "name": "PSG Synth",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "by": "Parrot Cart",
   "description": "Synth for USB MIDI keyboards",
   "repo": "plasticbugs/parrot-plugin-psgsynth",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/blob/v1.0.5/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/blob/v1.0.6/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/tree/v1.0.5",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/blob/v1.0.5/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/tree/v1.0.6",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/blob/v1.0.6/README.md",
   "release": {
-    "tag": "v1.0.5",
-    "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/releases/tag/v1.0.5",
-    "published": "2026-12-02"
+    "tag": "v1.0.6",
+    "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/releases/tag/v1.0.6",
+    "published": "2026-12-13"
   },
   "download": {
     "name": "PSGSYNTH.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/releases/download/v1.0.5/PSGSYNTH.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/releases/download/v1.0.6/PSGSYNTH.CVP",
     "size": 113036,
-    "sha256": "6c3d644e3239550f00bf84227ca33d7768efcf9eba4ebff41d1a2e474cdf5045"
+    "sha256": "8033cfb68d4b095cb71bd7c1994e898112adc544608418d1758cb1df6a03b455"
   },
   "image": {
     "size": 110336,
-    "sha256": "82b83368f637554f67bccee9d8b8394c596f4e73de3da9e2251f75b64fe22fd7",
+    "sha256": "1367891a013cd33fad67ce51f9a6ec7541948cef68c093f818924c58cac0ee46",
     "kind": "sram"
   },
   "readme": {
@@ -56,7 +56,7 @@
       "file": "README.md",
       "size": 2883,
       "sha256": "5beb122454d0ca86dd0f3da93e2b155bce9207f651284eb465bcb4c379b15daa",
-      "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/blob/v1.0.5/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/blob/v1.0.6/README.md"
     }
   },
   "screenshots": [
@@ -77,6 +77,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v1.0.6",
+      "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/releases/tag/v1.0.6",
+      "published": "2026-12-13",
+      "version": "1.0.6",
+      "notes": "Changes since 1.0.5:\n\n- When the cart's light is turned off in the menu (firmware 1.18), it stays off while you play.\n\nSource: https://github.com/plasticbugs/parrot-plugin-psgsynth/tree/v1.0.6"
+    },
     {
       "tag": "v1.0.5",
       "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/releases/tag/v1.0.5",
@@ -107,7 +114,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-13",
   "submission": null,
   "credits": "TinyUSB by Ha Thach, under the MIT license. The source is at https://github.com/hathach/tinyusb; The plugin itself is by Parrot Cart."
 }

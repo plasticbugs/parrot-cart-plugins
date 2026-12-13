@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.mario",
   "name": "Mario Bros.",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "by": "Parrot Cart",
   "description": "Emulator for the 1983 two-player platform arcade game",
   "repo": "plasticbugs/parrot-plugin-mario",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mario/blob/v0.1.5/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-mario/blob/v0.1.6/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-mario/tree/v0.1.5",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mario/blob/v0.1.5/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-mario/tree/v0.1.6",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mario/blob/v0.1.6/README.md",
   "release": {
-    "tag": "v0.1.5",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mario/releases/tag/v0.1.5",
-    "published": "2026-12-02"
+    "tag": "v0.1.6",
+    "url": "https://github.com/plasticbugs/parrot-plugin-mario/releases/tag/v0.1.6",
+    "published": "2026-12-13"
   },
   "download": {
     "name": "MARIO.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mario/releases/download/v0.1.5/MARIO.CVP",
-    "size": 272524,
-    "sha256": "000c79a74d9844d7caecef99534e8805fc7b6bdd4d09a0f5fd9e9bdd09f2eb36"
+    "url": "https://github.com/plasticbugs/parrot-plugin-mario/releases/download/v0.1.6/MARIO.CVP",
+    "size": 280460,
+    "sha256": "8b8966978aa09d61681d3769f2a3000cfd420b2559d2b51b45a0da5038acf3e8"
   },
   "image": {
-    "size": 267776,
-    "sha256": "939dd2925b80cf7d1db50e297f8ce8ad84e5f28f58e96c4eed13e930c3849b05",
+    "size": 275712,
+    "sha256": "0fe1528ee20144ecbf24f89fe98f95c7135cabc85a05d6559d2e423e213459fc",
     "kind": "sram"
   },
   "readme": {
@@ -56,7 +56,7 @@
       "file": "README.md",
       "size": 4132,
       "sha256": "7e37c9b5caa125baa2a6715b7d2bc112da9f8b7ccb227f52cbc22143a5d7f329",
-      "url": "https://github.com/plasticbugs/parrot-plugin-mario/blob/v0.1.5/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-mario/blob/v0.1.6/README.md"
     }
   },
   "screenshots": [
@@ -67,6 +67,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.6",
+      "url": "https://github.com/plasticbugs/parrot-plugin-mario/releases/tag/v0.1.6",
+      "published": "2026-12-13",
+      "version": "0.1.6",
+      "notes": "Changes since 0.1.5:\n\n- The Switch 2 Pro Controller works, plugged in with a cable.\n- New USB pads work as soon as the cart's firmware knows them (firmware 1.17 and later), without a new version of this plugin.\n- When the cart's light is turned off in the menu (firmware 1.18), it stays off while you play.\n- ROM sets stored on the card in more than 1,024 pieces open now.\n\nSource: https://github.com/plasticbugs/parrot-plugin-mario/tree/v0.1.6"
+    },
     {
       "tag": "v0.1.5",
       "url": "https://github.com/plasticbugs/parrot-plugin-mario/releases/tag/v0.1.5",
@@ -97,7 +104,7 @@
     }
   ],
   "added": "2026-11-29",
-  "updated": "2026-12-02",
+  "updated": "2026-12-13",
   "submission": null,
   "credits": "MAME 0.288, BSD-3-Clause: the Mario Bros. driver by Mirko Buffoni and Couriersud, its sound netlist by Couriersud, the Z80 by Juergen Buchmueller and Andrei I. Holub, the MCS-48 by Dan Boris, Mirko Buffoni, Aaron Giles and Couriersud, the Z80 DMA by Couriersud, and the scheduler by Aaron Giles.; Pa\u2026"
 }

@@ -9,7 +9,7 @@
   "repo_id": 1463314970,
   "owner": "plasticbugs",
   "api": 1,
-  "home": "/Lua",
+  "home": "/LUA",
   "opens": [
     ".lua"
   ],
@@ -53,13 +53,13 @@
     "cart": {
       "file": "cart-readme.txt",
       "size": 2358,
-      "sha256": "975c0b83815384a3fb0a821528aab08a4a480af239570d9715e6fa5e3c447a76",
+      "sha256": "58f57750f4bab39aa35c3244bdeec2d2cde0b3607726d4182549a48f806a2c76",
       "lines": 117
     },
     "web": {
       "file": "README.md",
       "size": 3768,
-      "sha256": "1e42e279d0c035ecc27c666d775822d4fa0e010dc4c8bfd4d7d5197bfad629ca",
+      "sha256": "affec6afa685621c2a2fd71ac39efe2642d89352006101cab726b6eeded94db0",
       "url": "https://github.com/plasticbugs/parrot-plugin-lua/blob/v0.1.8/README.md"
     }
   },
@@ -120,5 +120,5 @@
   "added": "2026-11-18",
   "updated": "2026-12-01",
   "submission": null,
-  "credits": "Lua 5.4.8, by Roberto Ierusalimschy, Luiz Henrique de Figueiredo and Waldemar Celes at PUC-Rio, MIT:; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by Ha Thach and contributors, MIT:; OGX-Mini's Xbox pad drivers, by wiredOpposite, OpenStickCommunity, Jason Sku…"
+  "credits": "Lua 5.4.8, by Roberto Ierusalimschy, Luiz Henrique de Figueiredo and Waldemar Celes at PUC-Rio, MIT:; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by Ha Thach and contributors, MIT:; OGX-Mini's Xbox pad drivers, by wiredOpposite, OpenStickCommunity, Jason Sku\u2026"
 }

@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.esb",
   "name": "Empire Strikes Back",
-  "version": "0.1.13",
+  "version": "0.1.14",
   "by": "Parrot Cart",
   "description": "Emulator for the vector-based arcade sequel",
   "repo": "plasticbugs/parrot-plugin-esb",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-esb/blob/v0.1.13/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-esb/blob/v0.1.14/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-esb/tree/v0.1.13",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-esb/blob/v0.1.13/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-esb/tree/v0.1.14",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-esb/blob/v0.1.14/README.md",
   "release": {
-    "tag": "v0.1.13",
-    "url": "https://github.com/plasticbugs/parrot-plugin-esb/releases/tag/v0.1.13",
-    "published": "2026-12-02"
+    "tag": "v0.1.14",
+    "url": "https://github.com/plasticbugs/parrot-plugin-esb/releases/tag/v0.1.14",
+    "published": "2026-12-13"
   },
   "download": {
     "name": "ESB.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-esb/releases/download/v0.1.13/ESB.CVP",
-    "size": 197226,
-    "sha256": "1fcfe463b861664423065b7bdebdf6e501c1ee59abc467c6a7da83f013dd0123"
+    "url": "https://github.com/plasticbugs/parrot-plugin-esb/releases/download/v0.1.14/ESB.CVP",
+    "size": 202346,
+    "sha256": "bf707d5af1b71d27ccd43304f93a0e34b535e408c401bc8386c9ec0afa9fca34"
   },
   "image": {
-    "size": 193280,
-    "sha256": "b1f8bbc0d0d7f3de746ab864df501d9610e5bd41ab529ad3922981b20f700f4c",
+    "size": 198400,
+    "sha256": "5abe16870a1e21d29f2c9a2eac3ab5f4f51dd1e5725b3e0d01db688c78dc93f0",
     "kind": "sram"
   },
   "readme": {
@@ -56,14 +56,14 @@
       "file": "README.md",
       "size": 4191,
       "sha256": "fb99c0de96f15b30ff8ef55ca908522c4dfa500d73d8860cdaa2265099fd934a",
-      "url": "https://github.com/plasticbugs/parrot-plugin-esb/blob/v0.1.13/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-esb/blob/v0.1.14/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1297,
-      "sha256": "f2e8dc6a71a8d3e52155dea7149e130d075e2237982f9f313ac29d32da00e2f1"
+      "size": 1292,
+      "sha256": "108cb08406ee52cfbc4ff1004a9166d11089c7750df86dfeb834a5c186a64939"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.14",
+      "url": "https://github.com/plasticbugs/parrot-plugin-esb/releases/tag/v0.1.14",
+      "published": "2026-12-13",
+      "version": "0.1.14",
+      "notes": "Changes since 0.1.13:\n\n- The Switch 2 Pro Controller works, plugged in with a cable. It needs cart firmware 1.17 or later, which knows the pad.\n- New USB pads work as soon as the cart's firmware knows them (firmware 1.17 and later), without a new version of this plugin.\n- When the cart's light is turned off in the menu (firmware 1.18), it stays off while you play.\n- ROM sets stored on the card in more than 1,024 pieces open now.\n\nSource: https://github.com/plasticbugs/parrot-plugin-esb/tree/v0.1.14"
+    },
     {
       "tag": "v0.1.13",
       "url": "https://github.com/plasticbugs/parrot-plugin-esb/releases/tag/v0.1.13",
@@ -116,7 +123,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-13",
   "submission": null,
   "credits": "Parts of this plugin are ports of MAME's code, or were checked against it. That code is under the BSD-3-Clause license, and its authors are:; Steve Baines and Frank Palazzolo, for the Star Wars driver and the matrix processor.; Aaron Giles, for the slapstic chip.; Mathis Rosenhauer, for the vector\u2026"
 }

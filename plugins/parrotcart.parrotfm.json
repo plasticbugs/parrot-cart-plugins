@@ -1,0 +1,99 @@
+{
+  "schema": 2,
+  "id": "parrotcart.parrotfm",
+  "name": "Parrot FM",
+  "version": "0.2.1",
+  "by": "Parrot Cart",
+  "description": "FM synth, sampler and drum machine",
+  "repo": "plasticbugs/parrot-plugin-parrotfm",
+  "repo_id": 1485071310,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/PARROTFM",
+  "opens": [
+    ".syx",
+    ".pfm"
+  ],
+  "uses": [
+    "usb-host",
+    "usb-device",
+    "psram",
+    "standalone"
+  ],
+  "tags": [
+    "music"
+  ],
+  "works_with": [
+    "gamepad",
+    "midi-in"
+  ],
+  "icon": "103829694d45c702",
+  "file_icon": "0000000000000000",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-parrotfm/blob/v0.2.1/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-parrotfm/tree/v0.2.1",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-parrotfm/blob/v0.2.1/README.md",
+  "release": {
+    "tag": "v0.2.1",
+    "url": "https://github.com/plasticbugs/parrot-plugin-parrotfm/releases/tag/v0.2.1",
+    "published": "2026-12-13"
+  },
+  "download": {
+    "name": "PARROTFM.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-parrotfm/releases/download/v0.2.1/PARROTFM.CVP",
+    "size": 336334,
+    "sha256": "c2b2895d43286985ecb7758d1debc930e155c72417ed4c9ed8aaa1b2b0989c9a"
+  },
+  "image": {
+    "size": 331520,
+    "sha256": "d0beecf7e31789b0fb09dee92487bec2252f2493001c600c1849d278b8b8211d",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 4302,
+      "sha256": "d7c3c4c3205f344e3177dbd8e62daea72e7ab384f5fbe7c18ae6adb8f50f4156",
+      "lines": 194
+    },
+    "web": {
+      "file": "README.md",
+      "size": 4211,
+      "sha256": "438f08675bde79795b93f0ab140eecda54039ad5ec30fe7301e3532135366cde",
+      "url": "https://github.com/plasticbugs/parrot-plugin-parrotfm/blob/v0.2.1/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 2808,
+      "sha256": "6ac4027547e4a31215d950b8dde57afd31a51fc687c61c94896186339b5d4fd8"
+    },
+    {
+      "file": "screenshot-2.png",
+      "size": 1993,
+      "sha256": "09d9bed1ff3e09c66bab7b96abd073191e61952a51f668047d9930ac1fce4f58"
+    },
+    {
+      "file": "screenshot-3.png",
+      "size": 4109,
+      "sha256": "7104a43122064bff85635b8934b2ce2384be9e59f737f2993a0bfa0ae5bbc33e"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.2.1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-parrotfm/releases/tag/v0.2.1",
+      "published": "2026-12-13",
+      "version": "0.2.1",
+      "notes": "The first release. Parrot FM is a synth, sampler and drum machine for the ColecoVision.\n\n- 75 sounds: synths, samples, drums and 64 six-operator FM sounds. It also reads FM sound banks (.SYX) from `/PARROTFM` on the card.\n- Three songs to play along with and a groove to play over.\n- Record your own songs, with 16 patterns of eight tracks, edit them a step at a time, and save them on the card.\n- Play it from the controllers, a USB MIDI keyboard or a USB pad. Controller 2 plays drums and records.\n- Plugged straight into a computer, the cart is a MIDI device called Parrot Cart MIDI, and your music program can play it.\n- MANUAL.md has every control, a first jam and a first song to try.\n\nSource: https://github.com/plasticbugs/parrot-plugin-parrotfm/tree/v0.2.1"
+    }
+  ],
+  "added": "2026-12-13",
+  "updated": "2026-12-13",
+  "submission": null,
+  "credits": "Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; The FM sounds' scaling curves are from Music Synthesizer for Android, by Google, Apache 2.0:; TinyUSB, by Ha Thach and contributors, MIT:; Raspberry Pi Pico SDK, BSD 3-Clause: Source: https://github.com/plasticbugs/parrot-p\u2026"
+}

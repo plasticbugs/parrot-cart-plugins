@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.cloak",
   "name": "Cloak & Dagger",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "by": "Parrot Cart",
   "description": "Emulator for the 1983 twin-stick spy arcade game",
   "repo": "plasticbugs/parrot-plugin-cloak",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-cloak/blob/v0.1.10/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-cloak/blob/v0.1.11/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-cloak/tree/v0.1.10",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-cloak/blob/v0.1.10/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-cloak/tree/v0.1.11",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-cloak/blob/v0.1.11/README.md",
   "release": {
-    "tag": "v0.1.10",
-    "url": "https://github.com/plasticbugs/parrot-plugin-cloak/releases/tag/v0.1.10",
-    "published": "2026-12-02"
+    "tag": "v0.1.11",
+    "url": "https://github.com/plasticbugs/parrot-plugin-cloak/releases/tag/v0.1.11",
+    "published": "2026-12-13"
   },
   "download": {
     "name": "CLOAK.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-cloak/releases/download/v0.1.10/CLOAK.CVP",
-    "size": 286237,
-    "sha256": "435d0209701e771a670750e00c74c2691b0256b1b2de2fb8974d3e91d08a7f07"
+    "url": "https://github.com/plasticbugs/parrot-plugin-cloak/releases/download/v0.1.11/CLOAK.CVP",
+    "size": 275229,
+    "sha256": "270b0e727ae318b59e62070a89e904a6f59cd2c93f11f1b8e5cb9989b0e54112"
   },
   "image": {
-    "size": 281600,
-    "sha256": "bd8da1805330f3c641075185c77696190f59a9dda4943e1d418ec0764ac6fa85",
+    "size": 270592,
+    "sha256": "19e0322c63c614ef70a5852053406e2d8af034a7c17ccbc4e3266d9a424568f9",
     "kind": "xip"
   },
   "readme": {
@@ -56,14 +56,14 @@
       "file": "README.md",
       "size": 6061,
       "sha256": "a3d864d6930576404ce214d98f71ec3fa1f22978258b5bafeaa91cfb83793430",
-      "url": "https://github.com/plasticbugs/parrot-plugin-cloak/blob/v0.1.10/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-cloak/blob/v0.1.11/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1250,
-      "sha256": "03be787c5f105f7d38e113c69dc2a5b0d03e9f78799505264652e2a68e5b8b36"
+      "size": 1247,
+      "sha256": "58d6ba860a3e3495f583a17b0c4605c191f54a78c0a525cef466e380e51ca846"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.11",
+      "url": "https://github.com/plasticbugs/parrot-plugin-cloak/releases/tag/v0.1.11",
+      "published": "2026-12-13",
+      "version": "0.1.11",
+      "notes": "Changes since 0.1.10:\n\n- The Switch 2 Pro Controller works, plugged in with a cable.\n- New USB pads work as soon as the cart's firmware knows them (firmware 1.17 and later), without a new version of this plugin.\n- When the cart's light is turned off in the menu (firmware 1.18), it stays off while you play.\n- ROM sets stored on the card in more than 1,024 pieces open now.\n\nSource: https://github.com/plasticbugs/parrot-plugin-cloak/tree/v0.1.11"
+    },
     {
       "tag": "v0.1.10",
       "url": "https://github.com/plasticbugs/parrot-plugin-cloak/releases/tag/v0.1.10",
@@ -123,7 +130,7 @@
     }
   ],
   "added": "2026-11-22",
-  "updated": "2026-12-02",
+  "updated": "2026-12-13",
   "submission": null,
   "credits": "The arcade emulation is a port of MAME 0.288's code, under the BSD-3-Clause license. Its authors are:; Dan Boris and Mirko Buffoni, for the Cloak & Dagger driver.; Olivier Galibert, for the 6502 CPU.; Brad Oliver, Eric Smith and Juergen Buchmueller, for the POKEY sound chip.; Aaron Giles, for MAME'\u2026"
 }

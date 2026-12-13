@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.movies",
   "name": "Movies",
-  "version": "1.0.4",
+  "version": "1.1.7",
   "by": "Parrot Cart",
   "description": "Player for movies made with the [movie converter](converter/)",
   "repo": "plasticbugs/parrot-cart-plugins",
@@ -13,7 +13,8 @@
   "opens": [],
   "uses": [
     "usb-host",
-    "usb-device"
+    "usb-device",
+    "psram"
   ],
   "tags": [
     "video"
@@ -31,54 +32,54 @@
   "source_url": "https://plasticbugs.github.io/parrot-cart-plugins/plugins/parrotcart.movies/",
   "credits_url": "https://plasticbugs.github.io/parrot-cart-plugins/plugins/parrotcart.movies/",
   "release": {
-    "tag": "v1.0.4",
+    "tag": "v1.1.7",
     "url": "https://plasticbugs.github.io/parrot-cart-plugins/plugins/parrotcart.movies/",
     "published": "2026-11-15"
   },
   "download": {
     "name": "MOVIES.CVP",
-    "url": "https://plasticbugs.github.io/parrot-cart-plugins/plugins/parrotcart.movies/",
-    "size": 84428,
-    "sha256": "0fb3ccec742b57c9893ee5f6ff2c58e7b5c3ad5fe9452d10965a3109d06432b9"
+    "size": 128828,
+    "sha256": "d5593de93492c1a14be141ce08f12741aded7286873d52f3b6a1914ee2af7b38",
+    "url": "https://plasticbugs.github.io/parrot-cart-plugins/plugins/parrotcart.movies/"
   },
   "image": {
-    "size": 82688,
-    "sha256": "21327655db1a01b060101fc9dca6ec35239e01693595c78f537db93cad8044db",
+    "size": 125952,
+    "sha256": "387cbe1e9cba9a3626f1ff47697909b3a896b76191dca313796d6341f1e08e00",
     "kind": "xip"
   },
   "credits": "TinyUSB by Ha Thach",
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 1228,
-      "sha256": "46b023b6a84f092301bfd0939bed4e409e58b610e00c77d5f776b6c41cc709c1",
-      "lines": 58
+      "size": 2364,
+      "sha256": "34c9184a61a4bfd7fcac8263572343be9026becb86e78993784a647600b13ead",
+      "lines": 104
     },
     "web": {
       "file": "README.md",
-      "size": 1225,
-      "sha256": "fe0b279bcb5149220824a4dbf9cb5650648a8a924cb3bd1bebee9ede6f0fc4a4",
+      "size": 2311,
+      "sha256": "e032c9ea08b9665d38e08a2e2d44aaaaa461f028dea7824b65919f141f18e6c1",
       "url": "https://plasticbugs.github.io/parrot-cart-plugins/plugins/parrotcart.movies/"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1277,
-      "sha256": "b39ebd37b7b5609fe46cc77a79b7a3ac9a20d8b8416488dbffce4a0c21ba7c45"
+      "size": 1318,
+      "sha256": "1a1989c2850e25fefe5120631318492ea7e457b639e0377c503df26b7135ea9d"
     }
   ],
   "history": [
     {
-      "tag": "v1.0.4",
+      "tag": "v1.1.7",
       "url": "https://plasticbugs.github.io/parrot-cart-plugins/plugins/parrotcart.movies/",
       "published": "2026-11-15",
-      "version": "1.0.4",
-      "notes": "Movies 1.0.4 is built into the cart."
+      "version": "1.1.7",
+      "notes": "Movies 1.1.7 is built into the cart."
     }
   ],
-  "added": "2026-11-16",
-  "updated": "2026-11-22",
+  "added": "2026-12-13",
+  "updated": "2026-12-13",
   "submission": null,
   "example": true,
   "built_in": true
