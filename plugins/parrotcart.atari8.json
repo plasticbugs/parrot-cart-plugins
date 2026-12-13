@@ -1,0 +1,93 @@
+{
+  "schema": 2,
+  "id": "parrotcart.atari8",
+  "name": "Atari 8-bit",
+  "version": "0.1.3",
+  "by": "Parrot Cart",
+  "description": "Emulator for Atari 8-bit computers and the Atari 5200",
+  "repo": "plasticbugs/parrot-plugin-atari8",
+  "repo_id": 1494819302,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/ATARI8",
+  "opens": [
+    ".xex",
+    ".com",
+    ".exe",
+    ".atr",
+    ".xfd",
+    ".car",
+    ".a52"
+  ],
+  "uses": [
+    "usb-host",
+    "psram"
+  ],
+  "tags": [
+    "computers",
+    "consoles"
+  ],
+  "works_with": [
+    "gamepad",
+    "keyboard"
+  ],
+  "icon": "00181818587e7e00",
+  "file_icon": "007e5a7e7e667e00",
+  "license": {
+    "spdx": "GPL-3.0",
+    "name": "GNU General Public License v3.0",
+    "url": "https://github.com/plasticbugs/parrot-plugin-atari8/blob/v0.1.3/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-atari8/tree/v0.1.3",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-atari8/blob/v0.1.3/README.md",
+  "release": {
+    "tag": "v0.1.3",
+    "url": "https://github.com/plasticbugs/parrot-plugin-atari8/releases/tag/v0.1.3",
+    "published": "2026-12-13"
+  },
+  "download": {
+    "name": "ATARI8.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-atari8/releases/download/v0.1.3/ATARI8.CVP",
+    "size": 260484,
+    "sha256": "3f58ed3aa1952cf21cf24db2121d12ac5e358f56594c8d8a260e05ebe637bdc4"
+  },
+  "image": {
+    "size": 253184,
+    "sha256": "5b81a6d85f7067b6eb983afc3b5f8d3af724ef0a9d38094878f405b643d1b4ae",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 6788,
+      "sha256": "798e72c30fbfbcdb9839e2614602e9f2ff6572949571fb9ac6ef0123e1b80a9f",
+      "lines": 315
+    },
+    "web": {
+      "file": "README.md",
+      "size": 6673,
+      "sha256": "4022531459540d9b418a89326645c5822ad73e39d887518975b8a5c8f9a402b1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-atari8/blob/v0.1.3/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 971,
+      "sha256": "487b0cfc90ad7d159694e69da43be7807c146094ee9e7725495dd5009f77af95"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.3",
+      "url": "https://github.com/plasticbugs/parrot-plugin-atari8/releases/tag/v0.1.3",
+      "published": "2026-12-13",
+      "version": "0.1.3",
+      "notes": "The first release. Atari 8-bit plays Atari 400, 800, XL and XE programs (.xex), disks (.atr) and cartridges (.car), and Atari 5200 games.\n\n- AltirraOS and Altirra BASIC are built in, so you don't need Atari's ROMs. If Atari's ROMs are in `/BIOS`, the plugin uses them instead. No games come with it.\n- Put games in `/ATARI8` on the SD card. Started from the Plugins page, it goes to BASIC.\n- The plugin picks the machine: an 800XL for most games, a 130XE or 320K when a game needs it, and a 5200 for .a52 files.\n- The ColecoVision controllers are joysticks 1 and 2, and the keypad has START, SELECT, OPTION and RESET. A USB keyboard is the Atari's keyboard.\n- On the 5200, a USB pad's left stick is an analog stick, and hold # for START or * for PAUSE.\n- The Switch 2 Pro Controller works, plugged in with a cable, and new USB pads work as soon as the cart's firmware knows them (firmware 1.17 and later).\n\nSource: https://github.com/plasticbugs/parrot-plugin-atari8/tree/v0.1.3"
+    }
+  ],
+  "added": "2026-12-13",
+  "updated": "2026-12-13",
+  "submission": null,
+  "credits": "atari800, by the atari800 development team, GPL-2.0-or-later:; Pico2Atari8, the RP2350 version of atari800 this plugin started from, by alijani1, GPL-3.0:; AltirraOS and Altirra BASIC, by Avery Lee, free to copy with their notice:; The picture encoder (lib/nescv), from the NES plugin by the Parrot\u2026"
+}
