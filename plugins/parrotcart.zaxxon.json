@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.zaxxon",
   "name": "Zaxxon",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 isometric space shooter arcade game",
   "repo": "plasticbugs/parrot-plugin-zaxxon",
@@ -21,25 +21,25 @@
   "works_with": [
     "gamepad"
   ],
-  "icon": "183c661818007e3c",
+  "icon": "002337f27c2c1c0c",
   "file_icon": "0000000000000000",
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/blob/v0.1.1/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/blob/v0.1.2/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/tree/v0.1.1",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/blob/v0.1.1/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/tree/v0.1.2",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/blob/v0.1.2/README.md",
   "release": {
-    "tag": "v0.1.1",
-    "url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/releases/tag/v0.1.1",
+    "tag": "v0.1.2",
+    "url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/releases/tag/v0.1.2",
     "published": "2026-12-13"
   },
   "download": {
     "name": "ZAXXON.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/releases/download/v0.1.1/ZAXXON.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/releases/download/v0.1.2/ZAXXON.CVP",
     "size": 233985,
-    "sha256": "9ec3f7b3a8ebf457196ed83c3ae93a6ef78f068255480df844e1131aded08449"
+    "sha256": "15b3cbc21ef1580ae878a5b98bd43835f15d52dbe3142ce5d1b8d1e16d5f70de"
   },
   "image": {
     "size": 232192,
@@ -57,7 +57,7 @@
       "file": "README.md",
       "size": 4347,
       "sha256": "8842086051e7dfdb926b267a7999ea4846e181eb4baef9a680a286b19cbb6f60",
-      "url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/blob/v0.1.1/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/blob/v0.1.2/README.md"
     }
   },
   "screenshots": [
@@ -73,6 +73,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.2",
+      "url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/releases/tag/v0.1.2",
+      "published": "2026-12-13",
+      "version": "0.1.2",
+      "notes": "A new menu icon, the Zaxxon ship. The game is the same as 0.1.1.\n\nSource: https://github.com/plasticbugs/parrot-plugin-zaxxon/tree/v0.1.2"
+    },
     {
       "tag": "v0.1.1",
       "url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/releases/tag/v0.1.1",
