@@ -24,6 +24,44 @@ CONTROLS
   don't press # or * in the
   game
 
+USB PADS
+
+A USB pad plays as a
+ColecoVision controller. It
+needs a powered hub on the
+cart's USB port, because the
+cart can't power it. Switch
+Pro, Switch 2 Pro, Xbox and
+PS4 pads work, and so do most
+plain USB pads. The buttons
+are named as on a Nintendo
+pad. On an Xbox pad, the
+bottom button is B here and
+the right one is A.
+
+- The D-pad or the left stick
+  is the joystick.
+- B (the bottom button) is
+  left fire, and A (the right
+  one) is right fire.
+- X is keypad *, and Y is
+  keypad #.
+- Plus (Start) is keypad 1. L,
+  R, ZL and ZR are keypad 2,
+  3, 4 and 5.
+- Hold Select and Start for 2
+  seconds to go back to the
+  cart's menu.
+- Pad 1 is controller 1, and
+  pad 2 is controller 2. Hold
+  Select and press R to make a
+  pad controller 2, or Select
+  and L to make it controller
+  1 again.
+- The console's controllers
+  still work alongside the
+  pads.
+
 THE CARD
 
 - The ColecoVision BIOS (8K)
@@ -127,6 +165,16 @@ CREDITS
   Parrot Cart MSX plugin, MIT:
   https://github.com/plasticbu
   gs/parrot-plugin-msx
+- TinyUSB by Ha Thach, MIT:
+  https://github.com/hathach/t
+  inyusb
+- OGX-Mini's Xbox pad drivers
+  by wiredOpposite,
+  OpenStickCommunity, Jason
+  Skuby and Ryan Wendland,
+  MIT:
+  https://github.com/wiredoppo
+  site/OGX-Mini
 - Parrot Cart plugin template
   and SDK, by the Parrot Cart
   contributors, MIT:

@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.virtualsgm",
   "name": "virtualSGM",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "by": "Parrot Cart",
   "description": "Emulator for ColecoVision games with a Super Game Module",
   "repo": "plasticbugs/parrot-plugin-virtualsgm",
@@ -14,49 +14,53 @@
     ".sgm"
   ],
   "uses": [
+    "usb-host",
     "psram",
     "standalone"
   ],
   "tags": [
     "consoles"
   ],
+  "works_with": [
+    "gamepad"
+  ],
   "icon": "0054fefefefe5400",
   "file_icon": "00fefefefe7c6c00",
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/blob/v0.1.4/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/blob/v0.1.5/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/tree/v0.1.4",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/blob/v0.1.4/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/tree/v0.1.5",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/blob/v0.1.5/README.md",
   "release": {
-    "tag": "v0.1.4",
-    "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/releases/tag/v0.1.4",
-    "published": "2026-12-13"
+    "tag": "v0.1.5",
+    "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/releases/tag/v0.1.5",
+    "published": "2026-12-14"
   },
   "download": {
     "name": "SGM.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/releases/download/v0.1.4/SGM.CVP",
-    "size": 186972,
-    "sha256": "f520fc6ae905b2aed1591147a5aa4925283a933d6fc41ed8dfdb0cdd4f5bb741"
+    "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/releases/download/v0.1.5/SGM.CVP",
+    "size": 223907,
+    "sha256": "7e09cd129636449c908d2af2219b9a9b88f8797388219aa572a0e23b415c424f"
   },
   "image": {
-    "size": 183040,
-    "sha256": "0b0841bf251886e0df229685f2dd9ad0ed78e98d709762eaecfb72305fb78f7c",
+    "size": 218880,
+    "sha256": "09e2558132ebe95b6c8cfa4f0eccf654dfde01b011c0bcf9d8e4cf861facb438",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3420,
-      "sha256": "94b83446a06e61e5eedafec614c01ead94f4c9aa9984830130684f7e8d49d487",
-      "lines": 149
+      "size": 4515,
+      "sha256": "047120d85988f49723204d42484cc3874f2089e208b927e1c0dc3461e95c358a",
+      "lines": 197
     },
     "web": {
       "file": "README.md",
-      "size": 8916,
-      "sha256": "89716767ca0dc0eb53b060f1508643c27ec4598edab755f37680e2f16f623466",
-      "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/blob/v0.1.4/README.md"
+      "size": 9971,
+      "sha256": "52847bb174aceb5c266e8129c21be6c99c33b1add26c724841cf89b711a0eac1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/blob/v0.1.5/README.md"
     }
   },
   "screenshots": [
@@ -73,6 +77,13 @@
   ],
   "history": [
     {
+      "tag": "v0.1.5",
+      "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/releases/tag/v0.1.5",
+      "published": "2026-12-14",
+      "version": "0.1.5",
+      "notes": "Changes since 0.1.4:\n\n- USB pads play as the ColecoVision's controllers, through a powered hub. The D-pad or left stick is the joystick, B and A are the fire buttons, X and Y are keypad * and #, plus is keypad 1, and L, R, ZL and ZR are keypad 2 to 5. A second pad is controller 2.\n\nIt's made with MAME 0.288's Z80 (BSD 3-Clause), and it works as MAME 0.288's ColecoVision, Super Game Module and MegaCart do. USB pads use TinyUSB (MIT) and OGX-Mini's Xbox pad drivers (MIT). The plugin is under the MIT license. The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-virtualsgm/tree/v0.1.5"
+    },
+    {
       "tag": "v0.1.4",
       "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/releases/tag/v0.1.4",
       "published": "2026-12-13",
@@ -88,7 +99,7 @@
     }
   ],
   "added": "2026-12-01",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "submission": null,
-  "credits": "The Z80 is MAME 0.288's, by Juergen Buchmueller and Andrei I. Holub, BSD 3-Clause:; The ColecoVision, the Super Game Module and the MegaCart work as MAME 0.288's do (the MAME team, BSD 3-Clause):; The video chip and the sound on the console come from the Parrot Cart MSX plugin, MIT:; Parrot Cart pl\u2026"
+  "credits": "The Z80 is MAME 0.288's, by Juergen Buchmueller and Andrei I. Holub, BSD 3-Clause:; The ColecoVision, the Super Game Module and the MegaCart work as MAME 0.288's do (the MAME team, BSD 3-Clause):; The video chip and the sound on the console come from the Parrot Cart MSX plugin, MIT:; TinyUSB by Ha\u2026"
 }
