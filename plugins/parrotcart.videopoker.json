@@ -1,0 +1,94 @@
+{
+  "schema": 2,
+  "id": "parrotcart.videopoker",
+  "name": "Real Video Poker",
+  "version": "0.1.0",
+  "by": "Parrot Cart",
+  "description": "Casino video poker with five games and a tutor",
+  "repo": "plasticbugs/parrot-plugin-videopoker",
+  "repo_id": 1495784026,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/Video Poker",
+  "opens": [],
+  "uses": [
+    "usb-host",
+    "psram"
+  ],
+  "tags": [
+    "games"
+  ],
+  "works_with": [
+    "gamepad",
+    "keyboard"
+  ],
+  "icon": "10387cfefe541038",
+  "file_icon": "0000000000000000",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-videopoker/blob/v0.1.0/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-videopoker/tree/v0.1.0",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-videopoker/blob/v0.1.0/README.md",
+  "release": {
+    "tag": "v0.1.0",
+    "url": "https://github.com/plasticbugs/parrot-plugin-videopoker/releases/tag/v0.1.0",
+    "published": "2026-12-14"
+  },
+  "download": {
+    "name": "VPOKER.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-videopoker/releases/download/v0.1.0/VPOKER.CVP",
+    "size": 267323,
+    "sha256": "c3afd89a88106fc39cfc4e77bff5559fec5d5bdaeec33e39e2e5c9549ce7cbd1"
+  },
+  "image": {
+    "size": 263424,
+    "sha256": "e96c7fc7bfa1f780ab497d56628c8b3b7d7392b55208eb8b0cc49ec4b39842f0",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 3387,
+      "sha256": "4ff2e40460c3d8230d4239861fc8b4d8985183eeec29cca2014ad82c46cad02a",
+      "lines": 163
+    },
+    "web": {
+      "file": "README.md",
+      "size": 4499,
+      "sha256": "c0f66fc5a0120dfdfd935c96d33379e4a320edc0d42ae4fa75af37b1f1a3abd0",
+      "url": "https://github.com/plasticbugs/parrot-plugin-videopoker/blob/v0.1.0/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 2895,
+      "sha256": "3059048b3d6e364203fe998821ee112b31e66146f8321bb9fd2efa59ecb5127c"
+    },
+    {
+      "file": "screenshot-2.png",
+      "size": 2868,
+      "sha256": "5ad53c5b0d6dc0d71afba458ba41ed660d821a42d29735be97add992eb515426"
+    },
+    {
+      "file": "screenshot-3.png",
+      "size": 2870,
+      "sha256": "6c752295438e0c869940551a939b6c98be2a5c232f46b6a119bea21e95677b78"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.0",
+      "url": "https://github.com/plasticbugs/parrot-plugin-videopoker/releases/tag/v0.1.0",
+      "published": "2026-12-14",
+      "version": "0.1.0",
+      "notes": "The first release. Real Video Poker is a casino video poker machine at a quarter a coin, and you start it from Apps on the menu's Home page.\n\n- Five games with the pay tables casinos use: Jacks or Better 9/6, Bonus Poker 8/5, Double Bonus 10/7, Double Double Bonus 9/6 and Deuces Wild 25/15/9/4/4/3/2/1.\n- Bet one to five coins. A royal flush at five coins pays 4000 coins or the progressive meter.\n- Five Hands plays five hands at once from the cards you hold.\n- The tutor marks the best cards to hold.\n- Play with the ColecoVision controller, a USB pad or a USB keyboard.\n- Left and right change the game on the title and between hands.\n- In Deuces Wild every 2 says WILD.\n- Casino machine sounds, with a soft swish as each card comes out, a low bonk for HELD and bells for the big hands. The sound can be on, quiet or off.\n- Your credits and meters are kept in `/Video Poker` on the card. The game makes the folder when it starts.\n- It's the same game as `videopoker.lua` for the Lua plugin, built in."
+    }
+  ],
+  "added": "2026-12-13",
+  "updated": "2026-12-13",
+  "submission": null,
+  "credits": "Pay tables and returns as published by the Wizard of Odds: . The tutor's hold lists start from that site's strategies.; Lua 5.4.8, by Roberto Ierusalimschy, Luiz Henrique de Figueiredo and Waldemar Celes at PUC-Rio, MIT:; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; T\u2026"
+}
