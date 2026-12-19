@@ -78,21 +78,29 @@ THE CARD
   where it is. Cart firmware
   older than 1.11 looks only
   in /BIOS/COLECO.ROM.
-- Put games in /SGM as .rom,
-  .col or .sgm files. Start
-  virtualSGM from Apps and
-  pick one with the stick and
-  a fire button.
-- A .sgm file also opens with
-  A from the card's folders.
-  Up to firmware 1.8 the menu
-  plays .rom and .col files
-  itself, without the module,
-  so pick those from the list
-  instead.
+- Put games in /SGM as .col,
+  .rom or .sgm files.
+  virtualSGM plays all three.
+  Start it from Apps and pick
+  a game with the stick and a
+  fire button.
+- From the card's folders, A
+  on a .sgm file starts
+  virtualSGM too. A .col or
+  .rom file picked there plays
+  in the cart's ColecoVision
+  plugin instead, without the
+  module. Module games need a
+  real Super Game Module that
+  way, so pick them from
+  virtualSGM's list.
 - MegaCart games (over 32K, up
-  to 1 MB) load into the
-  cart's PSRAM.
+  to 4 MB) load into the
+  cart's PSRAM. A 1 MB game
+  picks its banks by reading
+  FFC0 to FFFF. A bigger one
+  picks them from FF80 (2 MB)
+  or FF00 (4 MB).
 
 MORE THAN 4 SPRITES ON A LINE
 

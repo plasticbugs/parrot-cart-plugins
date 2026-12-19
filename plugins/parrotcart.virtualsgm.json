@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.virtualsgm",
   "name": "virtualSGM",
-  "version": "0.1.5",
+  "version": "0.1.7",
   "by": "Parrot Cart",
   "description": "Emulator for ColecoVision games with a Super Game Module",
   "repo": "plasticbugs/parrot-plugin-virtualsgm",
@@ -29,38 +29,38 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/blob/v0.1.5/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/blob/v0.1.7/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/tree/v0.1.5",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/blob/v0.1.5/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/tree/v0.1.7",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/blob/v0.1.7/README.md",
   "release": {
-    "tag": "v0.1.5",
-    "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/releases/tag/v0.1.5",
-    "published": "2026-12-14"
+    "tag": "v0.1.7",
+    "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/releases/tag/v0.1.7",
+    "published": "2026-12-19"
   },
   "download": {
     "name": "SGM.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/releases/download/v0.1.5/SGM.CVP",
-    "size": 223907,
-    "sha256": "7e09cd129636449c908d2af2219b9a9b88f8797388219aa572a0e23b415c424f"
+    "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/releases/download/v0.1.7/SGM.CVP",
+    "size": 224139,
+    "sha256": "dcb9973fd7b0b2ac3754b903344a7125ffb6c8cb14854269b0d347e1746991d3"
   },
   "image": {
     "size": 218880,
-    "sha256": "09e2558132ebe95b6c8cfa4f0eccf654dfde01b011c0bcf9d8e4cf861facb438",
+    "sha256": "c479a8884e7543020b7be10a1f89311369621711d151e39fcaf7baa467e58901",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 4515,
-      "sha256": "047120d85988f49723204d42484cc3874f2089e208b927e1c0dc3461e95c358a",
-      "lines": 197
+      "size": 4747,
+      "sha256": "72c8d18443e9978f0e10f05b0da8ec8fb1c1b394b73f1e3d6c4d1fc9634abe58",
+      "lines": 205
     },
     "web": {
       "file": "README.md",
-      "size": 9971,
-      "sha256": "52847bb174aceb5c266e8129c21be6c99c33b1add26c724841cf89b711a0eac1",
-      "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/blob/v0.1.5/README.md"
+      "size": 10536,
+      "sha256": "19e8dccf71826c7d76f8a46ca111aa1b04f7b03fb53bc278f5e9499311d31957",
+      "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/blob/v0.1.7/README.md"
     }
   },
   "screenshots": [
@@ -76,6 +76,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.7",
+      "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/releases/tag/v0.1.7",
+      "published": "2026-12-19",
+      "version": "0.1.7",
+      "notes": "Changes since 0.1.5:\n\n- MegaCart games up to 4 MB play now. Before, they could be up to 1 MB.\n- The README now says where each game plays. Pick .col, .rom and .sgm games in virtualSGM's list. A .col or .rom picked from the card's folders plays in the cart's ColecoVision plugin, without the Super Game Module.\n\nIt's made with MAME 0.288's Z80 (BSD 3-Clause), and it works as MAME 0.288's ColecoVision, Super Game Module and MegaCart do. USB pads use TinyUSB (MIT) and OGX-Mini's Xbox pad drivers (MIT). The plugin is under the MIT license. The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-virtualsgm/tree/v0.1.7"
+    },
     {
       "tag": "v0.1.5",
       "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/releases/tag/v0.1.5",
@@ -99,7 +106,7 @@
     }
   ],
   "added": "2026-12-01",
-  "updated": "2026-12-14",
+  "updated": "2026-12-18",
   "submission": null,
   "credits": "The Z80 is MAME 0.288's, by Juergen Buchmueller and Andrei I. Holub, BSD 3-Clause:; The ColecoVision, the Super Game Module and the MegaCart work as MAME 0.288's do (the MAME team, BSD 3-Clause):; The video chip and the sound on the console come from the Parrot Cart MSX plugin, MIT:; TinyUSB by Ha\u2026"
 }
