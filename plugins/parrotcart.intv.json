@@ -1,0 +1,88 @@
+{
+  "schema": 2,
+  "id": "parrotcart.intv",
+  "name": "Intellivision",
+  "version": "0.2.0",
+  "by": "Parrot Cart",
+  "description": "Emulator for Mattel's Intellivision",
+  "repo": "plasticbugs/parrot-plugin-intv",
+  "repo_id": 1502943430,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/Intellivision",
+  "opens": [
+    ".int",
+    ".bin",
+    ".rom",
+    ".zip"
+  ],
+  "uses": [
+    "usb-host"
+  ],
+  "tags": [
+    "consoles"
+  ],
+  "works_with": [
+    "gamepad",
+    "keyboard"
+  ],
+  "icon": "feaafeaafec6c6fe",
+  "file_icon": "00ff81bd81ff7e54",
+  "license": {
+    "spdx": "BSD-3-Clause",
+    "name": "BSD 3-Clause \"New\" or \"Revised\" License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-intv/blob/v0.2.0/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-intv/tree/v0.2.0",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-intv/blob/v0.2.0/README.md",
+  "release": {
+    "tag": "v0.2.0",
+    "url": "https://github.com/plasticbugs/parrot-plugin-intv/releases/tag/v0.2.0",
+    "published": "2026-12-19"
+  },
+  "download": {
+    "name": "INTV.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-intv/releases/download/v0.2.0/INTV.CVP",
+    "size": 173207,
+    "sha256": "84b6cdb05969c6852289bb46bc54a11aca3f408c88101ff2cb50c7b18689a26b"
+  },
+  "image": {
+    "size": 168448,
+    "sha256": "951665d8dcf0ecfb6fc53b671cd733e2d6b32da799cb6a6d6146570858ab71ad",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 4247,
+      "sha256": "8e7a58ce94404082bfbf4401ffa4f3ee69eba4ce8e8f200427a0c17e83e02636",
+      "lines": 193
+    },
+    "web": {
+      "file": "README.md",
+      "size": 6643,
+      "sha256": "100b44cb1d8fc44f4d93db0cdc3b4cc05c40f766206a37e736bff35331171f3c",
+      "url": "https://github.com/plasticbugs/parrot-plugin-intv/blob/v0.2.0/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 1758,
+      "sha256": "cfb1f65ce76965c669951d0ae551a9072087f4e162391f189522c4c15a5ec3b5"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.2.0",
+      "url": "https://github.com/plasticbugs/parrot-plugin-intv/releases/tag/v0.2.0",
+      "published": "2026-12-19",
+      "version": "0.2.0",
+      "notes": "The first release. Intellivision plays Intellivision games on the ColecoVision, with the console's controllers as the hand controllers.\n\n- It needs the Intellivision's EXEC and GROM as `/BIOS/exec.bin` and `/BIOS/grom.bin`. No ROMs or games come with it.\n- Put games in `/Intellivision` as .int, .bin or .rom files, or zipped, and open one from the menu.\n- With the ECS's ROM as `/BIOS/ECS.bin`, the games that need the ECS play too. Open the ECS ROM file from `/Intellivision` to use ECS BASIC without a game. A USB keyboard is the ECS's keyboard.\n- With the Intellivoice's ROM as `/BIOS/ivoice.bin`, B-17 Bomber, Space Spartans, Bomb Squad, TRON Solar Sailer and World Series Major League Baseball talk.\n- MAME's file names work in `/BIOS` too, in capitals or lowercase.\n- USB pads work as hand controllers, and a pad's left stick gives the disc all 16 directions.\n\nSource: https://github.com/plasticbugs/parrot-plugin-intv/tree/v0.2.0"
+    }
+  ],
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "submission": null,
+  "credits": "The Intellivision, from MAME 0.288: the CP1610 by Frank Palazzolo, the console and its STIC by Nathan Woods and Frank Palazzolo, the ECS, the Intellivoice and the controllers by Fabio Priuli, the AY-3-8914 by Couriersud, the SP0256 by Joseph Zbiciak and Tim Lindner. BSD 3-Clause:; The picture encod\u2026"
+}
