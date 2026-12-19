@@ -1,0 +1,97 @@
+{
+  "schema": 2,
+  "id": "parrotcart.vic20",
+  "name": "VIC-20",
+  "version": "0.1.0",
+  "by": "Parrot Cart",
+  "description": "Emulator for the Commodore VIC-20 computer",
+  "repo": "plasticbugs/parrot-plugin-vic20",
+  "repo_id": 1503678830,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/VIC-20",
+  "opens": [
+    ".zip",
+    ".a0",
+    ".b0",
+    ".20",
+    ".40",
+    ".60",
+    ".70",
+    ".prg"
+  ],
+  "uses": [
+    "usb-host"
+  ],
+  "tags": [
+    "computers"
+  ],
+  "works_with": [
+    "gamepad",
+    "keyboard"
+  ],
+  "icon": "00007effabffc3ff",
+  "file_icon": "7e42427e7e7e5400",
+  "license": {
+    "spdx": "BSD-3-Clause",
+    "name": "BSD 3-Clause \"New\" or \"Revised\" License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-vic20/blob/v0.1.0/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-vic20/tree/v0.1.0",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-vic20/blob/v0.1.0/README.md",
+  "release": {
+    "tag": "v0.1.0",
+    "url": "https://github.com/plasticbugs/parrot-plugin-vic20/releases/tag/v0.1.0",
+    "published": "2026-12-19"
+  },
+  "download": {
+    "name": "VIC20.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-vic20/releases/download/v0.1.0/VIC20.CVP",
+    "size": 182070,
+    "sha256": "3b694115b6c82c0e0b57fb6f7771dd9bb8578b1765ec7fb7327b404b07930174"
+  },
+  "image": {
+    "size": 177664,
+    "sha256": "7da2bcaccf538c313a3baff73c444b6243f09ba683b63aaa65ee9d24ab14c5b9",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 3894,
+      "sha256": "c9c5a21bb2b369dc508851ef1d8062c4db7ee4998ce1dd4130c3abfb97ee61c6",
+      "lines": 167
+    },
+    "web": {
+      "file": "README.md",
+      "size": 4971,
+      "sha256": "62f4b5ad3d31736a51bd05cd5400ce9f63b4fd129ff30986522912f27b8ab727",
+      "url": "https://github.com/plasticbugs/parrot-plugin-vic20/blob/v0.1.0/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 1524,
+      "sha256": "fb60d78b621d4f430648e22bd4f5937daedcaae6eb5397144feec132126bc3d2"
+    },
+    {
+      "file": "screenshot-2.png",
+      "size": 519,
+      "sha256": "81077de41c09d4f3a80696f6fad0373ed85bb987725818924a7d7bcd6590a926"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.0",
+      "url": "https://github.com/plasticbugs/parrot-plugin-vic20/releases/tag/v0.1.0",
+      "published": "2026-12-19",
+      "version": "0.1.0",
+      "notes": "The first release. VIC-20 plays VIC-20 cartridges and programs on the ColecoVision, with the VIC-20 as MAME 0.288 runs it.\n\n- It needs the VIC-20's BIOS in `/BIOS`: MAME's `vic20.zip`, No-Intro's BIOS zip, or the three ROMs (BASIC, the NTSC KERNAL and the characters). No ROMs or games come with it.\n- Put games in `/VIC-20`: No-Intro's zips, the `.a0`, `.b0`, `.20`, `.40`, `.60` and `.70` cartridge files, and `.prg` programs. Press A on one to play it.\n- Started from the Plugins page with no game picked, it starts in BASIC.\n- A USB keyboard is the VIC-20's keyboard, and USB pads are its joystick, through a powered USB hub.\n- The keypad gives F1, F3, F5 and F7, the keys 1 to 4, Y and N, RETURN and SPACE.\n- There's no tape, disk drive, printer, paddle or light pen. It's an NTSC VIC-20, so a PAL-only game may not run right.\n\nIt's made from MAME 0.288's VIC-20 (BSD 3-Clause), with the NES plugin's picture encoder (LGPL-2.1), TinyUSB (MIT) and OGX-Mini's Xbox pad drivers (MIT). The plugin is under the BSD 3-Clause license, except the picture encoder (LGPL-2.1). The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-vic20/tree/v0.1.0"
+    }
+  ],
+  "added": "2026-12-19",
+  "updated": "2026-12-19",
+  "submission": null,
+  "credits": "The VIC-20 follows MAME 0.288's vic20 driver: vic20.cpp by Curt Coder, the 6560 VIC by Peter Trauner, the 6522 VIA by Peter Trauner and Mathis Rosenhauer, the 6502 by Olivier Galibert and the scheduler by Aaron Giles, BSD 3-Clause:; The picture encoder, lib/nescv, from the Parrot Cart NES plugin, b\u2026"
+}
