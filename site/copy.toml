@@ -120,6 +120,9 @@ after_text = "Now your files show up with the plugin's icon. Press A to open one
 title = "No installer. Manage your plugins on the cartridge."
 # Under that heading
 lead = "Three easy steps."
+# Under the steps: a line, and the button to the Update page (update/)
+update_text = "Already have plugins on your card? We can check them for updates."
+update_button = "Update your SD card"
 
 # The install steps, in order. Each has a title and a line under it.
 [[home.install.steps]]
@@ -133,7 +136,6 @@ text = "That folder is on the cart's microSD card. A folder inside it, like /PLU
 [[home.install.steps]]
 title = "Start it"
 text = "Press B for Home, open Apps, pick the plugin and press A. A plugin that opens files starts when you open one of them."
-
 [home.flash]
 # The dark band. The big number 10 shows first, then this line.
 title = "flash slots keep plugins ready to start"
@@ -175,6 +177,8 @@ description = "Every plugin for Parrot Cart, the ColecoVision flash cartridge. S
 # The headline and the line under it
 title = "All plugins"
 lead = "Each one is a free .CVP file for the /PLUGINS folder on the cart's SD card."
+# The link under that line, to the Update page (update/)
+update_link = "Check your SD card for updates"
 # The search box's label
 search_label = "Search"
 # The button that shows the filters on a phone
@@ -477,6 +481,172 @@ text = "Clone this site's repo and run this command. It shows your plugin's deta
 command = "python3 tools/cvp.py YOURPLUGIN.CVP"
 
 
+# ==== Update your SD card (update/) ============================================
+
+[update]
+# The browser tab
+page_title = "Update your SD card: Parrot Cart plugins"
+# The summary search engines show
+description = "Check the plugins on your Parrot Cart's SD card and update the ones that are out of date."
+# The headline and the line under it
+title = "Update your SD card"
+lead = "Pick the PLUGINS folder on your SD card. We'll show you which plugins have a newer version and update them for you."
+# Shown when the browser runs no scripts
+noscript = "This page needs JavaScript to read your SD card."
+
+[update.pick]
+# The box you start in: its heading, its line and its button
+title = "Pick your SD card"
+text = "Put the card in your computer and pick its PLUGINS folder. If the card has no PLUGINS folder yet, pick the card itself."
+button = "Pick the PLUGINS folder"
+# Under that line, what your browser can do. In Chrome and Edge, a bold start and the rest:
+write_label = "Your browser can update the card."
+write_text = "It will ask if this page can edit files in the folder you pick."
+# In Safari and Firefox:
+zip_label = "Your browser can read the card, but it can't change it."
+zip_text = "We'll put the new plugins in a zip for you to copy onto the card. The browser's button may say Upload, but nothing leaves your computer. Chrome and Edge can update the card for you."
+# In a browser that can't open folders at all, like a phone's
+none_text = "This browser can't open folders. Try Chrome, Edge, Safari or Firefox on a computer."
+# The button that looks at the same card again, after an update
+again_button = "Check the card again"
+
+# The lines beside the box: a bold start and the rest
+[[update.facts]]
+title = "Plugins from this site"
+text = "We check each one against the newest release and update the old ones."
+
+[[update.facts]]
+title = "Everything else on the card"
+text = "Your games, saves, movies and other plugins stay as they are."
+
+[[update.facts]]
+title = "Your card stays private"
+text = "This page reads it on your computer and sends nothing anywhere."
+
+[update.firmware]
+# After a check: the firmware's heading, and the link after its line (to the support page)
+title = "Cart firmware"
+link = "How to update the firmware"
+
+[update.lists]
+# The lists after a check. Each has a heading and a line under it.
+updates_title = "Updates"
+updates_lead = "These have a newer version on this site. Untick any you want to keep as they are."
+twice_title = "On the card twice"
+twice_lead = "Each of these is on the card more than once. Delete the copies you don't want and check the card again. We won't update one until there's only one copy."
+fresh_title = "More plugins"
+fresh_lead = "These aren't on your card yet. Tick any you want to add. Each one goes in the folder shown."
+newer_title = "Newer than this site"
+newer_lead = "Your copies are newer than ours, so we left them alone."
+unknown_title = "Not on this site"
+unknown_lead = "These are test builds or plugins from other places. We left them alone."
+bad_title = "Can't be read"
+bad_lead = "These files end in .CVP, but the cart can't read them as plugins."
+# The last list is folded away, with only its heading showing
+current_title = "Up to date"
+
+[update.columns]
+# The lists' column headings (also the labels on a phone). The first is for
+# screen readers only, over the tick boxes.
+tick = "Pick"
+plugin = "Plugin"
+have = "On your card"
+latest = "Newest"
+version = "Version"
+notes = "What's new"
+file = "File"
+files = "Files"
+folder = "Goes in"
+id = "ID"
+why = "Problem"
+
+[update.zip]
+# In Safari and Firefox, after the zip is made: the heading, the button, the
+# steps, and the heading over the list of files in the zip
+title = "Copy the zip onto your SD card"
+button = "Download the zip"
+files_title = "What's in the zip"
+
+[[update.zip.steps]]
+title = "Open the zip"
+text = "It has a PLUGINS folder laid out like the one on your card, with only the new files in it."
+
+[[update.zip.steps]]
+title = "Copy the files"
+text = "Open each folder in the zip and drag its files into the folder with the same name on your card. Replace the old files when you're asked. If a folder isn't on your card yet, drag the whole folder."
+
+[[update.zip.steps]]
+title = "Never replace a folder"
+text = "If you're asked to replace PLUGINS or a folder in it, click Stop. That would delete the plugins that aren't in the zip. On Windows you can drag the zip's PLUGINS folder onto the card and pick Replace the files in the destination."
+
+[[update.zip.steps]]
+title = "Check again"
+text = "Pick the PLUGINS folder again. What you copied shows up as up to date."
+
+[update.say]
+# The words the page's script shows as it works. Keep each {placeholder}.
+# While the page starts, and if it can't
+loading = "Getting the list of plugins..."
+no_list = "We couldn't get the list of plugins. Reload the page to try again."
+not_secure = "Open this page over https to check your card."
+# While it reads the card. Takes {done} and {count}.
+reading = "Reading plugin {done} of {count}..."
+cant_read = "We couldn't read that folder. Try picking it again."
+# When the folder you picked has no PLUGINS folder. Takes {folder}, its name.
+no_folder = "We didn't find a PLUGINS folder in {folder}. If that's your SD card, the plugins you add go in a new PLUGINS folder."
+# The summary after a check: one of the first three, then one of the next three
+found_none = "We didn't find any plugins on your SD card."
+found_one = "We found 1 plugin on your SD card."
+found = "We found {count} plugins on your SD card."
+updates_none = "None of them need an update."
+updates_one = "1 has an update."
+updates = "{count} have updates."
+# The firmware line. Takes {have}, the cart's, and {latest}, the newest.
+firmware_have = "Your cart has firmware {have}. The newest is {latest}."
+firmware_newest = "Your cart has firmware {have}, the newest."
+# Firmware older than 1.21 doesn't say which it is. Once 1.21 is out, that's out of date:
+firmware_old = "Your cart's firmware is older than 1.21. The newest is {latest}."
+# Until then, it may or may not be the newest:
+firmware_unknown = "We can't tell if your cart has the newest firmware, {latest}."
+# The bar at the bottom: how many are ticked, and its button
+ticked_none = "Nothing ticked"
+ticked_one = "1 plugin ticked"
+ticked = "{count} plugins ticked"
+write_button = "Update the SD card"
+zip_button = "Make the zip"
+# In the lists. One file of a plugin that's on the card twice: takes {path} and {version}.
+copy = "{path}, version {version}"
+# Under a plugin that's on the card in the same version, when the file isn't the one on this site
+not_released = "A different build of this version"
+# Under a plugin you can't add, because its file name is taken. Takes {path}.
+clash = "{path} is already on your card."
+# Why a .CVP can't be read
+why_magic = "It isn't a plugin."
+why_size = "The file is cut short."
+why_id = "Its ID is bad."
+# Beside each ticked plugin while it works
+waiting = "Waiting"
+downloading = "Downloading"
+writing = "Writing"
+checking = "Checking"
+updated = "Updated to {version}"
+added = "Added"
+zipped = "In the zip"
+fail_download = "The download failed. Try again."
+fail_match = "The download didn't match this site's file, so we left your copy alone."
+fail_write = "We couldn't write to the card. Check that it isn't locked."
+fail_verify = "The file on the card doesn't match the download. Try again."
+fail_clash = "A file with that name is already there."
+fail_permission = "Your browser didn't let this page edit the card."
+# When it's done. Takes {count}.
+done_one = "Done. We copied 1 plugin to your SD card. Eject the card and put it back in the cart."
+done = "Done. We copied {count} plugins to your SD card. Eject the card and put it back in the cart."
+done_failed = "{count} didn't work. The list says why."
+zip_one = "Your zip is ready. It has 1 plugin."
+zip = "Your zip is ready. It has {count} plugins."
+zip_none = "None of the downloads worked, so there's no zip. Try again."
+
+
 # ---- Old addresses ----
 
 [moved]
@@ -524,6 +694,7 @@ rules = "Requirements"
 developers = "For developers"
 icon_editor = "Icon editor"
 install = "Install a plugin"
+update = "Update your SD card"
 converter = "Movie converter"
 registry_json = "registry.json"
 source_code = "Source code on GitHub"

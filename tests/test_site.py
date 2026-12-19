@@ -21,6 +21,7 @@ import tvscreen
 import validate
 
 CONVERTER = {"converter/index.html"}     # the movie converter, copied in as built
+UPDATE = {"update/index.html"}           # Update your SD card (tests/test_update.py)
 MOVED = build_site.MOVED                # the authors' old addresses, which send you on to the developer portal
 AUTHORS = set(MOVED)
 
@@ -71,7 +72,7 @@ class Site(unittest.TestCase):
         out, pages, idx = self.build()
         examples = registry.load_entries(ROOT, examples=True)
         live = registry.load_entries(ROOT)
-        want = ({"index.html", "plugins/index.html", "submit/index.html"} | AUTHORS | CONVERTER
+        want = ({"index.html", "plugins/index.html", "submit/index.html"} | AUTHORS | CONVERTER | UPDATE
                 | {f"plugins/{i}/index.html" for i in set(examples) | set(live)})
         self.assertEqual(set(pages), want)
         self.assertEqual([e["id"] for e in idx["plugins"]],
@@ -98,7 +99,7 @@ class Site(unittest.TestCase):
         config = dict(registry.load_config(ROOT), show_examples=False)
         _, pages, _ = self.build(config=config)
         self.assertEqual(set(pages), {"index.html", "plugins/index.html", "submit/index.html"} | AUTHORS | CONVERTER
-                         | {f"plugins/{i}/index.html" for i in registry.load_entries(ROOT)})
+                         | UPDATE | {f"plugins/{i}/index.html" for i in registry.load_entries(ROOT)})
 
     def test_a_built_in_plugin(self):
         _, pages, _ = self.build()
@@ -368,7 +369,7 @@ class Copy(unittest.TestCase):
             with open(os.path.join(ROOT, name)) as f:
                 used |= set(re.findall(r'\bT\.\w+\(\s*"([a-z0-9_.]+)"', f.read()))
         # the tables that name registry.config.json's words are read whole (sitecopy.names)
-        tables = set(sitecopy.NAMES.values())
+        tables = set(sitecopy.NAMES.values()) | set(build_site.WHOLE_TABLES)
         have = {next((t for t in tables if k.startswith(t + ".")), k) for k in sitecopy.COPY.keys()}
         used |= tables
         self.assertEqual(sorted(used - have), [], "read by the code but missing from site/copy.toml")

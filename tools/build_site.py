@@ -7,8 +7,10 @@ Writes OUT/index.html (the home page, with the newest plugins),
 OUT/plugins/index.html (All plugins: every plugin, to search, filter and page
 through) and OUT/plugins/index.json (the index it uses, which it also carries),
 OUT/plugins/<id>/index.html (a page a plugin, with its screenshots and the
-cart's README text beside it), OUT/submit/index.html, OUT/registry.json (the
-index for installers),
+cart's README text beside it), OUT/submit/index.html, OUT/update/index.html
+(Update your SD card, which checks a card's plugins in the browser),
+OUT/registry.json (the index for installers), OUT/firmware.json (the newest
+cart firmware, from site/data/firmware.json),
 OUT/assets/, and OUT/authors/, the old authors' addresses, which send you on
 to the developer portal. The portal is its own site, built into
 OUT/developers/ by tools/build_dev.py from developers/ and the starter kit;
@@ -23,6 +25,8 @@ folder or host path.
 Preview:  python3 tools/build_site.py && python3 -m http.server -d _site 8000
 """
 import argparse
+import base64
+import hashlib
 import html
 import json
 import os
@@ -45,6 +49,9 @@ HOME_LATEST = 8             # the home page's list: the newest plugins
 PER_PAGE = 12               # All plugins: cards a page (assets/browse.js reads it from the page)
 BROWSE_FORMAT = 1           # plugins/index.json's layout
 CARD_FOLDERS = ["GAMES", "MOVIES"]      # the card's top folder in the Before picture, without the plugin's folder
+FIRMWARE = os.path.join(ROOT, "site", "data", "firmware.json")     # the newest cart firmware: update it with each release
+SCRIPT_WORDS = "update.say"             # the copy table update.js reads, carried in the Update page
+WHOLE_TABLES = (SCRIPT_WORDS, "update.columns", "update.lists")    # copy tables read whole (T.table)
 NEEDS = {"usb-host": "USB host", "usb-device": "USB device", "psram": "PSRAM"}
 FONTS = ("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Onest:wght@400;500"
          "&family=JetBrains+Mono:wght@500&display=swap")
@@ -139,15 +146,22 @@ def footer(pre, entries, config):
 <div><h2>{T.html("footer.plugins_heading")}</h2><ul>{names}</ul></div>
 <div><h2>{T.html("footer.links_heading")}</h2><ul><li><a href="{pre}plugins/">{T.html("footer.all_plugins")}</a></li><li><a href="{pre}submit/">{T.html("footer.submit")}</a></li><li><a href="{pre}submit/#rules">{T.html("footer.rules")}</a></li>
 <li><a href="{pre}developers/">{T.html("footer.developers")}</a></li><li><a href="{pre}developers/tools/">{T.html("footer.icon_editor")}</a></li>
-<li><a href="{pre}index.html#install">{T.html("footer.install")}</a></li><li><a href="{pre}converter/">{T.html("footer.converter")}</a></li><li><a href="{pre}registry.json">{T.html("footer.registry_json")}</a></li>{repo}</ul></div>
+<li><a href="{pre}index.html#install">{T.html("footer.install")}</a></li><li><a href="{pre}update/">{T.html("footer.update")}</a></li><li><a href="{pre}converter/">{T.html("footer.converter")}</a></li><li><a href="{pre}registry.json">{T.html("footer.registry_json")}</a></li>{repo}</ul></div>
 </div>
 <p class="fine">{T.html("footer.font_credit", _link=None)}</p>
 <p class="fine">{T.html("footer.trademarks", _link=None)}</p>
 </div></footer>"""
 
 
-def page(title, description, body, pre, current, screens, entries, config, scripts=()):
-    return typeset(f"""<!doctype html>
+def page(title, description, body, pre, current, screens, entries, config, scripts=(), private=False):
+    """a page of the site. A private page (the Update page, which reads an SD card) loads nothing from
+    another site, not even the fonts, and says so to the browser in a Content-Security-Policy that
+    lets it fetch only from this site."""
+    fonts = "" if private else f"""<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="{FONTS}">
+"""
+    doc = typeset(f"""<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -155,10 +169,7 @@ def page(title, description, body, pre, current, screens, entries, config, scrip
 <title>{e_(title)}</title>
 <meta name="description" content="{e_(description)}">
 <script>document.documentElement.classList.add('js');</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="{FONTS}">
-<link rel="stylesheet" href="{pre}assets/site.css">
+{fonts}<link rel="stylesheet" href="{pre}assets/site.css">
 <link rel="icon" href="{pre}assets/parrot-cart-icon.svg" type="image/svg+xml">
 </head>
 <body>
@@ -174,6 +185,20 @@ def page(title, description, body, pre, current, screens, entries, config, scrip
 </body>
 </html>
 """)
+    return with_csp(doc) if private else doc
+
+
+INLINE_SCRIPT = re.compile(r"<script>(.*?)</script>", re.S)
+
+
+def with_csp(doc):
+    """the page with a Content-Security-Policy: scripts, styles, pictures and fetches from this site
+    only, plus the page's own inline scripts by their hashes"""
+    hashes = " ".join("'sha256-" + base64.b64encode(hashlib.sha256(m.encode()).digest()).decode() + "'"
+                      for m in INLINE_SCRIPT.findall(doc))
+    csp = (f"default-src 'none'; script-src 'self' {hashes}; style-src 'self'; img-src 'self'; "
+           "connect-src 'self'; base-uri 'none'; form-action 'none'")
+    return doc.replace('<meta charset="utf-8">\n', f'<meta charset="utf-8">\n<meta http-equiv="Content-Security-Policy" content="{csp}">\n', 1)
 
 
 def typeset(doc):
@@ -314,7 +339,9 @@ def home(entries, config):
 <div class="headblock"><h2 id="install-title">{T.html("home.install.title")}</h2><p class="lead">{T.html("home.install.lead")}</p></div>
 <ol class="steps">
 {li_rows(T.rows("home.install.steps", ("title", "text")), chr(10))}
-</ol></div></section>""")
+</ol>
+<div class="update-cta"><p>{T.html("home.install.update_text")}</p><a class="btn btn--secondary" href="update/">{T.html("home.install.update_button")}</a></div>
+</div></section>""")
 
     ruled = "\n".join(f"<li><b>{t}</b><span>{s}</span></li>" for t, s in T.rows("home.flash.rows", ("bold", "text")))
     body.append(f"""<section class="band band--ink figure-band" id="flash" aria-labelledby="flash-title"><div class="container">
@@ -437,7 +464,8 @@ def browse_page(entries, config, index):
     }
     data = " ".join(f'data-{k}="{v}"' for k, v in words.items())
     body = f"""<section class="banner banner--tool" aria-labelledby="hero-title"><div class="container">
-<div class="banner__text"><h1 id="hero-title">{T.html("browse.title")}</h1><p class="lead">{T.html("browse.lead")}</p></div>
+<div class="banner__text"><h1 id="hero-title">{T.html("browse.title")}</h1><p class="lead">{T.html("browse.lead")}</p>
+<p class="banner__more"><a class="link" href="../update/">{T.html("browse.update_link")}</a></p></div>
 </div></section>
 <section class="section browse-sec"><div class="container">
 <div class="browse" data-browse data-per-page="{PER_PAGE}" {data}>
@@ -696,6 +724,138 @@ def submit_page(entries, config):
     return page(T.text("submit.page_title"), T.text("submit.description"), body, "../", "submit", [], entries, config)
 
 
+# ---- Update your SD card (update/) ----------------------------------------------------
+
+_HEX64 = re.compile(r"[0-9a-f]{64}")
+_FOLDER = re.compile(r"/PLUGINS(/[A-Z0-9_-]{1,8})?")
+UPDATE_LISTS = {            # the lists after a check, in the page's order, and their columns (update.js fills them in)
+    "updates": ["tick", "plugin", "have", "latest", "notes", "file"],
+    "twice": ["plugin", "files"],
+    "fresh": ["tick", "plugin", "version", "folder"],
+    "newer": ["plugin", "have", "latest", "file"],
+    "unknown": ["plugin", "id", "version", "file"],
+    "bad": ["file", "why"],
+    "current": ["plugin", "version", "file"],
+}
+
+
+def load_firmware(path=FIRMWARE):
+    """site/data/firmware.json, the newest cart firmware, checked: the Update page tells you whether
+    your cart has it. Each firmware release updates this file."""
+    with open(path) as f:
+        fw = json.load(f)
+    ok = (isinstance(fw, dict) and fw.get("format") == 1
+          and isinstance(fw.get("version"), str) and re.fullmatch(r"\d+\.\d+(\.\d+)?", fw["version"])
+          and isinstance(fw.get("size"), int) and fw["size"] > 0
+          and isinstance(fw.get("sha256"), str) and _HEX64.fullmatch(fw["sha256"])
+          and all(isinstance(fw.get(k), str) and fw[k].startswith("https://") and not re.search(r"[\s\"'<>`]", fw[k])
+                  for k in ("url", "support")))
+    if not ok:
+        raise SystemExit(f"{os.path.relpath(path, ROOT)}: it needs format 1, version (like 1.20), size, sha256, "
+                         "and https addresses for url (the .UF2) and support (the page with the steps)")
+    return fw
+
+
+def card_folders(config):
+    """registry.config.json card_folders: {tag: the folder a new plugin of that type goes in}. A plugin
+    gets the folder of the first of its tags that has one, and /PLUGINS if none does."""
+    folders = config.get("card_folders", {})
+    if not isinstance(folders, dict):
+        folders = {"?": folders}
+    bad = [f"{k}: {v}" for k, v in folders.items()
+           if k not in config.get("tags", []) or not isinstance(v, str) or not _FOLDER.fullmatch(v)]
+    if bad:
+        raise SystemExit("registry.config.json card_folders: each one is one of the tags and a folder like "
+                         "/PLUGINS/ARCADE (" + ", ".join(bad) + ")")
+    return folders
+
+
+_SAY = re.compile(r"\b(?:words|keyed)\('(\w+)'|\bmark\(\w+, '(\w+)'|\|\| '(\w+)'")
+
+
+def script_words(path=os.path.join(ASSETS, "update.js")):
+    """the [update.say] keys update.js shows: each is written words('key'...), keyed('key'),
+    mark(item, 'key'...) or e.key || 'key' there"""
+    with open(path) as f:
+        return {next(g for g in m if g) for m in _SAY.findall(f.read())}
+
+
+def _need(table, name, key):
+    if key not in table:
+        raise sitecopy.CopyError(f"{T.where}: {name}.{key} is missing. Add it back (the site needs it)")
+    return table[key]
+
+
+def update_page(entries, config):
+    """Update your SD card: assets/update.js reads the card's /PLUGINS in the browser, holds it up
+    against registry.json (assets/card.js) and updates the old plugins, on the card where the browser
+    can write to a folder (Chrome, Edge) and in a zip laid out like the card where it can't. Each list
+    is a table the script fills in, under the column names here."""
+    names, lists = T.table("update.columns"), T.table("update.lists")
+    col = lambda c: e_(_need(names, "update.columns", c))
+
+    def table(k):
+        th = "".join(f'<th scope="col" class="upd__tick" data-col="{c}"><span class="visually-hidden">{col(c)}</span></th>'
+                     if c == "tick" else f'<th scope="col" data-col="{c}">{col(c)}</th>' for c in UPDATE_LISTS[k])
+        return f'<table class="spec upd__table" data-list="{k}"><thead><tr>{th}</tr></thead><tbody></tbody></table>'
+
+    def group(k):
+        lead = None if k == "current" else _need(lists, "update.lists", f"{k}_lead")
+        head = (f'<h2 id="list-{k}">{e_(_need(lists, "update.lists", f"{k}_title"))} <span class="upd__n" data-n></span></h2>'
+                + (f'<p class="lead">{e_(lead)}</p>' if lead else ""))
+        if k == "current":          # long, and nothing to do: folded away
+            return (f'<details class="upd__group upd__fold" data-group="{k}" hidden>'
+                    f'<summary>{head}</summary>{table(k)}</details>')
+        return (f'<section class="upd__group" data-group="{k}" aria-labelledby="list-{k}" hidden>'
+                f'<div class="upd__head">{head}</div>{table(k)}</section>')
+
+    facts = "".join(f"<li><b>{t}</b><span>{s}</span></li>" for t, s in T.rows("update.facts", ("title", "text")))
+    steps = li_rows(T.rows("update.zip.steps", ("title", "text")))
+    say = T.table(SCRIPT_WORDS)
+    words = {k: _need(say, SCRIPT_WORDS, k).replace("'", "’") for k in sorted(script_words())}   # (typeset() skips scripts)
+    folders = e_(json.dumps(card_folders(config), separators=(",", ":")))
+    body = f"""<section class="banner banner--tool" aria-labelledby="hero-title"><div class="container">
+<div class="banner__text"><h1 id="hero-title">{T.html("update.title")}</h1><p class="lead">{T.html("update.lead")}</p></div>
+</div></section>
+<section class="section upd-sec"><div class="container">
+<div class="upd" data-update data-root="../" data-registry="../registry.json" data-firmware="../firmware.json" data-folders="{folders}">
+<noscript><p class="warn">{T.html("update.noscript")}</p></noscript>
+<div class="upd__start">
+<div class="upd__pick">
+<h2>{T.html("update.pick.title")}</h2>
+<p>{T.html("update.pick.text")}</p>
+<p class="upd__mode" data-mode="write" hidden><b>{T.html("update.pick.write_label")}</b> {T.html("update.pick.write_text")}</p>
+<p class="upd__mode" data-mode="zip" hidden><b>{T.html("update.pick.zip_label")}</b> {T.html("update.pick.zip_text")}</p>
+<p class="warn" data-mode="none" hidden>{T.html("update.pick.none_text")}</p>
+<div class="actions">
+<button type="button" class="btn" data-pick hidden>{T.html("update.pick.button")}</button>
+<label class="btn filebtn" data-pick-files hidden>{T.html("update.pick.button")}<input type="file" webkitdirectory multiple class="visually-hidden"></label>
+<button type="button" class="btn btn--secondary" data-again hidden>{T.html("update.pick.again_button")}</button>
+</div>
+</div>
+<ul class="ruled upd__facts">{facts}</ul>
+</div>
+<p class="upd__status" role="status" aria-live="polite" data-status></p>
+<div class="upd__results" data-results hidden>
+<div class="upd__fw" data-fw hidden><h2>{T.html("update.firmware.title")}</h2><p><span data-fw-text></span> <a class="link" data-fw-link>{T.html("update.firmware.link")}</a></p></div>
+{"".join(group(k) for k in UPDATE_LISTS)}
+<div class="upd__zip" data-zip hidden>
+<div class="upd__head"><h2>{T.html("update.zip.title")}</h2></div>
+<div class="actions"><a class="btn" data-zip-link download>{T.html("update.zip.button")}</a></div>
+<ol class="steps steps--4">{steps}</ol>
+<h3>{T.html("update.zip.files_title")}</h3>
+<ul class="upd__paths" data-zip-files></ul>
+</div>
+<div class="upd__bar" data-bar hidden><p data-ticked></p><button type="button" class="btn" data-go></button></div>
+</div>
+<template data-icon>{tvscreen.icon_svg("00" * 8, "m")}</template>
+</div>
+<script type="application/json" id="update-words">{page_json(words)}</script>
+</div></section>"""
+    return page(T.text("update.page_title"), T.text("update.description"), body, "../", "update", [], entries,
+                config, scripts=("card.js", "update.js"), private=True)
+
+
 # ---- shared with the developer portal (tools/build_dev.py) ---------------------------
 
 def spec_table(heads, rows, caption=None):
@@ -771,6 +931,7 @@ def build(out, config=None, root=ROOT):
         shutil.rmtree(out)
     os.makedirs(os.path.join(out, "assets"))
     for name in ("tokens.css", "base.css", "site.css", "site.js", "browse.js",      # site.css is the portal's too
+                 "card.js", "update.js",                              # the Update page's
                  "parrot-cart-mark.svg", "parrot-cart-icon.svg"):     # the logo, from the cart's own site
         shutil.copy(os.path.join(ASSETS, name), os.path.join(out, "assets", name))
     with open(os.path.join(out, "assets", "icon.svg"), "w") as f:     # the menu's plug, as on the TV
@@ -792,6 +953,8 @@ def build(out, config=None, root=ROOT):
             with open(os.path.join(out, "plugins", e["id"], name), "wb") as f:
                 f.write(registry.read_file(root, e, name))
     write("submit/index.html", submit_page(entries, config))
+    write("update/index.html", update_page(entries, config))
+    registry.write_json(os.path.join(out, "firmware.json"), load_firmware())     # the Update page reads it
     for rel, to in MOVED.items():
         write(rel, moved(to))
     registry.write_json(os.path.join(out, "registry.json"), registry.index(live, config))
@@ -810,7 +973,7 @@ def main(argv=None):
         entries = build(a.out)
     except sitecopy.CopyError as e:
         raise SystemExit(f"error: {e}") from None
-    print(f"built {a.out}: the home page, All plugins, {len(entries)} plugin pages, the submit page and registry.json "
+    print(f"built {a.out}: the home page, All plugins, {len(entries)} plugin pages, the submit and update pages, registry.json "
           "(the developer portal: tools/build_dev.py --out " + os.path.join(a.out, "developers") + ")")
 
 

@@ -11,6 +11,7 @@
 /* Hallmark · dismissed F1 · the straight quotes are in a plugin's own README, shown as written; the cart prints the same file in its own font, which has no curly quotes */
 /* Hallmark · answered F15 · two column gaps below the hero: 96px between a text column and its picture or list, 32px inside grids and head blocks; the hero keeps 64px */
 /* Hallmark · addition 2026-11-22 (in the project's system, not a new run) · All plugins (plugins/): a banner head, then search and filters in a column beside a grid of plugin cards in the repo card's material (plate, 2px ink rule, offset shadow), twelve a page; on a phone the filters fold behind a Filters button. Under Opens the file types fold into a closed details, File types (N), that opens itself when one is ticked and counts the ticked ones in its summary. The home page's list now shows the eight newest, and the menu's Plugins goes to All plugins. Like a plugin's page it is an index, not a landing page, so sloplint's notes on its short banner, its three sections and the cards' words (44c 58 59 77 78) stand as notes */
+/* Hallmark · addition 2026-12-18 (in the project's system, not a new run) · Update your SD card (update/): the All plugins banner, then a plate box to pick the card (the repo card's material) beside a ruled list of what it does; after a check, a status line in the display face, the firmware as a note, and the lists as the catalogue's ruled tables with tick boxes, a sticky bar at the bottom with the count and the one button. Up to date folds into a closed details. The page reads an SD card, so it loads nothing from another site: it keeps the faces' fallbacks (ui-sans-serif, ui-monospace) instead of the web fonts, and a Content-Security-Policy holds it to this site */
 @import url("./tokens.css");
 @import url("./base.css");
 
@@ -413,6 +414,70 @@ html.js .pcard[data-more] { display: none; }
 .pager__link[aria-current="page"]:hover { background: var(--color-ink-2); }
 .pager__link[aria-disabled="true"] { color: var(--color-muted); opacity: 0.55; cursor: not-allowed; }
 .pager__gap { min-width: 24px; padding: 0; color: var(--color-muted); }
+
+/* ---- Update your SD card (update/): the picker beside what it does, then the lists, and a bar at the bottom while you pick ---- */
+.upd-sec { padding-top: var(--space-2xl); }
+.upd__start { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-xl) var(--space-3xl); align-items: start; }
+.upd__pick { display: grid; gap: var(--space-md); justify-items: start; padding: var(--space-xl); background: var(--color-plate); border: var(--rule-bar) solid var(--color-ink); box-shadow: var(--shadow-card); }
+.upd__pick h2 { font-size: var(--text-2xl); }
+.upd__pick > p:not([class]) { color: var(--color-ink-2); }
+.upd__mode { max-width: 60ch; padding-top: var(--space-sm); border-top: var(--rule-hair) solid var(--color-rule); color: var(--color-ink-2); }
+.upd__mode b { display: block; color: var(--color-ink); font-weight: 500; }
+.upd__pick .actions { margin-top: var(--space-xs); }
+.filebtn.is-off { opacity: 0.55; cursor: not-allowed; pointer-events: none; }
+.upd__facts li { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xs); }
+.upd__facts span { color: var(--color-ink-2); }
+.upd__status { max-width: 60ch; margin-top: var(--space-2xl); font: var(--display-weight) var(--text-title)/1.3 var(--font-display); letter-spacing: var(--tracking-display); }
+.upd__status:empty { display: none; }
+.upd__results { display: grid; gap: var(--space-2xl); margin-top: var(--space-xl); }
+.upd__fw { display: grid; gap: var(--space-2xs); max-width: 70ch; padding: var(--space-md) var(--space-lg); background: var(--color-paper-2); border-left: var(--rule-bar) solid var(--color-ink); }
+.upd__fw[data-state="old"] { background: var(--color-accent-soft); border-left-color: var(--color-accent); }
+.upd__fw h2 { font-size: var(--text-title); }
+.upd__head { display: grid; gap: var(--space-xs); margin-bottom: var(--space-md); }
+.upd__head h2, .upd__fold > summary h2 { max-width: none; font-size: var(--text-2xl); }
+.upd__head .lead, .upd__fold > summary .lead { max-width: 70ch; color: var(--color-ink-2); font-size: var(--text-md); }
+.upd__n { color: var(--color-muted); font-variant-numeric: tabular-nums; }
+.upd__fold > summary { display: flex; align-items: center; gap: var(--space-md); min-height: 44px; margin-bottom: var(--space-md); list-style: none; cursor: pointer; }
+.upd__fold > summary::-webkit-details-marker { display: none; }
+.upd__fold > summary::after { content: ""; flex: none; width: 10px; height: 10px; border-right: var(--rule-bar) solid currentColor; border-bottom: var(--rule-bar) solid currentColor; transform: translateY(-25%) rotate(45deg); }
+.upd__fold[open] > summary::after { transform: translateY(25%) rotate(-135deg); }
+.upd__fold > summary:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.upd__table td { vertical-align: top; }
+.upd__table td .code { font-size: var(--text-sm); overflow-wrap: anywhere; }
+.upd__table th.upd__tick, .upd__table td.upd__tick { width: 2.75rem; }
+.upd__tick input { width: 20px; height: 20px; margin: 4px 0 0; accent-color: var(--color-ink); cursor: pointer; }
+.upd__tick input:disabled { cursor: not-allowed; }
+.upd__plugin { display: flex; align-items: center; gap: var(--space-sm); font-weight: 500; }
+.upd__plugin .tv-icon { width: 32px; height: 32px; }
+.upd__plugin a { color: inherit; text-decoration: none; }
+.upd__plugin a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
+.upd__plugin a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.upd__table .muted { display: block; margin-top: var(--space-2xs); font-size: var(--text-sm); }
+.upd__notes { display: block; max-width: 48ch; color: var(--color-ink-2); font-size: var(--text-sm); }
+.upd__state { display: block; margin-top: var(--space-2xs); color: var(--color-muted); font-size: var(--text-sm); }
+.upd__state:empty { display: none; }
+.upd__state[data-state="updated"], .upd__state[data-state="added"], .upd__state[data-state="zipped"] { color: var(--color-success); font-weight: 500; }
+.upd__state[data-state="bad"] { color: var(--color-error); font-weight: 500; }
+.upd__copies { display: grid; gap: var(--space-2xs); margin: 0; padding: 0; list-style: none; font: 500 var(--text-sm)/1.5 var(--font-outlier); }
+.upd__bar { position: sticky; bottom: 0; z-index: var(--z-sticky); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-sm) var(--space-lg); padding: var(--space-md) 0; background: var(--color-paper); border-top: var(--rule-bar) solid var(--color-ink); }
+.upd__bar p { font-weight: 500; font-variant-numeric: tabular-nums; }
+.upd__zip { display: grid; gap: var(--space-lg); padding-top: var(--space-lg); border-top: var(--rule-bar) solid var(--color-ink); }
+.upd__zip .upd__head { margin-bottom: 0; }
+.upd__zip h3 { font-family: var(--font-body); font-weight: 500; letter-spacing: 0; }
+.upd__paths { display: grid; gap: var(--space-2xs); margin: 0; padding: 0; list-style: none; }
+.update-cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md) var(--space-lg); margin-top: var(--space-2xl); padding-top: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); }
+.update-cta p { color: var(--color-ink-2); }
+.banner__more { color: var(--color-ink-2); }
+@media (max-width: 60rem) {
+  .upd__start { grid-template-columns: minmax(0, 1fr); }
+  .upd__pick { padding: var(--space-lg); }
+  /* on a phone, a row is a block of labelled lines: the tick box sits beside the plugin's name, which leads the row */
+  .upd__table tr:has(> td.upd__tick) { position: relative; padding-left: calc(20px + var(--space-sm)); }
+  .upd__table td.upd__tick { position: absolute; left: 0; top: var(--space-md); padding: 0; }
+  .upd__table td.upd__tick::before, .upd__table td[data-col="plugin"]::before { content: none; }
+  .upd__table td[data-col="plugin"] { justify-content: flex-start; text-align: left; padding-bottom: var(--space-xs); }
+  .upd__notes { text-align: left; }
+}
 
 /* ---- the footer ---- */
 .foot { margin-top: var(--section-gap); padding-block: var(--space-3xl) var(--space-2xl); background: var(--color-paper-2); }
