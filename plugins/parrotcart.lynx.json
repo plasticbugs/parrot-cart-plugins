@@ -1,0 +1,91 @@
+{
+  "schema": 2,
+  "id": "parrotcart.lynx",
+  "name": "Lynx",
+  "version": "0.1.4",
+  "by": "Parrot Cart",
+  "description": "Emulator for the Atari Lynx handheld",
+  "repo": "plasticbugs/parrot-plugin-lynx",
+  "repo_id": 1503678665,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/Atari Lynx",
+  "opens": [
+    ".lnx",
+    ".zip"
+  ],
+  "uses": [
+    "usb-host",
+    "psram"
+  ],
+  "tags": [
+    "consoles"
+  ],
+  "works_with": [
+    "gamepad"
+  ],
+  "icon": "007ea5e7a57e0000",
+  "file_icon": "f88c86828282fe00",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-lynx/blob/v0.1.4/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-lynx/tree/v0.1.4",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-lynx/blob/v0.1.4/README.md",
+  "release": {
+    "tag": "v0.1.4",
+    "url": "https://github.com/plasticbugs/parrot-plugin-lynx/releases/tag/v0.1.4",
+    "published": "2026-12-19"
+  },
+  "download": {
+    "name": "LYNX.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-lynx/releases/download/v0.1.4/LYNX.CVP",
+    "size": 193048,
+    "sha256": "16b3fa22df22bc8299e2d9561a7dbf00504734b226c3724f61e0b2afe374ef0a"
+  },
+  "image": {
+    "size": 188672,
+    "sha256": "467bd0efe699212b139e96670a594b1b03075ba87f71677a597eff238f8ebf65",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 3864,
+      "sha256": "89d92e5520ac47b4f5cb69776a7d27a9e81af57814fd8d8604ba82d9ee9c3b67",
+      "lines": 176
+    },
+    "web": {
+      "file": "README.md",
+      "size": 3759,
+      "sha256": "74c690212b36ddcc83453ef6d1ec59a38d071216bac208747e9cb09580b5693b",
+      "url": "https://github.com/plasticbugs/parrot-plugin-lynx/blob/v0.1.4/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 1476,
+      "sha256": "8cbb468067d4d7d6f0c0047c93f5bf45cd9b57e8548cace450ef934169d18930"
+    },
+    {
+      "file": "screenshot-2.png",
+      "size": 550,
+      "sha256": "9277c33047496b531f1f770449fad43da33a8538abe2cd20b7982ffec992eb89"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.4",
+      "url": "https://github.com/plasticbugs/parrot-plugin-lynx/releases/tag/v0.1.4",
+      "published": "2026-12-19",
+      "version": "0.1.4",
+      "notes": "The first release. Lynx plays Atari Lynx games on the ColecoVision. It's a test version: most games play, some slower than on a Lynx.\n\n- It needs the Lynx's boot ROM as `/BIOS/lynxboot.img`. No ROMs or games come with it.\n- Put games in `/Atari Lynx` as .lnx files, or zipped, and press A on one to play it.\n- The picture is at the Lynx's size in the middle of the screen. Keypad 3 (X on a USB pad) makes it bigger, and back.\n- Keypad 4 (Y on a USB pad) turns the picture for games played with the Lynx on its side, such as Klax. A game whose .lnx file says it's played on its side starts turned.\n- Each game starts at the size and turn it had last time. They're kept in `/Atari Lynx/LYNX.SAV`.\n- USB pads work, through a powered USB hub.\n- Not yet: games that save to the EEPROM don't save, and sampled sound (speech, drums) isn't played. Tones and noise are.\n\nIt's made with Handy by K. Wilkins (zlib), the NES plugin's picture encoder (LGPL-2.1), TinyUSB (MIT) and OGX-Mini's Xbox pad drivers (MIT). The plugin is under the MIT license, except Handy (zlib) and the picture encoder (LGPL-2.1). The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-lynx/tree/v0.1.4"
+    }
+  ],
+  "added": "2026-12-19",
+  "updated": "2026-12-19",
+  "submission": null,
+  "credits": "Handy, the Lynx emulator, by K. Wilkins, zlib, altered for the cart (vendor/handy/VENDORED.md):; The picture encoder (lib/nescv), from the Parrot Cart NES plugin, by the Parrot Cart contributors, GNU LGPL 2.1:; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by\u2026"
+}
