@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.nes",
   "name": "NES",
-  "version": "0.5.1",
+  "version": "0.6.0",
   "by": "Parrot Cart",
   "description": "Emulator for Nintendo's 8-bit console",
   "repo": "plasticbugs/parrot-plugin-nes",
@@ -28,45 +28,45 @@
   "license": {
     "spdx": "LGPL-2.1",
     "name": "GNU Lesser General Public License v2.1",
-    "url": "https://github.com/plasticbugs/parrot-plugin-nes/blob/v0.5.1/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-nes/blob/v0.6.0/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-nes/tree/v0.5.1",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-nes/blob/v0.5.1/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-nes/tree/v0.6.0",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-nes/blob/v0.6.0/README.md",
   "release": {
-    "tag": "v0.5.1",
-    "url": "https://github.com/plasticbugs/parrot-plugin-nes/releases/tag/v0.5.1",
-    "published": "2026-12-13"
+    "tag": "v0.6.0",
+    "url": "https://github.com/plasticbugs/parrot-plugin-nes/releases/tag/v0.6.0",
+    "published": "2026-12-19"
   },
   "download": {
     "name": "NES.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-nes/releases/download/v0.5.1/NES.CVP",
-    "size": 208847,
-    "sha256": "cca420d1fa8b200835e2aea8f161845295c74f4eb0eec55cc6f6f9fb2ea4ff25"
+    "url": "https://github.com/plasticbugs/parrot-plugin-nes/releases/download/v0.6.0/NES.CVP",
+    "size": 213288,
+    "sha256": "1431f4fc2fb0245ebaaf891b321e4b8341ac82f5d9ca3164110d9529441a2ddb"
   },
   "image": {
-    "size": 205568,
-    "sha256": "409cb067db643aa730377356b5814c32022e8eb03c6f7d12717cdf3fca164b62",
+    "size": 208640,
+    "sha256": "dfb38de7442c31594c430ab4b44f9ffbb488ee06b9ce301ee7714a815dd7eeec",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2767,
-      "sha256": "8e8c971b84a7be116b1d9abc656d634550365269e76a1017c00dbb6c907447c5",
-      "lines": 131
+      "size": 4136,
+      "sha256": "1529c3b2f20ebb884623b949245c74aef2220ec2548449616a7e2a800b58ea15",
+      "lines": 181
     },
     "web": {
       "file": "README.md",
-      "size": 3438,
-      "sha256": "1aeeb84db246220a81b6842ea8580f608f395a45ded8d6514dd05e1414ac59c3",
-      "url": "https://github.com/plasticbugs/parrot-plugin-nes/blob/v0.5.1/README.md"
+      "size": 4725,
+      "sha256": "5bd815b5e2718546aae1a11ec2f59cc897a9ce3a84a407c20fde5b37e65a6b71",
+      "url": "https://github.com/plasticbugs/parrot-plugin-nes/blob/v0.6.0/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1422,
-      "sha256": "7acf553339d941c2727b3865ac3aad84cc4e767c7e8d0d0c5fd06fbddc2b7e4d"
+      "size": 1423,
+      "sha256": "06a785a8bb11df1a430aa0fec115ab2e45edc1cae7f82223d480d5f7007553eb"
     },
     {
       "file": "screenshot-2.png",
@@ -75,6 +75,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.6.0",
+      "url": "https://github.com/plasticbugs/parrot-plugin-nes/releases/tag/v0.6.0",
+      "published": "2026-12-19",
+      "version": "0.6.0",
+      "notes": "Changes since 0.5.1:\n\n- Battery saves. A game with a battery keeps its save in a .sav file next to the .nes file, with the same name. It's the plain battery RAM, so saves move between the cart and emulators or flash carts.\n- The save is written a second or two after the game changes it, and again when you go back to the menu. Wait a few seconds after saving before you turn the console off, or press RESET first.\n- If the power goes off while a save is being written, the last good save is kept. /NES/Saves.jnl does this, so leave it on the card.\n- Save states. Hold keypad 7 for a second to save the game's state, and keypad 9 to load it. On a USB pad, hold ZL to save and ZR to load. Each game has one state, in a .state file next to the .nes file.\n- On a USB pad, the left face button (Y on a Nintendo pad) puts the view back, and the top one (X) switches the scrolling. ZL and ZR used to do this.\n- A state loads only in the version of the plugin that saved it.\n\nIt's made with QuickNES by Shay Green (blargg), from the frank-nes fork (LGPL-2.1-or-later), emu2413 by Mitsutaka Okazaki, TinyUSB (MIT) and OGX-Mini's Xbox pad drivers (MIT). The plugin is under the LGPL-2.1. The README and THIRD-PARTY.md have the full credits, and the source below has the changes made to QuickNES.\n\nSource: https://github.com/plasticbugs/parrot-plugin-nes/tree/v0.6.0"
+    },
     {
       "tag": "v0.5.1",
       "url": "https://github.com/plasticbugs/parrot-plugin-nes/releases/tag/v0.5.1",
@@ -119,7 +126,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-12-13",
+  "updated": "2026-12-19",
   "submission": null,
   "credits": "QuickNES, from NesEmu 0.7.0 by Shay Green (blargg), in the frank-nes fork, under the LGPL-2.1-or-later. The source is at https://github.com/rh1tech/frank-nes; emu2413 by Mitsutaka Okazaki, changed for VRC7 by xodnizel, under its own permissive license.; TinyUSB by Ha Thach, under the MIT license. T\u2026"
 }
