@@ -1,0 +1,92 @@
+{
+  "schema": 2,
+  "id": "parrotcart.channelf",
+  "name": "Channel F",
+  "version": "0.1.0",
+  "by": "Parrot Cart",
+  "description": "Emulator for the Fairchild Channel F console",
+  "repo": "plasticbugs/parrot-plugin-channelf",
+  "repo_id": 1503678988,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/Channel F",
+  "opens": [
+    ".chf",
+    ".bin",
+    ".zip"
+  ],
+  "uses": [
+    "usb-host",
+    "standalone"
+  ],
+  "tags": [
+    "consoles"
+  ],
+  "works_with": [
+    "gamepad"
+  ],
+  "icon": "7e3c1818183c3c3c",
+  "file_icon": "ff81bdbd8181e700",
+  "license": {
+    "spdx": "GPL-2.0",
+    "name": "GNU General Public License v2.0",
+    "url": "https://github.com/plasticbugs/parrot-plugin-channelf/blob/v0.1.0/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-channelf/tree/v0.1.0",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-channelf/blob/v0.1.0/README.md",
+  "release": {
+    "tag": "v0.1.0",
+    "url": "https://github.com/plasticbugs/parrot-plugin-channelf/releases/tag/v0.1.0",
+    "published": "2026-12-19"
+  },
+  "download": {
+    "name": "CHANF.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-channelf/releases/download/v0.1.0/CHANF.CVP",
+    "size": 116682,
+    "sha256": "1867442afdff1adaa66c4851168eec06708f0d652af029d2ce7fe39947208856"
+  },
+  "image": {
+    "size": 113408,
+    "sha256": "9fdab411d316d5f6ac001f8a3bce3da818d8a3c08d7f3e50b19c6f3f39402e24",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 2762,
+      "sha256": "b04fe04ef1210041c93b61486318086de6c7715f95091dfcb54ce03bc352d88c",
+      "lines": 122
+    },
+    "web": {
+      "file": "README.md",
+      "size": 5999,
+      "sha256": "82fbf23a499ad63a17fab6a25cb00f8461d701e15323bc6a263ab325348ffbe5",
+      "url": "https://github.com/plasticbugs/parrot-plugin-channelf/blob/v0.1.0/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 1306,
+      "sha256": "52ea0db5212b6d3f2a438b85484dfe2d2081c882d76c400b9faad2e7aafb7a00"
+    },
+    {
+      "file": "screenshot-2.png",
+      "size": 534,
+      "sha256": "b9478fec3d4c4c45c4fa37132af14202a131baa4dea5faf1bef1489cc114f390"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.0",
+      "url": "https://github.com/plasticbugs/parrot-plugin-channelf/releases/tag/v0.1.0",
+      "published": "2026-12-19",
+      "version": "0.1.0",
+      "notes": "The first release. Channel F plays Channel F cartridges on the ColecoVision, and the Hockey and Tennis games built into the Channel F when no game is picked.\n\n- It needs the Channel F's BIOS, its two halves, in `/BIOS` as `sl31253.bin` and `sl31254.bin`. MAME's `channelf.zip` or No-Intro's BIOS zips work too. No ROMs or games come with it.\n- Put games in `/Channel F` as .bin or .chf files, or No-Intro's zips, and press A on one to play it.\n- Controller 1 is player 1's hand controller and controller 2 is player 2's. The stick moves the knob, the fire buttons push it down and pull it up, and keypad 7 and 9 twist it. Keypad 1 to 4 are the console's TIME, HOLD, MODE and START buttons.\n- USB pads work too, through a powered USB hub.\n- It doesn't play the 256K multi-cartridges, and its BIOS is the American one.\n\nIt's made from MAME 0.288's Channel F (GPL-2.0-or-later) and F8 (BSD 3-Clause), with TinyUSB (MIT) and OGX-Mini's Xbox pad drivers (MIT). The plugin is under the GPL-2.0-or-later. The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-channelf/tree/v0.1.0"
+    }
+  ],
+  "added": "2026-12-19",
+  "updated": "2026-12-19",
+  "submission": null,
+  "credits": "The Channel F, from MAME 0.288's channelf driver, by Juergen Buchmueller, Frank Palazzolo and Sean Riddle, GPL-2.0-or-later:; The F8 processor, from MAME 0.288's F8, by Juergen Buchmueller, BSD 3-Clause:; The cartridges' boards, from MAME 0.288's Channel F slot, by Fabio Priuli, BSD 3-Clause:; Parr\u2026"
+}
