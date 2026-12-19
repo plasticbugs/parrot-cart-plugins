@@ -1,0 +1,93 @@
+{
+  "schema": 2,
+  "id": "parrotcart.astrocade",
+  "name": "Astrocade",
+  "version": "0.1.0",
+  "by": "Parrot Cart",
+  "description": "Emulator for the Bally Astrocade console",
+  "repo": "plasticbugs/parrot-plugin-astrocade",
+  "repo_id": 1503793302,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/Astrocade",
+  "opens": [
+    ".bin",
+    ".zip"
+  ],
+  "uses": [
+    "usb-host",
+    "standalone"
+  ],
+  "tags": [
+    "consoles"
+  ],
+  "works_with": [
+    "gamepad",
+    "keyboard",
+    "mouse"
+  ],
+  "icon": "307830787c7a7878",
+  "file_icon": "00ff81a581bdff00",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-astrocade/blob/v0.1.0/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-astrocade/tree/v0.1.0",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-astrocade/blob/v0.1.0/README.md",
+  "release": {
+    "tag": "v0.1.0",
+    "url": "https://github.com/plasticbugs/parrot-plugin-astrocade/releases/tag/v0.1.0",
+    "published": "2026-12-19"
+  },
+  "download": {
+    "name": "ASTRO.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-astrocade/releases/download/v0.1.0/ASTRO.CVP",
+    "size": 214976,
+    "sha256": "02d2fc849e457fc79a283f292c49e70327ffb905c61283554bf509038f2dcdc5"
+  },
+  "image": {
+    "size": 210688,
+    "sha256": "c5b83d635cdce15b0c5c355de9e0d6564a0f2049454e576f89907897f25d2368",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 3776,
+      "sha256": "4010a593266ef23c328abea7a1e646a714ce542c2dea420fda14ffd06ae292cf",
+      "lines": 173
+    },
+    "web": {
+      "file": "README.md",
+      "size": 5583,
+      "sha256": "b73037b704a426c121430e2f90c0f47ce26d089d18b8cb974a7f5a5a4c7aba57",
+      "url": "https://github.com/plasticbugs/parrot-plugin-astrocade/blob/v0.1.0/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 1297,
+      "sha256": "64b115a7ee7779ceba300867c6877eb109ad8cbbf8a620808b734d695f625aac"
+    },
+    {
+      "file": "screenshot-2.png",
+      "size": 549,
+      "sha256": "ee3e44f085849f4e97f390c2f92c9d0d86bae65db1c9ff417a236e7adfd27f93"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.0",
+      "url": "https://github.com/plasticbugs/parrot-plugin-astrocade/releases/tag/v0.1.0",
+      "published": "2026-12-19",
+      "version": "0.1.0",
+      "notes": "The first release. Astrocade plays Bally Astrocade cartridges on the ColecoVision, and the four games built into the Astrocade when no cartridge is picked: Gunfight, Checkmate, Calculator and Scribbling.\n\n- It needs the Astrocade's BIOS as `/BIOS/astro.bin` (8K). No ROMs or games come with it.\n- Put cartridges in `/Astrocade` as .bin files of up to 8K, or a .zip with one in it, and press A on one to play it.\n- Two players, on the controllers or USB pads, with the knob, the trigger and all 24 keys. Keypad \\* then a key gives the keys the controller doesn't have.\n- A USB keyboard is the keypad, and a USB mouse turns player 1's knob. Pads, a keyboard and a mouse need a powered USB hub.\n- The Astrocade's 256 colours become the console's 15, and two pixels across become three on the TV.\n\nIt's made from MAME 0.288's Astrocade and Z80 (BSD 3-Clause), with the NES plugin's picture encoder (LGPL-2.1), TinyUSB (MIT) and OGX-Mini's Xbox pad drivers (MIT). The plugin is under the MIT license, with the MAME parts under BSD 3-Clause and the encoder under LGPL-2.1. The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-astrocade/tree/v0.1.0"
+    }
+  ],
+  "added": "2026-12-19",
+  "updated": "2026-12-19",
+  "submission": null,
+  "credits": "The Astrocade, from MAME 0.288's astrocde driver, by Nicola Salmoria, Mike Coates, Frank Palazzolo, Aaron Giles and Dirk Best, its sound by Aaron Giles and Frank Palazzolo, its controllers by Ryan Holtz, BSD 3-Clause:; The Z80, from MAME 0.288, by Juergen Buchmueller and Andrei I. Holub, BSD 3-Clau\u2026"
+}
