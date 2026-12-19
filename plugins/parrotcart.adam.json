@@ -1,0 +1,84 @@
+{
+  "schema": 2,
+  "id": "parrotcart.adam",
+  "name": "ADAM",
+  "version": "0.1.1",
+  "by": "Parrot Cart",
+  "description": "Emulator for the Coleco ADAM computer",
+  "repo": "plasticbugs/parrot-plugin-adam",
+  "repo_id": 1502943286,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/ADAM",
+  "opens": [
+    ".dsk",
+    ".ddp",
+    ".col",
+    ".rom"
+  ],
+  "uses": [
+    "usb-host",
+    "psram",
+    "standalone"
+  ],
+  "tags": [
+    "computers"
+  ],
+  "works_with": [
+    "gamepad",
+    "keyboard"
+  ],
+  "icon": "7e42427e00ffabff",
+  "file_icon": "3c4299a5a599423c",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-adam/blob/v0.1.1/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-adam/tree/v0.1.1",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-adam/blob/v0.1.1/README.md",
+  "release": {
+    "tag": "v0.1.1",
+    "url": "https://github.com/plasticbugs/parrot-plugin-adam/releases/tag/v0.1.1",
+    "published": "2026-12-19"
+  },
+  "download": {
+    "name": "ADAM.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-adam/releases/download/v0.1.1/ADAM.CVP",
+    "size": 231362,
+    "sha256": "2189816cd27d2010361f21e9dffdee955ba3c0b5198b81a4260e40886df3136c"
+  },
+  "image": {
+    "size": 228096,
+    "sha256": "c8acfed4ac70c71ebeb8733c6bfca86d4260a79414690f526991ef333d2631f4",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 2754,
+      "sha256": "4b0a6422367d6d5a219c0bdca38b91bf6df5e6fb43933772758251dab40fe321",
+      "lines": 130
+    },
+    "web": {
+      "file": "README.md",
+      "size": 4590,
+      "sha256": "dc391ed5577c0a2d1f452830c289916828afad8e9b53e53d5efe23972e833702",
+      "url": "https://github.com/plasticbugs/parrot-plugin-adam/blob/v0.1.1/README.md"
+    }
+  },
+  "screenshots": [],
+  "history": [
+    {
+      "tag": "v0.1.1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-adam/releases/tag/v0.1.1",
+      "published": "2026-12-19",
+      "version": "0.1.1",
+      "notes": "The first release. ADAM is a Coleco ADAM that plays ADAM disks, data packs and cartridges on a ColecoVision.\n\n- It needs MAME's `adam.zip` in `/BIOS`. The cart asks for it if it isn't there. No ROMs, disks or games come with it.\n- Put disks (.dsk), data packs (.ddp) and cartridges (.col, .rom) in `/ADAM` and press A on one to start it. Started on its own, it goes to SmartWriter.\n- What the ADAM writes to a disk or data pack is saved in its file on the card.\n- It's an ADAM with 64K, the 64K memory expander and the Super Game Module's sound chip. Cartridges can be up to 4 MB.\n- With MAME's `sp0256-al2.bin` in `/BIOS` too, the speech card talks, as in Beyond Trek.\n- A USB keyboard is the ADAM's keyboard. The controllers and USB pads are its joysticks and keypads.\n- F10 on the keyboard, or Home on a pad, opens the plugin's menu. There you change disks and the cartridge, reset, and pick the timing.\n\nSource: https://github.com/plasticbugs/parrot-plugin-adam/tree/v0.1.1"
+    }
+  ],
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "submission": null,
+  "credits": "The ADAM follows MAME 0.288's adam driver, by Curt Coder, BSD 3-Clause:; Z80: MAME's, by Juergen Buchmueller and Andrei I. Holub, BSD 3-Clause:; SP0256 speech chip: MAME's, by Joseph Zbiciak and Tim Lindner, BSD 3-Clause:; Parrot Cart plugin template, SDK and libraries, by the Parrot Cart contribut\u2026"
+}
