@@ -846,7 +846,7 @@ def update_page(entries, config):
 <h3>{T.html("update.zip.files_title")}</h3>
 <ul class="upd__paths" data-zip-files></ul>
 </div>
-<div class="upd__bar" data-bar hidden><p data-ticked></p><button type="button" class="btn" data-go></button></div>
+<div class="upd__bar" data-bar hidden><div class="upd__toast" data-toast aria-hidden="true" hidden><p data-toast-text></p><button type="button" class="upd__toast-x" data-toast-x tabindex="-1" title="{T.html("update.toast.close")}">&times;</button></div><p data-ticked></p><button type="button" class="btn" data-go></button></div>
 </div>
 <template data-icon>{tvscreen.icon_svg("00" * 8, "m")}</template>
 </div>

@@ -227,7 +227,14 @@ try {
   await js(`await ParrotUpdate.go()`);
   await until(`/Done|didn/.test(document.querySelector('[data-status]').textContent)`, 'the update finishes', 120000);
   console.log('     ' + await js(`return document.querySelector('[data-status]').textContent`));
+  const note = await js(`const t = document.querySelector('[data-toast]'), r = t.getBoundingClientRect(), b = document.querySelector('[data-go]').getBoundingClientRect();
+    return { shown: !t.hidden, same: t.querySelector('[data-toast-text]').textContent === document.querySelector('[data-status]').textContent,
+      state: t.dataset.state, onScreen: r.top >= 0 && r.bottom <= innerHeight, overButton: r.bottom <= b.top && b.top - r.bottom < 80 }`);
+  ok(note.shown && note.same && note.state === 'ok', 'a note over the update button says what the status line says');
+  ok(note.onScreen && note.overButton, 'the note is on screen, just over the update button');
   await shot('03-updated-chrome');
+  await js(`document.querySelector('[data-toast-x]').click()`);
+  ok(await js(`return document.querySelector('[data-toast]').hidden`), 'the note closes with its x');
 
   // what's on the card now: every file, by its bytes
   const after = await js(`const out = {};
@@ -264,6 +271,7 @@ try {
 
   await js(`document.querySelector('[data-again]').click()`);
   await until(`!document.querySelector('[data-results]').hidden && /found/.test(document.querySelector('[data-status]').textContent)`, 'the card is checked again');
+  ok(await js(`return document.querySelector('[data-toast]').hidden`), 'checking the card again leaves no note');
   const again = await lists();
   ok(again.updates.length === 0, 'checked again: no updates left');
   ok(again.current.length === before.current.length + before.updates.length + adding.length, 'checked again: they are up to date');
@@ -311,6 +319,10 @@ try {
   await js(`await ParrotUpdate.go()`);
   await until(`!document.querySelector('[data-zip]').hidden || /no zip/.test(document.querySelector('[data-status]').textContent)`, 'the zip is made', 120000);
   console.log('     ' + await js(`return document.querySelector('[data-status]').textContent`));
+  const zipNote = await js(`const t = document.querySelector('[data-toast]'), r = t.getBoundingClientRect(), b = document.querySelector('[data-go]').getBoundingClientRect();
+    return { shown: !t.hidden, same: t.querySelector('[data-toast-text]').textContent === document.querySelector('[data-status]').textContent,
+      state: t.dataset.state, onScreen: r.top >= 0 && r.bottom <= innerHeight, overButton: r.bottom <= b.top && b.top - r.bottom < 80 }`);
+  ok(zipNote.shown && zipNote.same && zipNote.state === 'ok' && zipNote.onScreen, 'a note over the button says the zip is ready');
   await shot('07-zip-ready-safari');
   await js(`document.querySelector('[data-zip-link]').click()`);
   let zip;

@@ -560,6 +560,11 @@ folder = "Goes in"
 id = "ID"
 why = "Problem"
 
+[update.toast]
+# The note that pops up over the update button when the update is done
+# (it says what the line at the top of the page says): its close button
+close = "Close"
+
 [update.zip]
 # In Safari and Firefox, after the zip is made: the heading, the button, the
 # steps, and the heading over the list of files in the zip

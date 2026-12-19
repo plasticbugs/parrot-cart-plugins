@@ -53,6 +53,25 @@
   // ---- the page ----
 
   const status = (s) => { $('[data-status]').textContent = s; };
+
+  // The note over the update button: what the status line at the top says,
+  // where the eye is when an update ends. The status line is the one screen
+  // readers hear, so the note is hidden from them.
+  const toast = $('[data-toast]');
+  let toastTimer = 0;
+  const toastOff = () => { clearTimeout(toastTimer); toast.hidden = true; };
+  const toastLater = (ms) => { clearTimeout(toastTimer); toastTimer = setTimeout(toastOff, ms); };
+  function pop(s, bad) {
+    status(s);
+    if (!s) return;
+    $('[data-toast-text]').textContent = s;
+    toast.dataset.state = bad ? 'bad' : 'ok';
+    toast.hidden = false;
+    toast.classList.remove('is-in');
+    void toast.offsetWidth;                 // so the slide plays again for a second note
+    toast.classList.add('is-in');
+    toastLater(8000);
+  }
   const canWrite = typeof window.showDirectoryPicker === 'function';
   const canRead = 'webkitdirectory' in document.createElement('input');
   let mode = canWrite ? 'write' : canRead ? 'zip' : 'none';
@@ -180,6 +199,7 @@
     if (busy) return;
     busy = true;
     lock(true);
+    toastOff();
     $('[data-results]').hidden = true;
     try {
       const { reg, fw } = await data;
@@ -340,7 +360,7 @@
     const root = card.picked;
     if (await root.queryPermission({ mode: 'readwrite' }) !== 'granted'
         && await root.requestPermission({ mode: 'readwrite' }) !== 'granted') {
-      status(words('fail_permission'));
+      pop(words('fail_permission'), true);
       return;
     }
     let ok = 0, failed = 0;
@@ -370,8 +390,8 @@
         failed++;
       }
     }
-    status([ok === 1 ? words('done_one') : ok ? words('done', { count: ok }) : '',
-      failed ? words('done_failed', { count: failed }) : ''].filter(Boolean).join(' '));
+    pop([ok === 1 ? words('done_one') : ok ? words('done', { count: ok }) : '',
+      failed ? words('done_failed', { count: failed }) : ''].filter(Boolean).join(' '), failed > 0);
   }
 
   let zipUrl = null;
@@ -386,7 +406,7 @@
         mark(it, e.key || 'fail_download', null, true);
       }
     }
-    if (!files.length) { status(words('zip_none')); return; }
+    if (!files.length) { pop(words('zip_none'), true); return; }
     if (zipUrl) URL.revokeObjectURL(zipUrl);
     zipUrl = URL.createObjectURL(new Blob(C.zip(files, new Date()), { type: 'application/zip' }));
     const day = new Date();
@@ -397,8 +417,8 @@
     $('[data-zip-files]').replaceChildren(...files.map((f) => el('li', {}, code(f.path))));
     $('[data-zip]').hidden = false;
     const failed = items.length - files.length;
-    status([files.length === 1 ? words('zip_one') : words('zip', { count: files.length }),
-      failed ? words('done_failed', { count: failed }) : ''].filter(Boolean).join(' '));
+    pop([files.length === 1 ? words('zip_one') : words('zip', { count: files.length }),
+      failed ? words('done_failed', { count: failed }) : ''].filter(Boolean).join(' '), failed > 0);
     $('[data-zip]').scrollIntoView({ block: 'start', behavior: 'smooth' });
     link.focus({ preventScroll: true });
   }
@@ -441,6 +461,10 @@
     else input.click();
   });
   $('[data-go]').addEventListener('click', go);
+  $('[data-toast-x]').addEventListener('click', toastOff);
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !toast.hidden) toastOff(); });
+  toast.addEventListener('mouseenter', () => clearTimeout(toastTimer));
+  toast.addEventListener('mouseleave', () => { if (!toast.hidden) toastLater(4000); });
 
   showMode();
   status(mode === 'none' ? '' : words('loading'));
