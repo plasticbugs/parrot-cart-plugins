@@ -498,6 +498,13 @@ main:has(> .band:last-child) + .foot { margin-top: 0; border-top: var(--rule-hai
 .foot .fine { margin-top: var(--space-2xl); padding-top: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule); color: var(--color-muted); font-size: var(--text-sm); max-width: none; }
 .foot .fine + .fine { margin-top: var(--space-xs); padding-top: 0; border-top: 0; }
 
+/* below this the header's links don't fit beside the wordmark: they get a row of their own under it */
+@media (max-width: 76rem) {
+  .slab .container { flex-wrap: wrap; row-gap: 0; padding-block: var(--space-xs); }
+  .slab nav { flex: 1 1 100%; min-width: 0; order: 3; margin-left: 0; }
+  .slab__shop { order: 2; margin-left: auto; }
+  .slab nav ul { flex-wrap: wrap; row-gap: 0; }
+}
 @media (max-width: 60rem) {
   .slab .container { flex-wrap: wrap; row-gap: 0; padding-block: var(--space-xs); }
   .slab nav ul { gap: var(--space-md); }

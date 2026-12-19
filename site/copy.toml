@@ -676,6 +676,7 @@ home_label = "Parrot Cart plugins home"
 nav_label = "Main"
 # The menu at the top right
 nav_plugins = "Plugins"
+nav_update = "Update your SD card"
 nav_install = "Install"
 nav_converter = "Movie converter"
 nav_developers = "Developers"

@@ -129,6 +129,7 @@ def slab(pre, current, config):
             f'><img src="{pre}assets/parrot-cart-mark.svg" width="24" height="28" alt="">{T.html("header.wordmark")}</a>'
             f'<nav aria-label="{T.attr("header.nav_label")}"><ul>'
             + link(f"{pre}plugins/", T.html("header.nav_plugins"), "plugins")
+            + link(f"{pre}update/", T.html("header.nav_update"), "update")
             + link(f"{pre}index.html#install", T.html("header.nav_install"), "install")
             + link(f"{pre}converter/", T.html("header.nav_converter"), "converter")
             + link(f"{pre}developers/", T.html("header.nav_developers"), "developers")
