@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.docastle",
   "name": "Mr. Do's Castle",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "by": "Parrot Cart",
   "description": "Emulator for the 1983 hammer-swinging castle arcade game",
   "repo": "plasticbugs/parrot-plugin-docastle",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": null,
     "name": "See the LICENSE file",
-    "url": "https://github.com/plasticbugs/parrot-plugin-docastle/blob/v0.1.9/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-docastle/blob/v0.1.10/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-docastle/tree/v0.1.9",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-docastle/blob/v0.1.9/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-docastle/tree/v0.1.10",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-docastle/blob/v0.1.10/README.md",
   "release": {
-    "tag": "v0.1.9",
-    "url": "https://github.com/plasticbugs/parrot-plugin-docastle/releases/tag/v0.1.9",
-    "published": "2026-12-02"
+    "tag": "v0.1.10",
+    "url": "https://github.com/plasticbugs/parrot-plugin-docastle/releases/tag/v0.1.10",
+    "published": "2026-12-19"
   },
   "download": {
     "name": "DOCASTLE.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-docastle/releases/download/v0.1.9/DOCASTLE.CVP",
-    "size": 258046,
-    "sha256": "60f7470c047bf4c20729653155f586a0cfc1d9f2693889af76c96b59d77cf867"
+    "url": "https://github.com/plasticbugs/parrot-plugin-docastle/releases/download/v0.1.10/DOCASTLE.CVP",
+    "size": 260350,
+    "sha256": "1def28a2cad39794ff32442af52d6761fc357afe5bf170b991f30a7fecec8b44"
   },
   "image": {
-    "size": 254464,
-    "sha256": "9edd30e7f0ac7a86492bf85fdc6010b8785121c4099a69db90aac42a7981549d",
+    "size": 256768,
+    "sha256": "4e474d1e4d9d8c4027912a8d4e30a180b5d31e674fa3542240960b2e73b5fd49",
     "kind": "sram"
   },
   "readme": {
@@ -56,7 +56,7 @@
       "file": "README.md",
       "size": 6935,
       "sha256": "5fad64ae6bef4c00b945843e7749846c83cd79c7430f1bc94866212451124c35",
-      "url": "https://github.com/plasticbugs/parrot-plugin-docastle/blob/v0.1.9/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-docastle/blob/v0.1.10/README.md"
     }
   },
   "screenshots": [
@@ -67,6 +67,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.10",
+      "url": "https://github.com/plasticbugs/parrot-plugin-docastle/releases/tag/v0.1.10",
+      "published": "2026-12-19",
+      "version": "0.1.10",
+      "notes": "Changes since 0.1.9:\n\n- The Switch 2 Pro Controller works, plugged in with a cable. It needs cart firmware 1.17 or later, which knows the pad.\n- New USB pads work as soon as the cart's firmware knows them (firmware 1.17 and later), without a new version of this plugin.\n- When the cart's light is turned off in the menu (firmware 1.18), it stays off while you play.\n- ROM sets stored on the card in more than 1,024 pieces open now.\n- The plugin is smaller, to make room for these changes.\n\nSource: https://github.com/plasticbugs/parrot-plugin-docastle/tree/v0.1.10"
+    },
     {
       "tag": "v0.1.9",
       "url": "https://github.com/plasticbugs/parrot-plugin-docastle/releases/tag/v0.1.9",
@@ -97,7 +104,7 @@
     }
   ],
   "added": "2026-11-29",
-  "updated": "2026-12-02",
+  "updated": "2026-12-18",
   "submission": null,
   "credits": "MAME 0.288: the docastle driver (Brad Oliver, Nicola Salmoria and others), the HD6845S, the SN76489A, the TMS1025, the input merger, the screen's timing, the Z80 (Juergen Buchmueller, Andrei I. Holub) and the scheduler (Aaron Giles), BSD 3-Clause:; Parrot Cart plugin template and SDK, by the Parrot\u2026"
 }
