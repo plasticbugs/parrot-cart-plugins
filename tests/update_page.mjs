@@ -224,8 +224,19 @@ try {
   await tickByName(adding);
   const ticked = await js(`return document.querySelector('[data-ticked]').textContent`);
   ok(ticked === `${before.updates.length + adding.length} plugins ticked`, `the bar counts the ticks: ${ticked}`);
-  await js(`await ParrotUpdate.go()`);
+  // while it works: a spinner in the button and no note yet (on a slow network, so there's time to look)
+  await cdp('Network.enable');
+  await cdp('Network.emulateNetworkConditions', { offline: false, latency: 0, downloadThroughput: 256 * 1024, uploadThroughput: -1 });
+  const spin = await js(`ParrotUpdate.go(); const b = document.querySelector('[data-go]');
+    return { busy: b.classList.contains('is-busy') && b.getAttribute('aria-busy') === 'true', spinner: !!b.querySelector('.upd__spin'),
+      text: b.textContent, note: !document.querySelector('[data-toast]').hidden }`);
+  ok(spin.busy && spin.spinner && spin.text === 'Updating the SD card' && !spin.note, `a spinner in the button while it works: ${spin.text}`);
+  await shotOf('[data-bar]', '02b-working-chrome', 24);
+  await cdp('Network.emulateNetworkConditions', { offline: false, latency: 0, downloadThroughput: -1, uploadThroughput: -1 });
   await until(`/Done|didn/.test(document.querySelector('[data-status]').textContent)`, 'the update finishes', 120000);
+  const idle = await js(`const b = document.querySelector('[data-go]');
+    return { busy: b.classList.contains('is-busy') || b.hasAttribute('aria-busy') || !!b.querySelector('.upd__spin'), text: b.textContent }`);
+  ok(!idle.busy && idle.text === 'Update the SD card', 'the spinner stops when the note pops up');
   console.log('     ' + await js(`return document.querySelector('[data-status]').textContent`));
   const note = await js(`const t = document.querySelector('[data-toast]'), r = t.getBoundingClientRect(), b = document.querySelector('[data-go]').getBoundingClientRect();
     return { shown: !t.hidden, same: t.querySelector('[data-toast-text]').textContent === document.querySelector('[data-status]').textContent,
@@ -316,8 +327,11 @@ try {
   ok(await js(`return document.querySelector('[data-go]').textContent === 'Make the zip'`), 'the button makes a zip');
   await tickByName(adding.slice(0, 1));
   await shot('06-checked-safari');
-  await js(`await ParrotUpdate.go()`);
+  const zipSpin = await js(`ParrotUpdate.go(); const b = document.querySelector('[data-go]');
+    return { spinner: b.classList.contains('is-busy') && !!b.querySelector('.upd__spin'), text: b.textContent }`);
+  ok(zipSpin.spinner && zipSpin.text === 'Making the zip', `a spinner while the zip is made: ${zipSpin.text}`);
   await until(`!document.querySelector('[data-zip]').hidden || /no zip/.test(document.querySelector('[data-status]').textContent)`, 'the zip is made', 120000);
+  ok(await js(`const b = document.querySelector('[data-go]'); return !b.querySelector('.upd__spin') && b.textContent === 'Make the zip'`), 'the spinner stops when the zip is ready');
   console.log('     ' + await js(`return document.querySelector('[data-status]').textContent`));
   const zipNote = await js(`const t = document.querySelector('[data-toast]'), r = t.getBoundingClientRect(), b = document.querySelector('[data-go]').getBoundingClientRect();
     return { shown: !t.hidden, same: t.querySelector('[data-toast-text]').textContent === document.querySelector('[data-status]').textContent,

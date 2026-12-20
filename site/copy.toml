@@ -619,6 +619,9 @@ ticked_one = "1 plugin ticked"
 ticked = "{count} plugins ticked"
 write_button = "Update the SD card"
 zip_button = "Make the zip"
+# The same button while it works, with a spinner, until the note pops up
+write_busy = "Updating the SD card"
+zip_busy = "Making the zip"
 # In the lists. One file of a plugin that's on the card twice: takes {path} and {version}.
 copy = "{path}, version {version}"
 # Under a plugin that's on the card in the same version, when the file isn't the one on this site

@@ -319,6 +319,7 @@
   const ticked = () => Array.from(ticks).filter(([b]) => b.checked && !b.disabled).map(([, it]) => it);
 
   function count() {
+    if (busy) { $('[data-go]').disabled = true; return; }   // the count stays as it was while an update runs
     const n = ticked().length;
     $('[data-ticked]').textContent = n === 0 ? words('ticked_none') : n === 1 ? words('ticked_one') : words('ticked', { count: n });
     $('[data-go]').disabled = busy || n === 0;
@@ -329,6 +330,19 @@
     for (const b of [$('[data-pick]'), $('[data-again]'), input]) b.disabled = on;
     $('[data-pick-files]').classList.toggle('is-off', on);
     count();
+  }
+
+  // The update button while it works: a spinner and what it's doing, until the
+  // note pops up over it at the end
+  function working(on) {
+    const b = $('[data-go]');
+    const write = card.kind === 'write';
+    const label = !on ? (write ? words('write_button') : words('zip_button'))
+      : write ? words('write_busy') : words('zip_busy');
+    b.classList.toggle('is-busy', on);
+    if (on) b.setAttribute('aria-busy', 'true'); else b.removeAttribute('aria-busy');
+    b.replaceChildren(...(on ? [el('span', { class: 'upd__spin', 'aria-hidden': 'true' })] : []), label);
+    if (on) { toastOff(); status(label); }
   }
 
   function mark(item, key, v, bad) {
@@ -428,6 +442,7 @@
     if (busy || !items.length) return;
     busy = true;
     lock(true);
+    working(true);
     items.forEach((it) => mark(it, 'waiting'));
     try {
       const { reg } = await data;
@@ -435,6 +450,7 @@
       else await zip(items, reg);
     } finally {
       busy = false;
+      working(false);
       lock(false);
     }
   }
