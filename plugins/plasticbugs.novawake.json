@@ -1,0 +1,92 @@
+{
+  "schema": 2,
+  "id": "plasticbugs.novawake",
+  "name": "Nova Wake",
+  "version": "0.1.0",
+  "by": "plasticbugs",
+  "description": "Rail shooter in flat-shaded 3D polygons",
+  "repo": "plasticbugs/parrot-plugin-novawake",
+  "repo_id": 1506278897,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/Nova Wake",
+  "opens": [],
+  "uses": [
+    "usb-host"
+  ],
+  "tags": [
+    "games"
+  ],
+  "works_with": [
+    "gamepad"
+  ],
+  "icon": "1818995a3c3c5a18",
+  "file_icon": "0000000000000000",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-novawake/blob/v0.1.0/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-novawake/tree/v0.1.0",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-novawake/blob/v0.1.0/README.md",
+  "release": {
+    "tag": "v0.1.0",
+    "url": "https://github.com/plasticbugs/parrot-plugin-novawake/releases/tag/v0.1.0",
+    "published": "2026-12-21"
+  },
+  "download": {
+    "name": "NOVAWAKE.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-novawake/releases/download/v0.1.0/NOVAWAKE.CVP",
+    "size": 169132,
+    "sha256": "448a42e872424aab304a740813d6072afd0b7557edc653196f6ecf330481cec4"
+  },
+  "image": {
+    "size": 164608,
+    "sha256": "043906fdbec4e2b821a08e7dc508c4bfed87798ac33985d1604c4ff9995a4f4f",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 4012,
+      "sha256": "64321dd18c84789637590555c368fc871b70f1c8333228fda15b060083241d9a",
+      "lines": 185
+    },
+    "web": {
+      "file": "README.md",
+      "size": 3895,
+      "sha256": "34b7ffe023644a6ad8567103a6416d8bf0d6b4f950c0966f8bbf811b158e844f",
+      "url": "https://github.com/plasticbugs/parrot-plugin-novawake/blob/v0.1.0/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 1302,
+      "sha256": "98f8f832e3416ac903157a5d3f519c8d0bf4e556608c68850a8d792741dc32ac"
+    },
+    {
+      "file": "screenshot-2.png",
+      "size": 1739,
+      "sha256": "4d4ee8377da029dec34e04db0551050d2d5b595a718980f261ea742c134ce276"
+    },
+    {
+      "file": "screenshot-3.png",
+      "size": 2716,
+      "sha256": "6c0cda7292f4db4b5377688d8fe22ae3335cc1103cc37b9873862ae25741ce34"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.0",
+      "url": "https://github.com/plasticbugs/parrot-plugin-novawake/releases/tag/v0.1.0",
+      "published": "2026-12-21",
+      "version": "0.1.0",
+      "notes": "The first release. Nova Wake is a rail shooter in flat-shaded 3D polygons, and you start it from Apps on the menu's Home page.\n\n- Fly the Lark through four stages of the Shard swarm: an asteroid field, the ice around a ringed planet, a red nebula and the Shard's hive. Each stage ends with a boss.\n- Lasers on left fire. Hold right fire to lock on to up to six targets, and let go to fire a homing lance at each. Two or more kills from one volley make a chain bonus.\n- Stick left or right twice, or a pad's shoulder button, for a phase skip that nothing can touch. Keypad \\* is the nova bomb.\n- Up climbs and down dives. Switch the yoke to inverted on the title or in the pause screen (\\#) if you like up to dive.\n- Play with the ColecoVision controller or a USB pad, whose left stick steers as far as you push it. Pads need a powered USB hub.\n- The six best scores, the furthest stage you've reached and the yoke setting are kept in `/Nova Wake` on the card. The title lets you start at any stage you've reached.\n\nIt's built with the Parrot Cart SDK (MIT), the Raspberry Pi Pico SDK (BSD 3-Clause) and TinyUSB (MIT). The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-novawake/tree/v0.1.0"
+    }
+  ],
+  "added": "2026-12-21",
+  "updated": "2026-12-21",
+  "submission": null,
+  "credits": "Nova Wake's game, ships, stages and music are by plasticbugs.; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by Ha Thach and contributors, MIT:; Raspberry Pi Pico SDK, BSD 3-Clause: Source"
+}
