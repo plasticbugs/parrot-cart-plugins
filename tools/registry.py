@@ -346,6 +346,8 @@ def index(entries, config, now=None):
         "url": pages_url(config) + "registry.json",
         "menu_api": config["api_max"],
         "install": "Copy the .CVP file to the /PLUGINS folder on the cart's SD card.",
+        # where a new plugin goes on the card: the first of its tags listed here, /PLUGINS if none
+        "card_folders": config.get("card_folders", {}),
         "plugins": plugins,
     }
 

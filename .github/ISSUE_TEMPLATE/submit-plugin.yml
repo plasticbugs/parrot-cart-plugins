@@ -59,6 +59,7 @@ body:
         - Video
         - Tools
         - Programming
+        - Online
     validations:
       required: true
   - type: checkboxes

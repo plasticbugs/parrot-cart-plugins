@@ -235,6 +235,7 @@ music = "Music"
 video = "Video"
 tools = "Tools"
 programming = "Programming"
+online = "Online"
 
 [browse.works_with]
 # The names of what a plugin can work with. registry.config.json lists them,
