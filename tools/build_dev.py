@@ -405,8 +405,11 @@ def doc_page(ctx, rel, slug, label):
     intro = ""
     if slug == "sdk":
         intro = f'<p class="warn doc__note">{T.html("doc.sdk_note")}</p>\n'
-    elif slug == "start" and any(p[1] == "claude" for p in ctx["pages"]):
-        intro = f'<p class="docnote doc__note">{T.html("doc.start_claude", claude_page="../claude/")}</p>\n'
+    elif slug == "start":
+        intro = (f'<div class="actions doc__kit"><a class="btn" href="{e_(kit.home)}">{T.html("doc.start_kit_button")}</a></div>\n'
+                 f'<p class="doc__note">{T.html("doc.start_kit", repo=kit.repo, kit=kit.home)}</p>\n')
+        if any(p[1] == "claude" for p in ctx["pages"]):
+            intro += f'<p class="docnote doc__note">{T.html("doc.start_claude", claude_page="../claude/")}</p>\n'
     first = re.search(r"<p>(.*?)</p>", body, re.S)
     desc = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", first.group(1)))).strip() if first else title
     return page(f"{title}: {T.text('header.wordmark')}", desc[:300],
@@ -511,11 +514,11 @@ def claude_page(ctx):
 {side(pre, ctx["pages"], "claude", toc)}
 <article class="doc" aria-labelledby="hero-title">
 <h1 id="hero-title">{T.html("claude.title")}</h1>
-<p class="lead doc__lead">{T.html("claude.lead")}</p>
+<p class="lead doc__lead">{T.html("claude.lead", kit=kit.home)}</p>
 <div class="prose doc__body">
 {body}
 </div>
-<p class="doc__source">{T.html("claude.source", folder=folder)}</p>
+<p class="doc__source">{T.html("claude.source", folder=folder, kit=kit.home)}</p>
 {pager(pre, ctx["pages"], "claude")}
 </article>
 </div>"""

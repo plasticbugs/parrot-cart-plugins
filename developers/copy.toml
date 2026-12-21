@@ -146,6 +146,10 @@ next = "Next"
 pager_label = "Previous and next page"
 # The note at the top of the SDK page, over the SDK's README
 sdk_note = "This is the SDK reference from the starter kit. Paths in it that start with `../` (such as `../nes` or `../sdplayer`) and `docs/plugins.md` are in the cart's repository. Our plugins and their source code are on [GitHub](https://github.com/plasticbugs)."
+# The top of Get started: a button to the starter kit's repository, and the line beside it.
+# The line takes {repo}, the repository's name (owner/name), and {kit}, its address.
+start_kit_button = "Get the starter kit on GitHub"
+start_kit = "Every plugin starts from the starter kit: [{repo}]({kit}). Download or clone it first. The steps below happen in that folder."
 # The note at the top of Get started, to the Claude skill page. Takes {claude_page}, the link.
 start_claude = "If you use Claude Code, the starter kit comes with [a skill]({claude_page}) that helps Claude write, test and release your plugin."
 
@@ -159,10 +163,10 @@ page_title = "Claude skill: Parrot Cart developers"
 description = "The Parrot Cart starter kit comes with a Claude Code skill for writing, porting, testing and releasing plugins."
 # The big headline
 title = "The Claude skill"
-# The line under it
-lead = "The starter kit comes with a skill for Claude Code. It tells Claude how the SDK works and what the cart needs from a plugin, so Claude can help you write, port, test and release one."
-# The line at the end of the page. Takes {folder}, the link to the skill's folder on GitHub.
-source = "The skill is the folder {folder} in the starter kit."
+# The line under it. Takes {kit}, the starter kit's address.
+lead = "The [starter kit]({kit}) comes with a skill for Claude Code. It tells Claude how the SDK works and what the cart needs from a plugin, so Claude can help you write, port, test and release one."
+# The line at the end of the page. Takes {folder}, the link to the skill's folder on GitHub, and {kit}, the starter kit's address.
+source = "The skill is the folder {folder} in the [starter kit]({kit})."
 # The button at the end of the page. Takes {file}, the zip's name.
 download_button = "Download {file}"
 # The heading over the table of the skill's files
