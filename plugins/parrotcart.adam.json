@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.adam",
   "name": "ADAM",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "by": "Parrot Cart",
   "description": "Emulator for the Coleco ADAM computer",
   "repo": "plasticbugs/parrot-plugin-adam",
@@ -33,24 +33,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-adam/blob/v0.1.1/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-adam/blob/v0.1.2/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-adam/tree/v0.1.1",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-adam/blob/v0.1.1/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-adam/tree/v0.1.2",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-adam/blob/v0.1.2/README.md",
   "release": {
-    "tag": "v0.1.1",
-    "url": "https://github.com/plasticbugs/parrot-plugin-adam/releases/tag/v0.1.1",
-    "published": "2026-12-19"
+    "tag": "v0.1.2",
+    "url": "https://github.com/plasticbugs/parrot-plugin-adam/releases/tag/v0.1.2",
+    "published": "2026-12-22"
   },
   "download": {
     "name": "ADAM.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-adam/releases/download/v0.1.1/ADAM.CVP",
-    "size": 231362,
-    "sha256": "2189816cd27d2010361f21e9dffdee955ba3c0b5198b81a4260e40886df3136c"
+    "url": "https://github.com/plasticbugs/parrot-plugin-adam/releases/download/v0.1.2/ADAM.CVP",
+    "size": 231618,
+    "sha256": "5f10d660d1551514c13908fc1bc6c9c762137ccd17ce7c90ed7e47c2b0499dd0"
   },
   "image": {
-    "size": 228096,
-    "sha256": "c8acfed4ac70c71ebeb8733c6bfca86d4260a79414690f526991ef333d2631f4",
+    "size": 228352,
+    "sha256": "739d6be47d2fed1bf86f84ea580a9389c8890df404d305ef5e01df7435164468",
     "kind": "sram"
   },
   "readme": {
@@ -62,13 +62,20 @@
     },
     "web": {
       "file": "README.md",
-      "size": 4590,
-      "sha256": "dc391ed5577c0a2d1f452830c289916828afad8e9b53e53d5efe23972e833702",
-      "url": "https://github.com/plasticbugs/parrot-plugin-adam/blob/v0.1.1/README.md"
+      "size": 4586,
+      "sha256": "c6df1b75a757ba58172fc1d69c3d2039a2fcd5fccd0dd73bdbe924e55044d0fa",
+      "url": "https://github.com/plasticbugs/parrot-plugin-adam/blob/v0.1.2/README.md"
     }
   },
   "screenshots": [],
   "history": [
+    {
+      "tag": "v0.1.2",
+      "url": "https://github.com/plasticbugs/parrot-plugin-adam/releases/tag/v0.1.2",
+      "published": "2026-12-22",
+      "version": "0.1.2",
+      "notes": "Changes since 0.1.1:\n\n- The films in the 4 MB Hitchhiker's Guide to the Galaxy are 12 dB louder. In 0.1.1 they played about 15 dB under a typical ColecoVision game, and now they're about 4 dB under one.\n- For that game, open the F10 menu, set Timing to \"a real ADAM's\" and pick Cartridge reset. Its films are timed for a real ADAM. With MAME's timing they play about 10% fast and a little high.\n- A cartridge that plays its sound as samples all the time, such as the 4 MB Bad Apple video, no longer leaves the screen black. The picture shows now, and the sound pauses for a moment each time the screen is wiped.\n- While samples or speech play, the cart also sends a little of the picture again in every frame. A byte the console read wrong is put right within a few seconds.\n- Other games look and sound the same as in 0.1.1.\n\nSource: https://github.com/plasticbugs/parrot-plugin-adam/tree/v0.1.2"
+    },
     {
       "tag": "v0.1.1",
       "url": "https://github.com/plasticbugs/parrot-plugin-adam/releases/tag/v0.1.1",
@@ -78,7 +85,7 @@
     }
   ],
   "added": "2026-12-18",
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "submission": null,
   "credits": "The ADAM follows MAME 0.288's adam driver, by Curt Coder, BSD 3-Clause:; Z80: MAME's, by Juergen Buchmueller and Andrei I. Holub, BSD 3-Clause:; SP0256 speech chip: MAME's, by Joseph Zbiciak and Tim Lindner, BSD 3-Clause:; Parrot Cart plugin template, SDK and libraries, by the Parrot Cart contribut\u2026"
 }

@@ -19,6 +19,10 @@ CONTROLS
 - Keypad 9 and 0: Y and N
 - Keypad *: RETURN
 - Keypad #: SPACE
+- Both fire buttons held and #
+  pressed: the joystick or the
+  paddles, by hand (B, A and Y
+  on a USB pad)
 - A USB game pad: the d-pad or
   left stick is the joystick,
   B and A fire, X is RETURN, Y
@@ -38,6 +42,35 @@ CONTROLS
   (Select and Start on a USB
   pad): back to the cart's
   menu
+
+PADDLES
+
+- A game that reads the
+  paddles all the time gets
+  them by itself: Pinball
+  Spectacular, Sea Wolf, Super
+  Smash, Clowns (Paddle), The
+  Dancing Bear and Skibbereen.
+  Omega Race and Star Post can
+  be played either way, and
+  start with the joystick.
+- Paddle 1: the stick's left
+  and right turn it, and
+  either fire button is its
+  button. A USB pad's left
+  stick puts it where the
+  stick points, with B or A
+  its button. A USB mouse
+  turns it too, with its left
+  button.
+- Paddle 2: controller 2, a
+  second USB pad, or the first
+  pad's right stick with ZR
+  its button.
+- Both fire buttons and #
+  switch between the joystick
+  and the paddles. That stays
+  until you leave the game.
 
 WHAT IT NEEDS
 
@@ -67,7 +100,7 @@ WHAT IT NEEDS
   cartridge with "(SYS nnnnn)"
   in its name, the SYS is
   typed.
-- For game pads and a
+- For game pads, a mouse and a
   keyboard, a powered USB hub
   between them and the cart.
 
@@ -80,6 +113,11 @@ HOW IT DIFFERS FROM A VIC-20
   squeezed to fit, with pairs
   of lines made one, spread
   evenly.
+- The cart runs each VIC-20
+  frame and then shows it, so
+  the picture is a frame
+  behind a real VIC-20's, as
+  it is in MAME.
 - When most of the screen
   changes at once, as when a
   game scrolls all of it, the
@@ -108,9 +146,9 @@ HOW IT DIFFERS FROM A VIC-20
   has 3 pitches where the
   VIC-20 has 128.
 - There's no tape, disk drive,
-  printer, paddle or light
-  pen. It's an NTSC VIC-20, so
-  a PAL-only game may not run
+  printer or light pen. It's
+  an NTSC VIC-20, so a
+  PAL-only game may not run
   right.
 
 CREDITS

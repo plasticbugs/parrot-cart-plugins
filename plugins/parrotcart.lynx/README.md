@@ -1,6 +1,6 @@
 # Lynx
 
-Atari Lynx games on the ColecoVision, at the Lynx's own size in the
+Atari Lynx games on the ColecoVision, at the Lynx's size in the
 middle of the screen, or bigger with the same shape. A test version:
 most games play, some slower than on a Lynx.
 
@@ -12,23 +12,23 @@ most games play, some slower than on a Lynx.
 - Keypad 1, or a pad's L: Option 1
 - Keypad 2, or a pad's R: Option 2
 - Keypad #, or a pad's Start: Pause
-- Keypad 3, or a pad's X: the picture bigger (the full width, or the full height when it's turned), or back to the Lynx's own size
+- Keypad 3, or a pad's X: the picture bigger (the full width, or the full height when it's turned), or back to the Lynx's size
 - Keypad 4, or a pad's Y: turns the picture for games played with the Lynx on its side, such as Klax. Each press goes on to the next way: turned clockwise, turned the other way, upright again. The stick turns with the picture.
-- Each game starts at the size and turn it had last time. A game whose .lnx file says it's played on its side starts turned that way.
+- Keypad 5, or a pad's ZL: sampled sound off or on again. Games such as Robotron, Joust and Klax play their sound as samples, which the cart plays through the console's sound chip. That takes the cart a little longer each frame, and while they play, a picture that changes all over (a new screen) takes a few frames longer to show. With them off, those games have only their tones.
+- Each game starts at the size, turn and sampled sound it had last time. A game whose .lnx file says it's played on its side starts turned that way.
 - RESET, or both fire buttons and \* held for 2 seconds (Select and Start on a USB pad): back to the cart's menu
 
 ## What it needs
 
 - The Lynx's boot ROM, `lynxboot.img` (512 bytes), in `/BIOS` on the card. It isn't included: use your own copy.
-- Games as `.lnx` files, or zips holding one, in `/Atari Lynx`. Press A on one in the card's folders to play it.
+- Games as `.lnx` files, or zips holding one, in `/Atari Lynx`. Press A on one in the card's folders to play it. Programs made with the BLL kit (`.o` files: homebrew, and a few unreleased games such as Lode Runner) play too, named `.lnx` or in a zip.
 - For game pads, a powered USB hub between them and the cart, because the cart can't power them.
-- The plugin keeps each game's picture size and turn in `/Atari Lynx/LYNX.SAV`, which it makes the first time it starts a game.
+- The plugin keeps each game's picture size, turn and sampled sound in `/Atari Lynx/LYNX.SAV`, which it makes the first time it starts a game.
 
 ## What it doesn't do yet
 
 - Games that save to the cart's EEPROM don't save.
-- Sampled sound (speech, drums) isn't played: tones and noise are.
-- The menu's note shows how it's keeping up: pictures a second, lists the console ran again (L), and the slowest list lately.
+- The menu's note shows how it's keeping up: pictures a second, lists the console ran again (L), the slowest list lately, and the lists with samples (S) when there were any.
 
 ## Credits
 
@@ -58,8 +58,8 @@ ninja -C build
 
 - `src/main.c`: the plugin: the card, the controls, the loop
 - `src/play.c`: one TV frame: the Lynx run, its picture and sound into a list
-- `src/lynxpic.c`: the LCD as the console's picture, a pixel for a pixel, or 1.6 times as big, or turned a quarter turn (1:1 or 1.2 times)
-- `src/lynxsnd.c`: the four channels on the console's sound chip
+- `src/lynxpic.c`: the LCD as the console's picture, a pixel for a pixel, or 1.6 times as big, or turned a quarter turn (1:1 or 1.2 times). Each Lynx colour is the console's nearest, except that two bright colours of different hues that would both get the same one (Klax's yellow and orange tiles) get one each.
+- `src/lynxsnd.c`: the four channels on the console's sound chip, and the samples a game plays through the chip's tones as a DAC
 - `vendor/handy/`: the Lynx (Handy, in C)
 - `test/bench.c`: the plugin's work a list, for the kit's cycle counter (`tools/armcount`)
 

@@ -138,9 +138,13 @@ MODULE
   noise. When a game plays
   more than that at once, the
   quietest notes drop out.
-- Sound changes once a frame,
-  so sampled speech and drums
-  don't come through.
+- Sound changes once a frame.
+  A game that plays samples by
+  changing the volumes
+  thousands of times a second,
+  such as the 4 MB Bad Apple
+  video, gets them played as
+  samples instead.
 - The picture and sound are a
   frame later than on a real
   console.

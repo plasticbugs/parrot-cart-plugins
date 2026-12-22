@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.vic20",
   "name": "VIC-20",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "by": "Parrot Cart",
   "description": "Emulator for the Commodore VIC-20 computer",
   "repo": "plasticbugs/parrot-plugin-vic20",
@@ -28,52 +28,53 @@
   ],
   "works_with": [
     "gamepad",
-    "keyboard"
+    "keyboard",
+    "mouse"
   ],
   "icon": "00007effabffc3ff",
   "file_icon": "7e42427e7e7e5400",
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-vic20/blob/v0.1.0/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-vic20/blob/v0.1.1/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-vic20/tree/v0.1.0",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-vic20/blob/v0.1.0/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-vic20/tree/v0.1.1",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-vic20/blob/v0.1.1/README.md",
   "release": {
-    "tag": "v0.1.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-vic20/releases/tag/v0.1.0",
-    "published": "2026-12-19"
+    "tag": "v0.1.1",
+    "url": "https://github.com/plasticbugs/parrot-plugin-vic20/releases/tag/v0.1.1",
+    "published": "2026-12-22"
   },
   "download": {
     "name": "VIC20.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-vic20/releases/download/v0.1.0/VIC20.CVP",
-    "size": 182070,
-    "sha256": "3b694115b6c82c0e0b57fb6f7771dd9bb8578b1765ec7fb7327b404b07930174"
+    "url": "https://github.com/plasticbugs/parrot-plugin-vic20/releases/download/v0.1.1/VIC20.CVP",
+    "size": 184299,
+    "sha256": "87700b0c1ad092126555e14e7386ab79cd144acdbcfeb44746d356b27072c76d"
   },
   "image": {
-    "size": 177664,
-    "sha256": "7da2bcaccf538c313a3baff73c444b6243f09ba683b63aaa65ee9d24ab14c5b9",
+    "size": 178944,
+    "sha256": "aa5a2111ec016df6e9d42738d167e91abb9afa15c91da1029550574f54384eb6",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3894,
-      "sha256": "c9c5a21bb2b369dc508851ef1d8062c4db7ee4998ce1dd4130c3abfb97ee61c6",
-      "lines": 167
+      "size": 4843,
+      "sha256": "4dff78f4cfa75c254bde33eb6e56b7c5ae5f80ea49cea6761740b10ede59d283",
+      "lines": 205
     },
     "web": {
       "file": "README.md",
-      "size": 4971,
-      "sha256": "62f4b5ad3d31736a51bd05cd5400ce9f63b4fd129ff30986522912f27b8ab727",
-      "url": "https://github.com/plasticbugs/parrot-plugin-vic20/blob/v0.1.0/README.md"
+      "size": 6259,
+      "sha256": "960534c32edc2b5a581cffd4fc16cf37428a001f91b20de3b8529e185938916f",
+      "url": "https://github.com/plasticbugs/parrot-plugin-vic20/blob/v0.1.1/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1524,
-      "sha256": "fb60d78b621d4f430648e22bd4f5937daedcaae6eb5397144feec132126bc3d2"
+      "size": 1518,
+      "sha256": "391e5c22cff24cd59bbaaa67806c2de93f338e49b1ea426a0dd753523e7b4830"
     },
     {
       "file": "screenshot-2.png",
@@ -83,6 +84,13 @@
   ],
   "history": [
     {
+      "tag": "v0.1.1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-vic20/releases/tag/v0.1.1",
+      "published": "2026-12-22",
+      "version": "0.1.1",
+      "notes": "Changes since 0.1.0:\n\n- Paddles work now. A game that reads them all the time, such as Pinball Spectacular, Sea Wolf or Super Smash, gets them by itself. Games that don't read the paddles play as they did.\n- The stick turns paddle 1, and controller 2's stick turns paddle 2. A USB pad's sticks set them, and a USB mouse turns paddle 1.\n- Omega Race and Star Post can be played with either, and start with the joystick. Hold both fire buttons and press # to switch between the joystick and the paddles.\n- The controls answer a frame sooner. 0.1.0 often kept one finished picture waiting, so the TV ran a frame behind.\n\nIt's made from MAME 0.288's VIC-20 (BSD 3-Clause), with the NES plugin's picture encoder (LGPL-2.1), TinyUSB (MIT) and OGX-Mini's Xbox pad drivers (MIT). The plugin is under the BSD 3-Clause license, except the picture encoder (LGPL-2.1). The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-vic20/tree/v0.1.1"
+    },
+    {
       "tag": "v0.1.0",
       "url": "https://github.com/plasticbugs/parrot-plugin-vic20/releases/tag/v0.1.0",
       "published": "2026-12-19",
@@ -91,7 +99,7 @@
     }
   ],
   "added": "2026-12-19",
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "submission": null,
   "credits": "The VIC-20 follows MAME 0.288's vic20 driver: vic20.cpp by Curt Coder, the 6560 VIC by Peter Trauner, the 6522 VIA by Peter Trauner and Mathis Rosenhauer, the 6502 by Olivier Galibert and the scheduler by Aaron Giles, BSD 3-Clause:; The picture encoder, lib/nescv, from the Parrot Cart NES plugin, b\u2026"
 }

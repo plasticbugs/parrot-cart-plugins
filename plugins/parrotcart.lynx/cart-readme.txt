@@ -2,7 +2,7 @@ LYNX
 
 Atari Lynx games on the
 ColecoVision, at the Lynx's
-own size in the middle of the
+size in the middle of the
 screen, or bigger with the
 same shape. A test version:
 most games play, some slower
@@ -25,7 +25,7 @@ CONTROLS
   picture bigger (the full
   width, or the full height
   when it's turned), or back
-  to the Lynx's own size
+  to the Lynx's size
 - Keypad 4, or a pad's Y:
   turns the picture for games
   played with the Lynx on its
@@ -35,11 +35,27 @@ CONTROLS
   turned the other way,
   upright again. The stick
   turns with the picture.
-- Each game starts at the size
-  and turn it had last time. A
-  game whose .lnx file says
-  it's played on its side
-  starts turned that way.
+- Keypad 5, or a pad's ZL:
+  sampled sound off or on
+  again. Games such as
+  Robotron, Joust and Klax
+  play their sound as samples,
+  which the cart plays through
+  the console's sound chip.
+  That takes the cart a little
+  longer each frame, and while
+  they play, a picture that
+  changes all over (a new
+  screen) takes a few frames
+  longer to show. With them
+  off, those games have only
+  their tones.
+- Each game starts at the
+  size, turn and sampled sound
+  it had last time. A game
+  whose .lnx file says it's
+  played on its side starts
+  turned that way.
 - RESET, or both fire buttons
   and * held for 2 seconds
   (Select and Start on a USB
@@ -55,29 +71,34 @@ WHAT IT NEEDS
 - Games as .lnx files, or zips
   holding one, in /Atari Lynx.
   Press A on one in the card's
-  folders to play it.
+  folders to play it. Programs
+  made with the BLL kit (.o
+  files: homebrew, and a few
+  unreleased games such as
+  Lode Runner) play too, named
+  .lnx or in a zip.
 - For game pads, a powered USB
   hub between them and the
   cart, because the cart can't
   power them.
 - The plugin keeps each game's
-  picture size and turn in
-  /Atari Lynx/LYNX.SAV, which
-  it makes the first time it
+  picture size, turn and
+  sampled sound in /Atari
+  Lynx/LYNX.SAV, which it
+  makes the first time it
   starts a game.
 
 WHAT IT DOESN'T DO YET
 
 - Games that save to the
   cart's EEPROM don't save.
-- Sampled sound (speech,
-  drums) isn't played: tones
-  and noise are.
 - The menu's note shows how
   it's keeping up: pictures a
   second, lists the console
-  ran again (L), and the
-  slowest list lately.
+  ran again (L), the slowest
+  list lately, and the lists
+  with samples (S) when there
+  were any.
 
 CREDITS
 
@@ -143,10 +164,18 @@ ninja -C build
   pixel for a pixel, or 1.6
   times as big, or turned a
   quarter turn (1:1 or 1.2
-  times)
+  times). Each Lynx colour is
+  the console's nearest,
+  except that two bright
+  colours of different hues
+  that would both get the same
+  one (Klax's yellow and
+  orange tiles) get one each.
 - src/lynxsnd.c: the four
   channels on the console's
-  sound chip
+  sound chip, and the samples
+  a game plays through the
+  chip's tones as a DAC
 - vendor/handy/: the Lynx
   (Handy, in C)
 - test/bench.c: the plugin's

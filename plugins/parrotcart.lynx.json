@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.lynx",
   "name": "Lynx",
-  "version": "0.1.4",
+  "version": "0.1.6",
   "by": "Parrot Cart",
   "description": "Emulator for the Atari Lynx handheld",
   "repo": "plasticbugs/parrot-plugin-lynx",
@@ -29,45 +29,45 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-lynx/blob/v0.1.4/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-lynx/blob/v0.1.6/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-lynx/tree/v0.1.4",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-lynx/blob/v0.1.4/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-lynx/tree/v0.1.6",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-lynx/blob/v0.1.6/README.md",
   "release": {
-    "tag": "v0.1.4",
-    "url": "https://github.com/plasticbugs/parrot-plugin-lynx/releases/tag/v0.1.4",
-    "published": "2026-12-19"
+    "tag": "v0.1.6",
+    "url": "https://github.com/plasticbugs/parrot-plugin-lynx/releases/tag/v0.1.6",
+    "published": "2026-12-22"
   },
   "download": {
     "name": "LYNX.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-lynx/releases/download/v0.1.4/LYNX.CVP",
-    "size": 193048,
-    "sha256": "16b3fa22df22bc8299e2d9561a7dbf00504734b226c3724f61e0b2afe374ef0a"
+    "url": "https://github.com/plasticbugs/parrot-plugin-lynx/releases/download/v0.1.6/LYNX.CVP",
+    "size": 206406,
+    "sha256": "9f8ad02d4daf824c5f05ab8584437e08811b52c8ea32518956a3e2dc79d9f53a"
   },
   "image": {
-    "size": 188672,
-    "sha256": "467bd0efe699212b139e96670a594b1b03075ba87f71677a597eff238f8ebf65",
+    "size": 201216,
+    "sha256": "d5585729b1bce7fa290998ba26dcd52e5beee980b3273d9f2d44c5dee198b8c0",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3864,
-      "sha256": "89d92e5520ac47b4f5cb69776a7d27a9e81af57814fd8d8604ba82d9ee9c3b67",
-      "lines": 176
+      "size": 4678,
+      "sha256": "b8355d7bba28ceba2b23cccf6ac71e28c99d9b21c6f2f82c9cc4d02ecfd906c0",
+      "lines": 205
     },
     "web": {
       "file": "README.md",
-      "size": 3759,
-      "sha256": "74c690212b36ddcc83453ef6d1ec59a38d071216bac208747e9cb09580b5693b",
-      "url": "https://github.com/plasticbugs/parrot-plugin-lynx/blob/v0.1.4/README.md"
+      "size": 4519,
+      "sha256": "436b4a6e6045b373656465a30c862d8908f107be1a3e2e503cb1d3e68d8e7b95",
+      "url": "https://github.com/plasticbugs/parrot-plugin-lynx/blob/v0.1.6/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1476,
-      "sha256": "8cbb468067d4d7d6f0c0047c93f5bf45cd9b57e8548cace450ef934169d18930"
+      "size": 1479,
+      "sha256": "dfc68ab5b36a6221e08fbd454de5210d2b22d4b76332f828c6d1f093803e0782"
     },
     {
       "file": "screenshot-2.png",
@@ -77,6 +77,13 @@
   ],
   "history": [
     {
+      "tag": "v0.1.6",
+      "url": "https://github.com/plasticbugs/parrot-plugin-lynx/releases/tag/v0.1.6",
+      "published": "2026-12-22",
+      "version": "0.1.6",
+      "notes": "Changes since 0.1.4:\n\n- Games that play their sound as samples, such as Robotron, Joust and Klax, have their sound now. Keypad 5 (ZL on a USB pad) turns the samples off or on for each game. With them off, those games have only their tones, and a picture that changes all over shows a little sooner.\n- Bright colors that differ on the Lynx now differ on the console too. In Klax, the yellow tiles are light yellow now and the orange ones stay dark yellow. Before, both were dark yellow. Some other games change color a little too, where two of their colors used to show as one.\n- Programs made with the BLL kit (.o files: homebrew, and a few unreleased games such as Lode Runner) play now, named .lnx or in a zip.\n- Each game starts with the size, turn and sampled sound setting it had last time, kept in `/Atari Lynx/LYNX.SAV`. The file from 0.1.4 still works.\n- Not yet: games that save to the EEPROM don't save.\n\nIt's made with Handy by K. Wilkins (zlib), the NES plugin's picture encoder (LGPL-2.1), TinyUSB (MIT) and OGX-Mini's Xbox pad drivers (MIT). The plugin is under the MIT license, except Handy (zlib) and the picture encoder (LGPL-2.1). The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-lynx/tree/v0.1.6"
+    },
+    {
       "tag": "v0.1.4",
       "url": "https://github.com/plasticbugs/parrot-plugin-lynx/releases/tag/v0.1.4",
       "published": "2026-12-19",
@@ -85,7 +92,7 @@
     }
   ],
   "added": "2026-12-19",
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "submission": null,
   "credits": "Handy, the Lynx emulator, by K. Wilkins, zlib, altered for the cart (vendor/handy/VENDORED.md):; The picture encoder (lib/nescv), from the Parrot Cart NES plugin, by the Parrot Cart contributors, GNU LGPL 2.1:; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by\u2026"
 }
