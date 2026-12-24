@@ -18,6 +18,7 @@ only the standard library.
 | `site/assets/` | `tokens.css`, `base.css`, `site.css`, `site.js`, `browse.js` (All plugins), `card.js` and `update.js` (Update your SD card) |
 | `site/data/menu.json` | the cart menu's font, for drawing its screens (`tools/import_menu_font.py`) |
 | `site/data/firmware.json` | the newest cart firmware (version, size, sha256, links). Update it with each firmware release. The build copies it to the site |
+| `site/data/PARROTCART.UF2` | that firmware's file, for the Update page to put on a card. The build stops if it isn't the one `firmware.json` names |
 | `developers/` | the portal's words (`copy.toml`), its ready-made icons (`icons.toml`) and assets. Its pages come from the starter kit's docs |
 | `converter/` | the movie converter, a built copy of the browser app |
 | `registry.config.json` | limits, labels, the shop link, the template repo, `show_examples`, the allowed `tags` and `works_with` (their names are in `site/copy.toml`, `[browse.types]` and `[browse.works_with]`), and `card_folders`, the SD card folder a new plugin of each type goes in on `/update/` |
@@ -78,7 +79,9 @@ from another site (the page has a Content-Security-Policy, and no Google
 Fonts). `card.js` reads the .CVP headers (the same rules as `tools/cvp.py`,
 and `tests/card.test.mjs` checks they agree), compares them with
 `registry.json` and writes the zip. `update.js` is the page. Chrome and Edge
-write over the files on the card. Safari and Firefox get a zip. Its words are
+write over the files on the card. Safari and Firefox get a zip. If the
+cart's firmware (from `/PLUGINS/CART.TXT`) is older than `firmware.json`'s,
+it offers `PARROTCART.UF2` for the top of the card. Its words are
 in `[update]` in `site/copy.toml`, and the build stops if one is missing.
 
 ## Workflows

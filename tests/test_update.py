@@ -141,6 +141,14 @@ class UpdatePage(unittest.TestCase):
         self.assertEqual(fw, build_site.load_firmware())
         self.assertEqual((fw["version"], fw["size"]), ("1.27", 973312))
         self.assertEqual(fw["support"], "https://parrotcart.com/support/#firmware")
+        # the file the Update page puts on a card is that firmware
+        with open(os.path.join(self.out, "firmware", "PARROTCART.UF2"), "rb") as f:
+            data = f.read()
+        self.assertEqual((len(data), hashlib.sha256(data).hexdigest()), (fw["size"], fw["sha256"]))
+        for over in ({"sha256": "0" * 64}, {"size": fw["size"] + 1}):
+            with self.assertRaises(SystemExit) as cm:
+                build_site.firmware_file(dict(fw, **over))
+            self.assertIn("isn't the file firmware.json names", str(cm.exception))
         bad = dict(fw, sha256="x")
         path = os.path.join(tmp(), "firmware.json")
         registry.write_json(path, bad)

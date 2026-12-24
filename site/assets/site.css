@@ -433,6 +433,10 @@ html.js .pcard[data-more] { display: none; }
 .upd__fw { display: grid; gap: var(--space-2xs); max-width: 70ch; padding: var(--space-md) var(--space-lg); background: var(--color-paper-2); border-left: var(--rule-bar) solid var(--color-ink); }
 .upd__fw[data-state="old"] { background: var(--color-accent-soft); border-left-color: var(--color-accent); }
 .upd__fw h2 { font-size: var(--text-title); }
+.upd__fw-add { display: flex; align-items: center; gap: var(--space-sm); min-height: 44px; font-weight: 500; cursor: pointer; }
+.upd__fw-add input { flex: none; width: 20px; height: 20px; margin: 0; accent-color: var(--color-ink); cursor: pointer; }
+.upd__fw-add input:disabled { cursor: not-allowed; }
+.upd__fw-pick { display: grid; justify-items: start; gap: var(--space-sm); margin-top: var(--space-xs); }
 .upd__head { display: grid; gap: var(--space-xs); margin-bottom: var(--space-md); }
 .upd__head h2, .upd__fold > summary h2 { max-width: none; font-size: var(--text-2xl); }
 .upd__head .lead, .upd__fold > summary .lead { max-width: 70ch; color: var(--color-ink-2); font-size: var(--text-md); }

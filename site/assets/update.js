@@ -6,6 +6,11 @@
 // it makes a zip laid out like the card. Its words are in the page
 // (#update-words, from site/copy.toml [update.say]).
 //
+// The cart's firmware is one more thing to tick, if the cart's is older than
+// firmware.json's: PARROTCART.UF2 at the top of the card (or of the zip), and
+// the cart's menu installs it. The page can only put it there if the folder
+// picked was the card itself. From PLUGINS it can't get at the card's top.
+//
 // It fetches only this site's files, registry.json, firmware.json and the
 // plugins' copies beside their pages, and the page's Content-Security-Policy
 // holds it to that. Nothing from the card leaves the browser.
@@ -49,6 +54,15 @@
     if (code !== C.OK || h.id !== p.id || h.version !== p.version) throw keyed('fail_match');
     return data;
   }
+
+  // the cart's firmware, checked against firmware.json. Every cart takes this file name (1.22 on takes others too).
+  const FW_NAME = 'PARROTCART.UF2';
+  async function fetchFirmware(fw) {
+    const data = new Uint8Array(await (await get(new URL(`firmware/${FW_NAME}`, siteRoot))).arrayBuffer());
+    if (data.length !== fw.size || await C.sha256(data) !== fw.sha256) throw keyed('fail_match');
+    return data;
+  }
+  const fetchItem = (reg, it) => (it.kind === 'firmware' ? fetchFirmware(it.fw) : fetchPlugin(reg, it.plugin));
 
   // ---- the page ----
 
@@ -131,13 +145,14 @@
 
   // Chrome and Edge: the folder picked, the card's top folder or its PLUGINS
   async function readHandle(dir) {
-    let plug = null;
+    let plug = null, uf2 = null;
     for await (const [name, h] of dir.entries()) {
-      if (h.kind === 'directory' && upper(name) === 'PLUGINS') { plug = h; break; }
+      if (h.kind === 'directory' && upper(name) === 'PLUGINS') plug = h;
+      else if (h.kind === 'file' && upper(name) === FW_NAME) uf2 = h;
     }
     const top = plug ? dir : upper(dir.name) === 'PLUGINS' ? null : dir;
     if (!plug && !top) plug = dir;
-    const c = { kind: 'write', picked: dir, top, plug, plugins: plug ? plug.name : null, files: [], dirs: [], cartFile: null };
+    const c = { kind: 'write', picked: dir, top, plug, plugins: plug ? plug.name : null, files: [], dirs: [], cartFile: null, uf2: top ? uf2 : null };
     async function walk(d, path, depth) {
       for await (const [name, h] of d.entries()) {
         if (name.startsWith('.')) continue;          // macOS's ._ files and the like, as the menu skips them
@@ -158,11 +173,12 @@
     const all = Array.from(list, (x) => (x instanceof File
       ? { file: x, parts: (x.webkitRelativePath || x.name).split('/') } : { file: x.file, parts: x.path.split('/') }));
     const picked = all.length ? all[0].parts[0] : '';
-    const c = { kind: 'zip', picked: { name: picked }, plugins: null, files: [], dirs: [], cartFile: null };
+    const c = { kind: 'zip', picked: { name: picked }, plugins: null, files: [], dirs: [], cartFile: null, uf2: null };
     let cut = -1;
     if (all.some((a) => a.parts.length > 2 && upper(a.parts[1]) === 'PLUGINS')) cut = 1;
     else if (upper(picked) === 'PLUGINS') cut = 0;
     if (cut < 0) return c;
+    if (cut === 1) c.uf2 = (all.find((a) => a.parts.length === 2 && upper(a.parts[1]) === FW_NAME) || { file: null }).file;
     const dirs = new Set();
     for (const a of all) {
       const parts = a.parts.slice(cut);
@@ -195,6 +211,15 @@
     }
   }
 
+  // is the newest firmware on the card already, for the cart to install?
+  async function firmwareWaits(c, fw) {
+    if (!fw || !c.uf2) return false;
+    try {
+      const file = c.uf2.getFile ? await c.uf2.getFile() : c.uf2;
+      return file.size === fw.size && await C.sha256(new Uint8Array(await file.arrayBuffer())) === fw.sha256;
+    } catch (e) { return false; }
+  }
+
   async function check(read) {
     if (busy) return;
     busy = true;
@@ -205,6 +230,7 @@
       const { reg, fw } = await data;
       const c = await read();
       await readHeaders(c);
+      c.waits = await firmwareWaits(c, fw);
       card = c;
       show(c, reg, fw);
     } catch (e) {
@@ -265,32 +291,49 @@
     ticks.clear();
     rows.clear();
     const r = C.compare(c, reg, folders);
-    const plugins = c.files.length;
-    const lines = [plugins === 0 ? words('found_none') : plugins === 1 ? words('found_one') : words('found', { count: plugins })];
+    const found = c.files.length;
+    const lines = [found === 0 ? words('found_none') : found === 1 ? words('found_one') : words('found', { count: found })];
     if (!c.plugins) lines.unshift(words('no_folder', { folder: c.picked.name }));
-    else if (plugins) {
+    else if (found) {
       const n = r.updates.length;
       lines.push(n === 0 ? words('updates_none') : n === 1 ? words('updates_one') : words('updates', { count: n }));
     }
-    status(lines.join(' '));
 
     // the firmware, from CART.TXT (firmware 1.21 on writes it)
     const fwBox = $('[data-fw]');
+    let fwTick = null;
     fwBox.hidden = !fw || !c.plugins;
     if (fw && c.plugins) {
       const have = c.cart && c.cart.firmware;
       const newest = have && C.vercmp(have, fw.version) >= 0;
       // no CART.TXT: the firmware is older than 1.21, which is only out of date once 1.21 is out
       const unsure = !have && C.vercmp(fw.version, '1.21') < 0;
+      const old = !newest && !unsure;
+      const canAdd = c.kind === 'zip' || !!c.top;
       $('[data-fw-text]').textContent = unsure ? words('firmware_unknown', { latest: fw.version })
         : !have ? words('firmware_old', { latest: fw.version })
           : newest ? words('firmware_newest', { have }) : words('firmware_have', { have, latest: fw.version });
       const link = $('[data-fw-link]');
-      link.hidden = !!newest;
+      link.hidden = !!newest || c.waits;
       if (/^https:\/\/[^\s"'<>`]+$/.test(fw.support || '')) link.href = fw.support;
       else link.hidden = true;
       fwBox.dataset.state = newest ? 'ok' : unsure ? 'unsure' : 'old';
+      if (old && !c.waits) lines.push(words('firmware_line', { latest: fw.version }));
+      // the tick box, or what to do first
+      const item = { name: words('firmware_tick', { latest: fw.version }), path: FW_NAME, fw };
+      const offer = old && !c.waits && canAdd;
+      $('[data-fw-pick]').hidden = !(old && !canAdd);
+      $('[data-fw-add]').hidden = !offer;
+      if (offer) {
+        fwTick = tick(item, true, 'firmware');
+        $('[data-fw-add]').replaceChildren(fwTick, el('span', { text: item.name }));
+      }
+      const state = $('[data-fw-state]');
+      state.textContent = old && c.waits ? words('firmware_waits') : '';
+      state.dataset.state = old && c.waits ? 'added' : '';
+      rows.set(item, state);
     }
+    status(lines.join(' '));
 
     fill('updates', r.updates, (it) => ({
       tick: tick(it, true, 'update'), plugin: said(it, pluginCell(it)), have: code(it.version), latest: code(it.latest),
@@ -310,24 +353,31 @@
 
     $('[data-zip]').hidden = true;
     $('[data-go]').textContent = c.kind === 'write' ? words('write_button') : words('zip_button');
-    $('[data-bar]').hidden = !(r.updates.length || r.fresh.length);
+    $('[data-bar]').hidden = !(r.updates.length || r.fresh.length || fwTick);
     $('[data-again]').hidden = false;
     $('[data-results]').hidden = false;
     count();
   }
 
-  const ticked = () => Array.from(ticks).filter(([b]) => b.checked && !b.disabled).map(([, it]) => it);
+  // the plugins, then the firmware
+  const ticked = () => Array.from(ticks).filter(([b]) => b.checked && !b.disabled).map(([, it]) => it)
+    .sort((a, b) => (a.kind === 'firmware') - (b.kind === 'firmware'));
+
+  const plugins = (items) => items.filter((it) => it.kind !== 'firmware').length;
 
   function count() {
     if (busy) { $('[data-go]').disabled = true; return; }   // the count stays as it was while an update runs
-    const n = ticked().length;
-    $('[data-ticked]').textContent = n === 0 ? words('ticked_none') : n === 1 ? words('ticked_one') : words('ticked', { count: n });
-    $('[data-go]').disabled = busy || n === 0;
+    const items = ticked();
+    const n = plugins(items);
+    $('[data-ticked]').textContent = items.length > n
+      ? (n === 0 ? words('ticked_firmware') : n === 1 ? words('ticked_firmware_one') : words('ticked_firmware_more', { count: n }))
+      : n === 0 ? words('ticked_none') : n === 1 ? words('ticked_one') : words('ticked', { count: n });
+    $('[data-go]').disabled = busy || items.length === 0;
   }
 
   function lock(on) {
     ticks.forEach((it, b) => { b.disabled = on || !!it.clash; });
-    for (const b of [$('[data-pick]'), $('[data-again]'), input]) b.disabled = on;
+    for (const b of [$('[data-pick]'), $('[data-fw-pick] button'), $('[data-again]'), input]) b.disabled = on;
     $('[data-pick-files]').classList.toggle('is-off', on);
     count();
   }
@@ -349,7 +399,7 @@
     const s = rows.get(item);
     if (!s) return;
     s.textContent = words(key, v || {});
-    s.dataset.state = bad ? 'bad' : key;
+    s.dataset.state = bad ? 'bad' : key === 'firmware_waits' ? 'added' : key;
   }
 
   // ---- updating ----
@@ -370,6 +420,12 @@
     return dir.getFileHandle(name, { create: true });
   }
 
+  // the firmware's file at the top of the card, over an older one waiting there
+  async function firmwareFile() {
+    for await (const [n, h] of card.top.entries()) if (h.kind === 'file' && upper(n) === FW_NAME) return h;
+    return card.top.getFileHandle(FW_NAME, { create: true });
+  }
+
   async function write(items, reg) {
     const root = card.picked;
     if (await root.queryPermission({ mode: 'readwrite' }) !== 'granted'
@@ -377,15 +433,15 @@
       pop(words('fail_permission'), true);
       return;
     }
-    let ok = 0, failed = 0;
+    let ok = 0, failed = 0, firmware = false;
     for (const it of items) {
       try {
         mark(it, 'downloading');
-        const bytes = await fetchPlugin(reg, it.plugin);
+        const bytes = await fetchItem(reg, it);
         mark(it, 'writing');
         let handle;
         try {
-          handle = it.kind === 'add' ? await newFile(it) : card.files.find((f) => f.path === it.path).handle;
+          handle = it.kind === 'firmware' ? await firmwareFile() : it.kind === 'add' ? await newFile(it) : card.files.find((f) => f.path === it.path).handle;
           const w = await handle.createWritable();
           await w.write(bytes);
           await w.close();
@@ -394,17 +450,19 @@
         }
         mark(it, 'checking');
         const back = new Uint8Array(await (await handle.getFile()).arrayBuffer());
-        if (back.length !== bytes.length || await C.sha256(back) !== it.plugin.download.sha256) throw keyed('fail_verify');
-        if (it.kind === 'add') mark(it, 'added');
+        if (back.length !== bytes.length || await C.sha256(back) !== (it.kind === 'firmware' ? it.fw : it.plugin.download).sha256) throw keyed('fail_verify');
+        if (it.kind === 'firmware') mark(it, 'firmware_waits');
+        else if (it.kind === 'add') mark(it, 'added');
         else mark(it, 'updated', { version: it.plugin.version });
         for (const [b, x] of ticks) if (x === it) b.checked = false;      // done: not to be written again
-        ok++;
+        if (it.kind === 'firmware') firmware = true; else ok++;
       } catch (e) {
         mark(it, e.key || 'fail_write', null, true);
         failed++;
       }
     }
     pop([ok === 1 ? words('done_one') : ok ? words('done', { count: ok }) : '',
+      firmware ? words('done_firmware') : '', ok || firmware ? words('done_eject') : '',
       failed ? words('done_failed', { count: failed }) : ''].filter(Boolean).join(' '), failed > 0);
   }
 
@@ -414,7 +472,7 @@
     for (const it of items) {
       try {
         mark(it, 'downloading');
-        files.push({ path: it.path, data: await fetchPlugin(reg, it.plugin) });
+        files.push({ path: it.path, data: await fetchItem(reg, it) });
         mark(it, 'zipped');
       } catch (e) {
         mark(it, e.key || 'fail_download', null, true);
@@ -429,9 +487,14 @@
     link.href = zipUrl;
     link.download = `parrot-cart-update-${stamp}.zip`;
     $('[data-zip-files]').replaceChildren(...files.map((f) => el('li', {}, code(f.path))));
+    const firmware = files.some((f) => f.path === FW_NAME);
+    const n = files.length - (firmware ? 1 : 0);
+    $('[data-zip-steps]').hidden = n === 0;             // (they're about its PLUGINS folder)
+    $('[data-zip-fw]').hidden = !firmware;
     $('[data-zip]').hidden = false;
     const failed = items.length - files.length;
-    pop([files.length === 1 ? words('zip_one') : words('zip', { count: files.length }),
+    pop([firmware ? (n === 0 ? words('zip_firmware') : n === 1 ? words('zip_firmware_one') : words('zip_firmware_more', { count: n }))
+      : n === 1 ? words('zip_one') : words('zip', { count: n }),
       failed ? words('done_failed', { count: failed }) : ''].filter(Boolean).join(' '), failed > 0);
     $('[data-zip]').scrollIntoView({ block: 'start', behavior: 'smooth' });
     link.focus({ preventScroll: true });
@@ -457,7 +520,7 @@
 
   // ---- the buttons ----
 
-  $('[data-pick]').addEventListener('click', async () => {
+  const pick = async () => {
     let dir;
     try {
       dir = await window.showDirectoryPicker({ id: 'parrot-cart-sd', mode: 'readwrite' });
@@ -466,7 +529,9 @@
       return;
     }
     check(() => readHandle(dir));
-  });
+  };
+  $('[data-pick]').addEventListener('click', pick);
+  $('[data-fw-pick] button').addEventListener('click', pick);
   input.addEventListener('change', () => {
     const files = Array.from(input.files);
     input.value = '';           // so picking the same folder again reads it again

@@ -50,6 +50,7 @@ PER_PAGE = 12               # All plugins: cards a page (assets/browse.js reads 
 BROWSE_FORMAT = 1           # plugins/index.json's layout
 CARD_FOLDERS = ["GAMES", "MOVIES"]      # the card's top folder in the Before picture, without the plugin's folder
 FIRMWARE = os.path.join(ROOT, "site", "data", "firmware.json")     # the newest cart firmware: update it with each release
+FIRMWARE_FILE = "PARROTCART.UF2"        # ... and the file, beside it and in OUT/firmware/
 SCRIPT_WORDS = "update.say"             # the copy table update.js reads, carried in the Update page
 WHOLE_TABLES = (SCRIPT_WORDS, "update.columns", "update.lists")    # copy tables read whole (T.table)
 NEEDS = {"usb-host": "USB host", "usb-device": "USB device", "psram": "PSRAM"}
@@ -757,6 +758,16 @@ def load_firmware(path=FIRMWARE):
     return fw
 
 
+def firmware_file(fw, path=os.path.join(os.path.dirname(FIRMWARE), FIRMWARE_FILE)):
+    """site/data/PARROTCART.UF2, the firmware firmware.json names: the Update page puts it on a card"""
+    with open(path, "rb") as f:
+        data = f.read()
+    if len(data) != fw["size"] or hashlib.sha256(data).hexdigest() != fw["sha256"]:
+        raise SystemExit(f"{os.path.relpath(path, ROOT)} isn't the file firmware.json names (its size or sha256 differs). "
+                         "Update both with each firmware release")
+    return data
+
+
 def card_folders(config):
     """registry.config.json card_folders: {tag: the folder a new plugin of that type goes in}. A plugin
     gets the folder of the first of its tags that has one, and /PLUGINS if none does."""
@@ -824,13 +835,14 @@ def update_page(entries, config):
 <div class="upd__start">
 <div class="upd__pick">
 <h2>{T.html("update.pick.title")}</h2>
-<p>{T.html("update.pick.text")}</p>
+<p data-mode="write" hidden>{T.html("update.pick.text")}</p>
+<p data-mode="zip" hidden>{T.html("update.pick.zip_pick")}</p>
 <p class="upd__mode" data-mode="write" hidden><b>{T.html("update.pick.write_label")}</b> {T.html("update.pick.write_text")}</p>
 <p class="upd__mode" data-mode="zip" hidden><b>{T.html("update.pick.zip_label")}</b> {T.html("update.pick.zip_text")}</p>
 <p class="warn" data-mode="none" hidden>{T.html("update.pick.none_text")}</p>
 <div class="actions">
 <button type="button" class="btn" data-pick hidden>{T.html("update.pick.button")}</button>
-<label class="btn filebtn" data-pick-files hidden>{T.html("update.pick.button")}<input type="file" webkitdirectory multiple class="visually-hidden"></label>
+<label class="btn filebtn" data-pick-files hidden>{T.html("update.pick.zip_button")}<input type="file" webkitdirectory multiple class="visually-hidden"></label>
 <button type="button" class="btn btn--secondary" data-again hidden>{T.html("update.pick.again_button")}</button>
 </div>
 </div>
@@ -838,12 +850,16 @@ def update_page(entries, config):
 </div>
 <p class="upd__status" role="status" aria-live="polite" data-status></p>
 <div class="upd__results" data-results hidden>
-<div class="upd__fw" data-fw hidden><h2>{T.html("update.firmware.title")}</h2><p><span data-fw-text></span> <a class="link" data-fw-link>{T.html("update.firmware.link")}</a></p></div>
+<div class="upd__fw" data-fw hidden><h2>{T.html("update.firmware.title")}</h2><p><span data-fw-text></span> <a class="link" data-fw-link>{T.html("update.firmware.link")}</a></p>
+<label class="upd__fw-add" data-fw-add hidden></label>
+<div class="upd__fw-pick" data-fw-pick hidden><p>{T.html("update.firmware.pick_text")}</p><button type="button" class="btn btn--secondary">{T.html("update.pick.button")}</button></div>
+<p class="upd__state" data-fw-state></p></div>
 {"".join(group(k) for k in UPDATE_LISTS)}
 <div class="upd__zip" data-zip hidden>
 <div class="upd__head"><h2>{T.html("update.zip.title")}</h2></div>
 <div class="actions"><a class="btn" data-zip-link download>{T.html("update.zip.button")}</a></div>
-<ol class="steps steps--4">{steps}</ol>
+<p data-zip-fw hidden>{T.html("update.zip.firmware")}</p>
+<ol class="steps steps--4" data-zip-steps>{steps}</ol>
 <h3>{T.html("update.zip.files_title")}</h3>
 <ul class="upd__paths" data-zip-files></ul>
 </div>
@@ -955,7 +971,11 @@ def build(out, config=None, root=ROOT):
                 f.write(registry.read_file(root, e, name))
     write("submit/index.html", submit_page(entries, config))
     write("update/index.html", update_page(entries, config))
-    registry.write_json(os.path.join(out, "firmware.json"), load_firmware())     # the Update page reads it
+    fw = load_firmware()
+    registry.write_json(os.path.join(out, "firmware.json"), fw)     # the Update page reads it, and gets the file from here
+    os.makedirs(os.path.join(out, "firmware"), exist_ok=True)
+    with open(os.path.join(out, "firmware", FIRMWARE_FILE), "wb") as f:
+        f.write(firmware_file(fw))
     for rel, to in MOVED.items():
         write(rel, moved(to))
     registry.write_json(os.path.join(out, "registry.json"), registry.index(live, config))

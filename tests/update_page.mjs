@@ -11,7 +11,8 @@
 //   (A headless browser can't answer showDirectoryPicker, so the test hands the
 //   page the folder through window.ParrotUpdate.) It updates the out-of-date
 //   plugins, adds three new ones, and checks every file afterwards: the updated
-//   and added ones are registry.json's, and nothing else changed.
+//   and added ones are registry.json's, and nothing else changed. The cart's
+//   firmware goes to the top of the card, over an old one there.
 // - Safari and Firefox's way: the card's files go to the page's folder input,
 //   with a CART.TXT for firmware 1.21. It makes the zip, and unzip -t and the
 //   files in it are checked the same way.
@@ -25,8 +26,6 @@ import { createHash } from 'node:crypto';
 import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve, relative, extname, sep } from 'node:path';
-import { createRequire } from 'node:module';
-const { vercmp } = createRequire(import.meta.url)('../site/assets/card.js');
 
 const arg = (name, dflt) => { const i = process.argv.indexOf(`--${name}`); return i > 0 ? process.argv[i + 1] : dflt; };
 const SITE = resolve(arg('site', '_site'));
@@ -40,6 +39,9 @@ if (!CARD_IN || !existsSync(join(SITE, 'update', 'index.html'))) {
 const TMP = mkdtempSync(join(tmpdir(), 'update-page-'));
 const sha = (b) => createHash('sha256').update(b).digest('hex');
 const REG = JSON.parse(readFileSync(join(SITE, 'registry.json'), 'utf8'));
+const FW = JSON.parse(readFileSync(join(SITE, 'firmware.json'), 'utf8'));
+const upper = (s) => s.toUpperCase();
+let badFirmware = false;          // the server sends a firmware file with a wrong byte
 const BY_ID = new Map(REG.plugins.map((p) => [p.id, p]));
 let failures = 0;
 const ok = (cond, what) => { console.log(`${cond ? 'ok  ' : 'FAIL'} ${what}`); if (!cond) failures++; };
@@ -48,6 +50,7 @@ const ok = (cond, what) => { console.log(`${cond ? 'ok  ' : 'FAIL'} ${what}`); i
 const CARD = join(TMP, 'card'), CARD2 = join(TMP, 'card2');
 cpSync(CARD_IN, CARD, { recursive: true });
 cpSync(CARD_IN, CARD2, { recursive: true });
+writeFileSync(join(CARD, 'parrotcart.uf2'), 'an old firmware file');        // (the page writes over it, whatever its case)
 const plugDir = readdirSync(CARD2).find((n) => n.toUpperCase() === 'PLUGINS') || 'PLUGINS';
 mkdirSync(join(CARD2, plugDir), { recursive: true });
 writeFileSync(join(CARD2, plugDir, 'CART.TXT'), 'parrotcart 1\nfirmware 1.21\ncommit 0000000\ncolecovision 1.0.4\nmovies 1.1.8\n');
@@ -79,7 +82,9 @@ const server = createServer((req, res) => {
   if (existsSync(file) && statSync(file).isDirectory()) file = join(file, 'index.html');
   if (!existsSync(file)) { res.writeHead(404); return res.end(); }
   res.writeHead(200, { 'content-type': TYPES[extname(file)] || 'application/octet-stream', 'cache-control': 'no-store' });
-  res.end(readFileSync(file));
+  const body = readFileSync(file);
+  if (badFirmware && path === '/firmware/PARROTCART.UF2') body[1000] ^= 1;
+  res.end(body);
 });
 await new Promise((r) => server.listen(0, '127.0.0.1', r));
 const ORIGIN = `http://127.0.0.1:${server.address().port}`;      // (a secure context, as localhost is)
@@ -168,6 +173,9 @@ const lists = () => js(`const out = {};
     out[g.dataset.group] = g.hidden ? [] : [...g.querySelectorAll('tbody tr')].map((tr) => tr.innerText.replace(/\\s+/g, ' ').trim());
   }
   return out;`);
+const fwState = () => js(`const q = (s) => document.querySelector(s), b = q('[data-fw-add] input');
+  return { add: !q('[data-fw-add]').hidden, checked: !!b && b.checked, label: q('[data-fw-add]').textContent, pick: !q('[data-fw-pick]').hidden,
+    link: !q('[data-fw-link]').hidden, state: q('[data-fw-state]').textContent, text: q('[data-fw-text]').textContent };`);
 const tickByName = (names) => js(`for (const n of ${JSON.stringify(names)}) {
     const b = [...document.querySelectorAll('[data-group="fresh"] input[type=checkbox]')].find((x) => x.getAttribute('aria-label') === n);
     if (!b) throw new Error('no tick box for ' + n);
@@ -212,9 +220,9 @@ try {
   for (const [k, v] of Object.entries(before)) console.log(`     ${k}: ${v.length}${v.length && k !== 'fresh' ? '\n       ' + v.join('\n       ') : ''}`);
   // no CART.TXT on this card: older than 1.21, which is only out of date once there's a 1.21
   const fwLine = await js(`return document.querySelector('[data-fw-text]').textContent`);
-  const FW = JSON.parse(readFileSync(join(SITE, 'firmware.json'), 'utf8'));
-  ok(fwLine === (vercmp(FW.version, '1.21') < 0 ? `We can’t tell if your cart has the newest firmware, ${FW.version}.`
-    : `Your cart’s firmware is older than 1.21. The newest is ${FW.version}.`), `no CART.TXT: ${fwLine}`);
+  ok(fwLine === `Your cart’s firmware is older than 1.21. The newest is ${FW.version}.`, `no CART.TXT: ${fwLine}`);
+  const fw1 = await fwState();
+  ok(fw1.add && fw1.checked && !fw1.pick && fw1.label === `Add firmware ${FW.version} to the card`, `the firmware is offered, ticked: ${fw1.label}`);
   await js(`document.querySelector('[data-group="current"]').open = true`);
   await shot('02-checked-chrome');
   await js(`document.querySelector('[data-group="current"]').open = false`);
@@ -223,7 +231,7 @@ try {
   const adding = ['Galaga', 'ADAM', 'Vector Storm'].filter((name) => REG.plugins.some((p) => p.name === name));
   await tickByName(adding);
   const ticked = await js(`return document.querySelector('[data-ticked]').textContent`);
-  ok(ticked === `${before.updates.length + adding.length} plugins ticked`, `the bar counts the ticks: ${ticked}`);
+  ok(ticked === `Cart firmware and ${before.updates.length + adding.length} plugins ticked`, `the bar counts the ticks: ${ticked}`);
   // while it works: a spinner in the button and no note yet (on a slow network, so there's time to look)
   await cdp('Network.enable');
   await cdp('Network.emulateNetworkConditions', { offline: false, latency: 0, downloadThroughput: 256 * 1024, uploadThroughput: -1 });
@@ -264,9 +272,12 @@ try {
     return out;`);
   const was = hashes(CARD);
   const updatedPaths = before.updates.map((r) => r.split(' ').find((w) => /\.CVP$/i.test(w)));
-  let changed = 0, same = 0, added = 0;
+  let changed = 0, same = 0, added = 0, firmware = 0;
   for (const [path, [h, , id]] of Object.entries(after)) {
-    if (path in was) {
+    if (upper(path) === 'PARROTCART.UF2') {
+      firmware++;
+      ok(path in was && h === FW.sha256 && h !== was[path], `${path} is now firmware ${FW.version}`);
+    } else if (path in was) {
       if (h === was[path]) { same++; ok(!updatedPaths.includes(path), `${path} kept`); continue; }
       changed++;
       ok(updatedPaths.includes(path) && BY_ID.get(id) && h === BY_ID.get(id).download.sha256, `${path} is now ${id} ${BY_ID.get(id)?.version}, the registry's file`);
@@ -276,6 +287,7 @@ try {
     }
   }
   ok(Object.keys(was).every((p) => p in after), 'no file went missing');
+  ok(firmware === 1, 'one firmware file at the top of the card');
   ok(changed === updatedPaths.length && added === adding.length, `${changed} updated, ${added} added, ${same} untouched`);
   const where = Object.keys(after).filter((p) => !(p in was)).sort();
   console.log(`     added at ${where.join(', ')}`);
@@ -286,7 +298,39 @@ try {
   const again = await lists();
   ok(again.updates.length === 0, 'checked again: no updates left');
   ok(again.current.length === before.current.length + before.updates.length + adding.length, 'checked again: they are up to date');
+  const fw2 = await fwState();
+  ok(!fw2.add && !fw2.pick && !fw2.link && /^It’s on the card\./.test(fw2.state), `checked again: the firmware waits for the cart: ${fw2.state}`);
   await shot('04-checked-again-chrome');
+
+  // the PLUGINS folder picked, as the page used to ask: it can't get at the top of the card, so it asks for the card
+  await js(`await ParrotUpdate.openFolder(await window.__card.getDirectoryHandle(${JSON.stringify(plugDir)}))`);
+  await until(`!document.querySelector('[data-results]').hidden`, 'the lists show for PLUGINS alone');
+  const fw3 = await fwState();
+  ok(!fw3.add && fw3.pick && (await lists()).current.length === again.current.length, 'PLUGINS picked: the plugins are read, and the firmware asks for the card');
+  await shotOf('[data-fw]', '04b-pick-the-card');
+
+  // only the firmware out of date, on a card with nothing else to do: a bad download is caught, then a good one
+  await js(`const top = window.__card; for await (const [n, h] of top.entries()) if (h.kind === 'file' && n.toUpperCase() === 'PARROTCART.UF2') await top.removeEntry(n);
+    await ParrotUpdate.openFolder(top)`);
+  await until(`!document.querySelector('[data-results]').hidden`, 'the lists show');
+  ok(await js(`return document.querySelector('[data-ticked]').textContent`) === 'Cart firmware ticked', 'only the firmware is ticked');
+  const topFw = () => js(`for await (const [n, h] of window.__card.entries()) if (n.toUpperCase() === 'PARROTCART.UF2') return n + ' ' + await ParrotCard.sha256(new Uint8Array(await (await h.getFile()).arrayBuffer())); return '';`);
+  badFirmware = true;
+  await js(`await ParrotUpdate.go()`);
+  badFirmware = false;
+  ok(/match/.test((await fwState()).state) && await topFw() === '', `a bad download never reaches the card: ${(await fwState()).state}`);
+  await js(`await ParrotUpdate.go()`);
+  ok(await topFw() === `PARROTCART.UF2 ${FW.sha256}`, 'tried again: PARROTCART.UF2 is on the card');
+  const doneFw = await js(`return document.querySelector('[data-status]').textContent`);
+  ok(doneFw === 'The new firmware is on the card, and the cart’s menu will install it. Eject the card, put it back in the cart and turn it on.', doneFw);
+  await shotOf('[data-fw]', '04c-firmware-added');
+
+  // the newest firmware in the cart already: nothing to add
+  await js(`const d = await window.__card.getDirectoryHandle(${JSON.stringify(plugDir)}); const w = await (await d.getFileHandle('CART.TXT', { create: true })).createWritable();
+    await w.write('parrotcart 1\\nfirmware ${FW.version}\\n'); await w.close(); await ParrotUpdate.openFolder(window.__card)`);
+  await until(`!document.querySelector('[data-results]').hidden`, 'the lists show');
+  const fw4 = await fwState();
+  ok(!fw4.add && !fw4.pick && !fw4.state && fw4.text === `Your cart has firmware ${FW.version}, the newest.`, fw4.text);
 
   // a phone's width
   await open('/update/', 390, 844);
@@ -323,7 +367,8 @@ try {
   }
   const zipLists = await lists();
   ok(zipLists.updates.length === before.updates.length, 'the zip mode finds the same updates');
-  ok(await js(`return document.querySelector('[data-fw-text]').textContent === 'Your cart has firmware 1.21, the newest.'`), 'CART.TXT firmware 1.21 shows');
+  const fw5 = await fwState();
+  ok(fw5.text === `Your cart has firmware 1.21. The newest is ${FW.version}.` && fw5.add && fw5.checked, `CART.TXT firmware 1.21 shows, and the new one is offered: ${fw5.text}`);
   ok(await js(`return document.querySelector('[data-go]').textContent === 'Make the zip'`), 'the button makes a zip');
   await tickByName(adding.slice(0, 1));
   await shot('06-checked-safari');
@@ -351,10 +396,11 @@ try {
     const out = join(TMP, 'unzipped');
     execFileSync('unzip', ['-q', z, '-d', out]);
     const inZip = files(out);
-    const want = updatedPaths.concat(where.filter((p) => adding.slice(0, 1).includes(BY_ID.get(after[p][2])?.name))).sort();
+    const want = updatedPaths.concat(where.filter((p) => adding.slice(0, 1).includes(BY_ID.get(after[p][2])?.name)), ['PARROTCART.UF2']).sort();
     ok(JSON.stringify(inZip) === JSON.stringify(want), `the zip holds ${inZip.join(', ')}`);
     for (const f of inZip) {
       const b = readFileSync(join(out, f));
+      if (f === 'PARROTCART.UF2') { ok(sha(b) === FW.sha256, 'the firmware in the zip is the one firmware.json names'); continue; }
       ok(BY_ID.get(idOf(b)) && sha(b) === BY_ID.get(idOf(b)).download.sha256, `${f} in the zip is the registry's file`);
     }
   }
