@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.galaga",
   "name": "Galaga",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "by": "Parrot Cart",
   "description": "Emulator for the 1981 space arcade shooter",
   "repo": "plasticbugs/parrot-plugin-galaga",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-galaga/blob/v0.1.8/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-galaga/blob/v0.1.9/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-galaga/tree/v0.1.8",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-galaga/blob/v0.1.8/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-galaga/tree/v0.1.9",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-galaga/blob/v0.1.9/README.md",
   "release": {
-    "tag": "v0.1.8",
-    "url": "https://github.com/plasticbugs/parrot-plugin-galaga/releases/tag/v0.1.8",
-    "published": "2026-12-13"
+    "tag": "v0.1.9",
+    "url": "https://github.com/plasticbugs/parrot-plugin-galaga/releases/tag/v0.1.9",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "GALAGA.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-galaga/releases/download/v0.1.8/GALAGA.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-galaga/releases/download/v0.1.9/GALAGA.CVP",
     "size": 274840,
-    "sha256": "ef0ff207854200aedb19dc4fa3d7f1fd4c0a47af55891225f5cf2590fba374b6"
+    "sha256": "d3e95bfbf3336fe84f2fe2d330270d18c08a2e0d00cf01bfa592425b5c4c2d6a"
   },
   "image": {
     "size": 271616,
-    "sha256": "0f8c853f036577fd5418c08fade14acf5e48e00597f8bedb88be7e1d25c733c0",
+    "sha256": "8945b7e95f4ceb34218faddd5e99262bc1096c479edb6a7abc05fc9d4a29aca3",
     "kind": "sram"
   },
   "readme": {
@@ -56,7 +56,7 @@
       "file": "README.md",
       "size": 7396,
       "sha256": "7e4166889939c3a9cc091a14833698d6ba0169ea31a6cf46f38c72f48590e1f5",
-      "url": "https://github.com/plasticbugs/parrot-plugin-galaga/blob/v0.1.8/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-galaga/blob/v0.1.9/README.md"
     }
   },
   "screenshots": [
@@ -67,6 +67,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.9",
+      "url": "https://github.com/plasticbugs/parrot-plugin-galaga/releases/tag/v0.1.9",
+      "published": "2026-12-24",
+      "version": "0.1.9",
+      "notes": "Changes since 0.1.8:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-galaga/tree/v0.1.9"
+    },
     {
       "tag": "v0.1.8",
       "url": "https://github.com/plasticbugs/parrot-plugin-galaga/releases/tag/v0.1.8",
@@ -104,7 +111,7 @@
     }
   ],
   "added": "2026-11-29",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "MAME 0.288, BSD 3-Clause: the Galaga driver (Nicola Salmoria), the 06XX and 51XX (Mike Harris, Aaron Giles), the 54XX (Aaron Giles), the starfield (Robert Hildinger), the sound circuit (Derrick Renaud, K.Wilkins), the MB88 (Ernesto Corvi), the WSG (Nicola Salmoria, Aaron Giles), the Z80 (Juergen Bu\u2026"
 }

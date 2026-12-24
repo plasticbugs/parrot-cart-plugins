@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.atari7800",
   "name": "Atari 7800",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "by": "Parrot Cart",
   "description": "Emulator for the Atari 7800 home console",
   "repo": "plasticbugs/parrot-plugin-atari7800",
@@ -27,24 +27,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-atari7800/blob/v0.2.1/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-atari7800/blob/v0.2.2/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-atari7800/tree/v0.2.1",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-atari7800/blob/v0.2.1/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-atari7800/tree/v0.2.2",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-atari7800/blob/v0.2.2/README.md",
   "release": {
-    "tag": "v0.2.1",
-    "url": "https://github.com/plasticbugs/parrot-plugin-atari7800/releases/tag/v0.2.1",
-    "published": "2026-12-13"
+    "tag": "v0.2.2",
+    "url": "https://github.com/plasticbugs/parrot-plugin-atari7800/releases/tag/v0.2.2",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "A7800.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-atari7800/releases/download/v0.2.1/A7800.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-atari7800/releases/download/v0.2.2/A7800.CVP",
     "size": 221798,
-    "sha256": "b67628a28c07b875e94dd31b1f545a69a2a0570c7596184211c077a237916621"
+    "sha256": "ecf76267b286e6a42ec380e15c1356b952507b8fe7718fd0f3202ef487b7380f"
   },
   "image": {
     "size": 217088,
-    "sha256": "bcabaf7d2e58c4fe1347cb2562d8a45ac381461166d74c107912df46bd88ef25",
+    "sha256": "9ba0fd54655a2d1ee8501d3929572426c4d3d6c271921ca559a140472c4f2855",
     "kind": "sram"
   },
   "readme": {
@@ -58,7 +58,7 @@
       "file": "README.md",
       "size": 4084,
       "sha256": "d9618574e2002a97be3c12828f336d34997bf4259efe3b3975f44434fd46ff17",
-      "url": "https://github.com/plasticbugs/parrot-plugin-atari7800/blob/v0.2.1/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-atari7800/blob/v0.2.2/README.md"
     }
   },
   "screenshots": [
@@ -74,6 +74,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.2.2",
+      "url": "https://github.com/plasticbugs/parrot-plugin-atari7800/releases/tag/v0.2.2",
+      "published": "2026-12-24",
+      "version": "0.2.2",
+      "notes": "Changes since 0.2.1:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nIt's made with MAME 0.288's a7800 driver (BSD 3-Clause), MAME's a7800 software list (CC0), the Parrot Cart plugin template and SDK (MIT), TinyUSB (MIT), OGX-Mini's Xbox pad drivers (MIT) and the Raspberry Pi Pico SDK (BSD 3-Clause). The README and THIRD-PARTY.md have the full credits. The plugin has no BIOS or games in it.\n\nSource: https://github.com/plasticbugs/parrot-plugin-atari7800/tree/v0.2.2"
+    },
     {
       "tag": "v0.2.1",
       "url": "https://github.com/plasticbugs/parrot-plugin-atari7800/releases/tag/v0.2.1",
@@ -97,7 +104,7 @@
     }
   ],
   "added": "2026-11-29",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "The Atari 7800 is MAME 0.288's a7800 driver in C, BSD 3-Clause: a7800.cpp and maria.cpp by Dan Boris, Fabio Priuli, Mike Saarna and Robert Tuccitto, the cart slot by Fabio Priuli, the 6502 by Olivier Galibert, the 6532 by Curt Coder, and parts of the POKEY by Brad Oliver, Eric Smith and Juergen Buc\u2026"
 }
