@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.apple2",
   "name": "Apple IIe",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "by": "Parrot Cart",
   "description": "Emulator for the Apple IIe computer",
   "repo": "plasticbugs/parrot-plugin-apple2",
@@ -34,24 +34,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-apple2/blob/v0.1.0/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-apple2/blob/v0.1.1/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-apple2/tree/v0.1.0",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-apple2/blob/v0.1.0/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-apple2/tree/v0.1.1",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-apple2/blob/v0.1.1/README.md",
   "release": {
-    "tag": "v0.1.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-apple2/releases/tag/v0.1.0",
-    "published": "2026-12-13"
+    "tag": "v0.1.1",
+    "url": "https://github.com/plasticbugs/parrot-plugin-apple2/releases/tag/v0.1.1",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "APPLE2E.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-apple2/releases/download/v0.1.0/APPLE2E.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-apple2/releases/download/v0.1.1/APPLE2E.CVP",
     "size": 148804,
-    "sha256": "1177a171b80d0d8c7466fcc5def8ed2b6f9bbedd68e776fff70f382ac72e4171"
+    "sha256": "37ba5e37ea0ded90187c06df13ff827735c563b211fb513f011b628638195cb0"
   },
   "image": {
     "size": 144640,
-    "sha256": "4ae3c50eea1bba40970752088e17464a86e5dcb043bb0466beadc0dbdfff4a25",
+    "sha256": "a3b736c6bf01b11051dfcdb5caeb8afe77fcb646b5996743b7361e1e08cce75e",
     "kind": "sram"
   },
   "readme": {
@@ -65,7 +65,7 @@
       "file": "README.md",
       "size": 6488,
       "sha256": "0ed77045778cd38341115c80bf70f288d18732aa3ce2f210c5e10034e4534d14",
-      "url": "https://github.com/plasticbugs/parrot-plugin-apple2/blob/v0.1.0/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-apple2/blob/v0.1.1/README.md"
     }
   },
   "screenshots": [
@@ -87,6 +87,13 @@
   ],
   "history": [
     {
+      "tag": "v0.1.1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-apple2/releases/tag/v0.1.1",
+      "published": "2026-12-24",
+      "version": "0.1.1",
+      "notes": "Changes since 0.1.0:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-apple2/tree/v0.1.1"
+    },
+    {
       "tag": "v0.1.0",
       "url": "https://github.com/plasticbugs/parrot-plugin-apple2/releases/tag/v0.1.0",
       "published": "2026-12-13",
@@ -95,7 +102,7 @@
     }
   ],
   "added": "2026-12-13",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "MII's 65C02 and floppy code, by Michel Pollet, MIT:; FRANK Apple, the RP2350 Apple IIe this is ported from, by Mikhail Matveev, MIT:; FRANK Apple credits Apple2TS for Apple II details, by Chris Torrence and Michael Morrison, CC BY-SA 4.0:; Parrot Cart SDK, by the Parrot Cart contributors, MIT:; Tin\u2026"
 }

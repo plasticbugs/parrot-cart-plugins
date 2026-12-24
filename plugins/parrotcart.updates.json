@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.updates",
   "name": "Online Updater",
-  "version": "0.2.6",
+  "version": "0.3.0",
   "by": "Parrot Cart",
   "description": "Plugin and firmware updates over Wi-Fi",
   "repo": "plasticbugs/parrot-plugin-updates",
@@ -27,58 +27,65 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-updates/blob/v0.2.6/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-updates/blob/v0.3.0/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-updates/tree/v0.2.6",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-updates/blob/v0.2.6/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-updates/tree/v0.3.0",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-updates/blob/v0.3.0/README.md",
   "release": {
-    "tag": "v0.2.6",
-    "url": "https://github.com/plasticbugs/parrot-plugin-updates/releases/tag/v0.2.6",
+    "tag": "v0.3.0",
+    "url": "https://github.com/plasticbugs/parrot-plugin-updates/releases/tag/v0.3.0",
     "published": "2026-12-24"
   },
   "download": {
     "name": "UPDATES.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-updates/releases/download/v0.2.6/UPDATES.CVP",
-    "size": 1262080,
-    "sha256": "b45a91cf082fe6ed2c7c6b1af768192dd153b48bb777705e1fbe0158edc47c21"
+    "url": "https://github.com/plasticbugs/parrot-plugin-updates/releases/download/v0.3.0/UPDATES.CVP",
+    "size": 1278464,
+    "sha256": "cf5568191ab5ea54d3914ca95fbc4f66b0edf26e28898fd70baf38f45f30274c"
   },
   "image": {
-    "size": 167424,
-    "sha256": "9cd1d761c6e598712c161a7756001f07e273771775902e957f3dff4d59f0936e",
+    "size": 182784,
+    "sha256": "f5508e49141d620de06983ff56f94250dccea8a22cb9a6c7f758e66ea3bf23cf",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 4016,
-      "sha256": "42db55325c6a6dcd4ed7aedbc67e185b75a5c40e1ee7c24af48fc55953f2aeef",
-      "lines": 178
+      "size": 4799,
+      "sha256": "5303606a9581b0f9cd4ed8f5534f33f6c15585292a7fcbeb120d76a4fee62aa9",
+      "lines": 214
     },
     "web": {
       "file": "README.md",
-      "size": 8754,
-      "sha256": "28989007e0d18f3d49e9d9fe61a476d4f9e3f9736d1bead8b41b2045a4bbfabb",
-      "url": "https://github.com/plasticbugs/parrot-plugin-updates/blob/v0.2.6/README.md"
+      "size": 10334,
+      "sha256": "38152b196308f636ffe8d89ee1b5bd21e6bf93d7e23daa51ecb07c7dc2332565",
+      "url": "https://github.com/plasticbugs/parrot-plugin-updates/blob/v0.3.0/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 2687,
-      "sha256": "734bfb2bd1578578bc2cd1a7f6c7a89a78aed51dd5490dacaee89419e493cab6"
+      "size": 2332,
+      "sha256": "7c0e87d6e54ab13168b0aeaa76d49fe927af903da44fb8015509c83471cfd9b4"
     },
     {
       "file": "screenshot-2.png",
-      "size": 1364,
-      "sha256": "d263a1d8d70855812d0855ba074cb089e6f68aa06d5761ec9fab7acd31c64c93"
+      "size": 2451,
+      "sha256": "a664b07831482cb40cc468ce3e12ecfb96a72daa07a1f95ad398dd36c91d8c2d"
     },
     {
       "file": "screenshot-3.png",
-      "size": 1998,
-      "sha256": "77d0e5c88d032ce6778c5446d920bca0664db878ea78830167c71aed9bc664e2"
+      "size": 2618,
+      "sha256": "dd7ab02c007b8f86bba5e805b0f0e0195ece9c6a5a321c2c2317fcc78f457e31"
     }
   ],
   "history": [
+    {
+      "tag": "v0.3.0",
+      "url": "https://github.com/plasticbugs/parrot-plugin-updates/releases/tag/v0.3.0",
+      "published": "2026-12-24",
+      "version": "0.3.0",
+      "notes": "Online Updater has a new look.\n\nChanges since 0.2.6:\n\n- It has five pages now: Home, Plugins, Cart, Wi-Fi and Help. The stick's left and right go between them.\n- Home says what's out of date, and one press of fire on \"Update all\" gets it. Your plugins, the cart's firmware, the Wi-Fi adapter and your network are listed under it, each with how it stands.\n- If you don't have a Wi-Fi adapter yet, Home shows how to add one in three steps.\n- The cart's firmware has a page, and you can get it without the plugin updates.\n- An install shows which file it's on, with a bar for that file and one for all of them.\n- Help explains what the app does and what each button is for.\n- The menu's parrot is here too, with its red, yellow and blue.\n- The number keys work as before. New ones: 0 goes back to Home, and * goes to the next group in the list of plugins.\n- Downloads, Wi-Fi setup and the adapter's firmware (Parrot Wi-Fi 0.2.4) are the same as in 0.2.6.\n\nThe README, THIRD-PARTY.md and pico/NOTICES.txt have the credits and licenses.\n\nSource: https://github.com/plasticbugs/parrot-plugin-updates/tree/v0.3.0"
+    },
     {
       "tag": "v0.2.6",
       "url": "https://github.com/plasticbugs/parrot-plugin-updates/releases/tag/v0.2.6",
