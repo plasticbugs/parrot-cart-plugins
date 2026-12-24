@@ -1,0 +1,92 @@
+{
+  "schema": 2,
+  "id": "parrotcart.reefrun",
+  "name": "Reef Runner",
+  "version": "0.1.2",
+  "by": "Parrot Cart",
+  "description": "3D shooter over a coral sea",
+  "repo": "plasticbugs/parrot-plugin-reefrunner",
+  "repo_id": 1510626760,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "",
+  "opens": [],
+  "uses": [
+    "usb-host"
+  ],
+  "tags": [
+    "games"
+  ],
+  "works_with": [
+    "gamepad"
+  ],
+  "icon": "183c66ffc30049b6",
+  "file_icon": "0000000000000000",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-reefrunner/blob/v0.1.2/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-reefrunner/tree/v0.1.2",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-reefrunner/blob/v0.1.2/README.md",
+  "release": {
+    "tag": "v0.1.2",
+    "url": "https://github.com/plasticbugs/parrot-plugin-reefrunner/releases/tag/v0.1.2",
+    "published": "2026-12-24"
+  },
+  "download": {
+    "name": "REEFRUN.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-reefrunner/releases/download/v0.1.2/REEFRUN.CVP",
+    "size": 110940,
+    "sha256": "e983e2c6fced8c1a045f9fbd37aa6ea2d0369ee185691e9254a7429b6319e0eb"
+  },
+  "image": {
+    "size": 107776,
+    "sha256": "29b37f629a7b42e86087c15f253edcc5bfcd0425afb88a2e03a7bac733926bf3",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 2652,
+      "sha256": "6cee0bd1b8db06be79927bc3c43ab46d8e6cb27e0c6aec5dab50fca435f8b69d",
+      "lines": 143
+    },
+    "web": {
+      "file": "README.md",
+      "size": 2510,
+      "sha256": "024310928803479104f9c99b3d9c7036c0fbeeeba3018be6f6a479737597b959",
+      "url": "https://github.com/plasticbugs/parrot-plugin-reefrunner/blob/v0.1.2/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 866,
+      "sha256": "a3ecca5282b1a29f264090478584a3f800b8761e64ff770bda5531df4ff2efac"
+    },
+    {
+      "file": "screenshot-2.png",
+      "size": 961,
+      "sha256": "d22ae4fd8373bedb08f3f15348a508da5f0210fc3308c2aefff57e4480819695"
+    },
+    {
+      "file": "screenshot-3.png",
+      "size": 862,
+      "sha256": "24cdb5d8d3eb0c5b527a81405b0a7347ec70afc4fb1eb2a756084190736f12b6"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.2",
+      "url": "https://github.com/plasticbugs/parrot-plugin-reefrunner/releases/tag/v0.1.2",
+      "published": "2026-12-24",
+      "version": "0.1.2",
+      "notes": "The first release. Reef Runner is a 3D shooter over a coral sea, and you start it from Apps on the menu's Home page.\n\n- Fly a hover-skiff low between the reefs, through the arches and the rings, and shoot down the mechanical swarm. The Dredger comes up at the end.\n- Left fire is the cannon and right fire drops a depth charge. Key 3 is boost, 1 is brake and 5 is a spin that turns shots away.\n- Key 2 swaps up and down, if you like up to dive.\n- Play with the ColecoVision controller, the Super Action Controller or a USB pad. Pads need a powered USB hub.\n\nIt's built with the Parrot Cart SDK (MIT), the Raspberry Pi Pico SDK (BSD 3-Clause) and TinyUSB (MIT). The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-reefrunner/tree/v0.1.2"
+    }
+  ],
+  "added": "2026-12-24",
+  "updated": "2026-12-24",
+  "submission": null,
+  "credits": "Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by Ha Thach and contributors, MIT:; Raspberry Pi Pico SDK, BSD 3-Clause"
+}

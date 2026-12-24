@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.qbert",
   "name": "Q*bert",
-  "version": "0.1.14",
+  "version": "0.1.15",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 pyramid-hopping arcade game",
   "repo": "plasticbugs/parrot-plugin-qbert",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-qbert/blob/v0.1.14/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-qbert/blob/v0.1.15/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-qbert/tree/v0.1.14",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-qbert/blob/v0.1.14/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-qbert/tree/v0.1.15",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-qbert/blob/v0.1.15/README.md",
   "release": {
-    "tag": "v0.1.14",
-    "url": "https://github.com/plasticbugs/parrot-plugin-qbert/releases/tag/v0.1.14",
-    "published": "2026-12-02"
+    "tag": "v0.1.15",
+    "url": "https://github.com/plasticbugs/parrot-plugin-qbert/releases/tag/v0.1.15",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "QBERT.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-qbert/releases/download/v0.1.14/QBERT.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-qbert/releases/download/v0.1.15/QBERT.CVP",
     "size": 238256,
-    "sha256": "60bdc82a41701b2d7bb7cc4a8524c010cc5976193a24ba51d11e5ce5866de153"
+    "sha256": "78f091f030b013658f9fe15e7679906c7bc56fa35f9c4393dc9434e6feb275ad"
   },
   "image": {
     "size": 233472,
-    "sha256": "7590bd08ae884e64f495b58ef96ce37b894fd960c3ad8e18da225e6b66f0c01b",
+    "sha256": "4386fac17887f5b062b5a584b7b4ef68139c0c6512c51db58154b8b881df539d",
     "kind": "sram"
   },
   "readme": {
@@ -56,14 +56,14 @@
       "file": "README.md",
       "size": 6066,
       "sha256": "9fefc5ed25ba74e64f43e0a4f2c4130756c6d929ad512e15f6ba9201976fddd4",
-      "url": "https://github.com/plasticbugs/parrot-plugin-qbert/blob/v0.1.14/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-qbert/blob/v0.1.15/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1236,
-      "sha256": "5cdbbf1c43c7516dcc86dc0c08a07696b94ce5b148dd02b48714cc36f260ab89"
+      "size": 1239,
+      "sha256": "fdd6254e2bffacb64d2fd71f966de88c88fe6c91acf1196c4773be0fae9abc20"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.15",
+      "url": "https://github.com/plasticbugs/parrot-plugin-qbert/releases/tag/v0.1.15",
+      "published": "2026-12-24",
+      "version": "0.1.15",
+      "notes": "Changes since 0.1.14:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-qbert/tree/v0.1.15"
+    },
     {
       "tag": "v0.1.14",
       "url": "https://github.com/plasticbugs/parrot-plugin-qbert/releases/tag/v0.1.14",
@@ -123,7 +130,7 @@
     }
   ],
   "added": "2026-11-22",
-  "updated": "2026-12-02",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "The arcade emulation is a port of MAME 0.288's code, under the BSD-3-Clause license. Its authors are:; Fabrice Frances, Nicola Salmoria and Aaron Giles, for the Gottlieb driver.; Aaron Giles, for the Gottlieb sound board, MAME's scheduler and the watchdog.; Carl, for the 8088 CPU.; Olivier Galibert\u2026"
 }

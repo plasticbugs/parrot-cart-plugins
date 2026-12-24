@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.spyhunt",
   "name": "Spy Hunter",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "by": "Parrot Cart",
   "description": "Emulator for the 1983 spy car arcade game",
   "repo": "plasticbugs/parrot-plugin-spyhunt",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-spyhunt/blob/v0.1.1/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-spyhunt/blob/v0.1.2/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-spyhunt/tree/v0.1.1",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-spyhunt/blob/v0.1.1/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-spyhunt/tree/v0.1.2",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-spyhunt/blob/v0.1.2/README.md",
   "release": {
-    "tag": "v0.1.1",
-    "url": "https://github.com/plasticbugs/parrot-plugin-spyhunt/releases/tag/v0.1.1",
-    "published": "2026-12-13"
+    "tag": "v0.1.2",
+    "url": "https://github.com/plasticbugs/parrot-plugin-spyhunt/releases/tag/v0.1.2",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "SPYHUNT.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-spyhunt/releases/download/v0.1.1/SPYHUNT.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-spyhunt/releases/download/v0.1.2/SPYHUNT.CVP",
     "size": 176531,
-    "sha256": "a9860566843bd62c3c9631ef310139d2714566c898fd1b3fe2feced633ede062"
+    "sha256": "c909a0680ccbb0ee6016f761f1a4ce71604c5612fea35ad15d03d6b41babdee5"
   },
   "image": {
     "size": 172800,
-    "sha256": "3fc8910693f23d02b82639d0240026d52ea3f23855b7a38a30d3c41787712bfa",
+    "sha256": "61c4fe8ff5413eb5533d318348d61bda69e53579e204d24187e6b87b534938ef",
     "kind": "sram"
   },
   "readme": {
@@ -56,7 +56,7 @@
       "file": "README.md",
       "size": 5545,
       "sha256": "5c713bd5c0c85c39c6f1cc7a289521ed8a5b82c9c9eca1bbc5bffb8979e96d81",
-      "url": "https://github.com/plasticbugs/parrot-plugin-spyhunt/blob/v0.1.1/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-spyhunt/blob/v0.1.2/README.md"
     }
   },
   "screenshots": [
@@ -68,6 +68,13 @@
   ],
   "history": [
     {
+      "tag": "v0.1.2",
+      "url": "https://github.com/plasticbugs/parrot-plugin-spyhunt/releases/tag/v0.1.2",
+      "published": "2026-12-24",
+      "version": "0.1.2",
+      "notes": "Changes since 0.1.1:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-spyhunt/tree/v0.1.2"
+    },
+    {
       "tag": "v0.1.1",
       "url": "https://github.com/plasticbugs/parrot-plugin-spyhunt/releases/tag/v0.1.1",
       "published": "2026-12-13",
@@ -76,7 +83,7 @@
     }
   ],
   "added": "2026-12-13",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "Spy Hunter is a trademark of its owner. This plugin isn't made or approved by them.; MAME's Spy Hunter, SSIO and Cheap Squeak Deluxe drivers, by Aaron Giles, BSD 3-Clause: how the boards work; MAME's AY-3-8910, by Couriersud, BSD 3-Clause: the sound chips' code; Parrot Cart plugin template and SDK,\u2026"
 }

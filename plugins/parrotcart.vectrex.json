@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.vectrex",
   "name": "Vectrex",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "by": "Parrot Cart",
   "description": "Emulator for the vector-based home console",
   "repo": "plasticbugs/parrot-plugin-vectrex",
@@ -29,24 +29,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/blob/v0.2.1/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/blob/v0.2.2/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-vectrex/tree/v0.2.1",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-vectrex/blob/v0.2.1/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-vectrex/tree/v0.2.2",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-vectrex/blob/v0.2.2/README.md",
   "release": {
-    "tag": "v0.2.1",
-    "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/releases/tag/v0.2.1",
-    "published": "2026-12-13"
+    "tag": "v0.2.2",
+    "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/releases/tag/v0.2.2",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "VECTREX.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/releases/download/v0.2.1/VECTREX.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/releases/download/v0.2.2/VECTREX.CVP",
     "size": 189880,
-    "sha256": "3c02d97f150843c3d42f7ee0ed37e14403075f043052071c5f367ac724cfaeb8"
+    "sha256": "f6324f2cefaf709d5055c5f460b508b3a1fecdc0eab3c86307186ad89c424e4c"
   },
   "image": {
     "size": 185600,
-    "sha256": "ebce9a0db64519ba653a60e142caeb91d2b83b237dcab453884e215727e89756",
+    "sha256": "780bd938e33fabba2c597e132cf94d2a367069f34add9bb7c54d123f66a96ddd",
     "kind": "sram"
   },
   "readme": {
@@ -60,14 +60,14 @@
       "file": "README.md",
       "size": 4438,
       "sha256": "fb0babb62690215b87f5f79bcdaf5e153d279905b6c46009f5509904cdb5dd72",
-      "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/blob/v0.2.1/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/blob/v0.2.2/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1241,
-      "sha256": "08819ebcc09342b51ba6e5a43456740c6d9e773428022c81ee3b17555735da28"
+      "size": 1251,
+      "sha256": "e410c311112c9b7f3d2b69933d4e5d3567f1cf7b07e8b9a71b40298ad445d8cb"
     },
     {
       "file": "screenshot-2.png",
@@ -76,6 +76,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.2.2",
+      "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/releases/tag/v0.2.2",
+      "published": "2026-12-24",
+      "version": "0.2.2",
+      "notes": "Changes since 0.2.1:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-vectrex/tree/v0.2.2"
+    },
     {
       "tag": "v0.2.1",
       "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/releases/tag/v0.2.1",
@@ -113,7 +120,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "The Vectrex's VIA, beam and cartridge follow MAME's Vectrex driver by Mathis Rosenhauer and others. BSD-3-Clause. Source: https://github.com/mamedev/mame; The 6809 was written for the cart's Star Wars plugin and checked against MAME's.; MAME's license text is in the plugin's source.; TinyUSB by Ha\u2026"
 }

@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.mastersystem",
   "name": "SMS & Game Gear",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "by": "Parrot Cart",
   "description": "Emulator for Sega Master System and Game Gear",
   "repo": "plasticbugs/parrot-plugin-sms-gamegear",
@@ -30,24 +30,24 @@
   "license": {
     "spdx": "GPL-3.0",
     "name": "GNU General Public License v3.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/blob/v0.3.1/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/blob/v0.3.2/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/tree/v0.3.1",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/blob/v0.3.1/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/tree/v0.3.2",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/blob/v0.3.2/README.md",
   "release": {
-    "tag": "v0.3.1",
-    "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/releases/tag/v0.3.1",
-    "published": "2026-12-13"
+    "tag": "v0.3.2",
+    "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/releases/tag/v0.3.2",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "SMS.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/releases/download/v0.3.1/SMS.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/releases/download/v0.3.2/SMS.CVP",
     "size": 209012,
-    "sha256": "9407deea4c02f7af0651faeff005c03455dc8582d6ae14756bcf265c82ae338f"
+    "sha256": "5ecab5f2224ee55ffbaf0497145da92bf45666fada61289cb1c7147920b39f32"
   },
   "image": {
     "size": 205056,
-    "sha256": "ea1bbb7704c7acd23036f0124ba24560987b867b569e2732c037a08063d51857",
+    "sha256": "c09df3489cbffa7bc1b169b5c317a3b74adc56782314c442fd7e18e922161984",
     "kind": "sram"
   },
   "readme": {
@@ -61,14 +61,14 @@
       "file": "README.md",
       "size": 4091,
       "sha256": "c9bcb6f05f700b9cfa985d7d14faadf6344781c8b0c323fb8f1f14604e613ea7",
-      "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/blob/v0.3.1/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/blob/v0.3.2/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1630,
-      "sha256": "7425d0603ae5391a77de4cd97e2f62bcd822e52ce68235d5ea323a442b540697"
+      "size": 1581,
+      "sha256": "8fbb921d51ec73b487d1f4ee3331ef929798f013ef420a2358ff75d78a86675d"
     },
     {
       "file": "screenshot-2.png",
@@ -77,6 +77,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.3.2",
+      "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/releases/tag/v0.3.2",
+      "published": "2026-12-24",
+      "version": "0.3.2",
+      "notes": "Changes since 0.3.1:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nIt's made with SMS Plus by Charles MacDonald (GPL-2.0-or-later), its Pico port pico-smsplus by Frank Hoedemakers (GPL-3.0), the SG-1000 support from SMS Plus GX (GPL-2.0), the Z80 core by Juergen Buchmueller from MAME, TinyUSB (MIT) and OGX-Mini's Xbox pad drivers (MIT). The plugin is under the GPL-3.0. The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-sms-gamegear/tree/v0.3.2"
+    },
     {
       "tag": "v0.3.1",
       "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/releases/tag/v0.3.1",
@@ -128,7 +135,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "SMS Plus by Charles MacDonald, under the GPL-2.0-or-later.; pico-smsplus, the Pico port by Frank Hoedemakers, under the GPL-3.0. The source used here is at https://github.com/PicoPlus-devel/pico-smsplus; SG-1000 support (tms.c) from SMS Plus GX, under the GPL-2.0.; The Z80 core by Juergen Buchmuell\u2026"
 }

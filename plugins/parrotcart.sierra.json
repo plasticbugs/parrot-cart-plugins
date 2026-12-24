@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.sierra",
   "name": "Sierra",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "by": "Parrot Cart",
   "description": "Engine for Sierra's AGI and SCI adventure games",
   "repo": "plasticbugs/parrot-plugin-sierra",
@@ -33,24 +33,24 @@
   "license": {
     "spdx": "GPL-3.0",
     "name": "GNU General Public License v3.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-sierra/blob/v0.2.2/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-sierra/blob/v0.2.3/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-sierra/tree/v0.2.2",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-sierra/blob/v0.2.2/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-sierra/tree/v0.2.3",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-sierra/blob/v0.2.3/README.md",
   "release": {
-    "tag": "v0.2.2",
-    "url": "https://github.com/plasticbugs/parrot-plugin-sierra/releases/tag/v0.2.2",
-    "published": "2026-12-13"
+    "tag": "v0.2.3",
+    "url": "https://github.com/plasticbugs/parrot-plugin-sierra/releases/tag/v0.2.3",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "SIERRA.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-sierra/releases/download/v0.2.2/SIERRA.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-sierra/releases/download/v0.2.3/SIERRA.CVP",
     "size": 1009855,
-    "sha256": "db74d51b0ae5ea82dc2dff562d44b020ea9be9f535ee7babcf8c7338ae776150"
+    "sha256": "797307898104e8b2c4996e8b34ae97c8d68d3e7eac8d17ce8824dcc13bed956c"
   },
   "image": {
     "size": 1003776,
-    "sha256": "2ff3c3726f859cf0287bbfbf01e1e8245178130ce48cc50e6fa0a293c640276e",
+    "sha256": "372ef09d080eb0c6962ffd0864102491a550548b1e113e0590f7ec9ece30f418",
     "kind": "xip"
   },
   "readme": {
@@ -64,14 +64,14 @@
       "file": "README.md",
       "size": 5593,
       "sha256": "f448af8800a4abf170c0ee440c4b44ab3c122dc0aa54c95b49062ba479b0121e",
-      "url": "https://github.com/plasticbugs/parrot-plugin-sierra/blob/v0.2.2/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-sierra/blob/v0.2.3/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1507,
-      "sha256": "10238cd4ee26ac18abf23b6970b1e0c455b668962c5f953b3d4da625474870dd"
+      "size": 1514,
+      "sha256": "961b173ef12afcf7de8bd6e79751c8ef13f344dae924d9156a9f8cacc06c15ac"
     },
     {
       "file": "screenshot-2.png",
@@ -81,6 +81,13 @@
   ],
   "history": [
     {
+      "tag": "v0.2.3",
+      "url": "https://github.com/plasticbugs/parrot-plugin-sierra/releases/tag/v0.2.3",
+      "published": "2026-12-24",
+      "version": "0.2.3",
+      "notes": "Changes since 0.2.2:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-sierra/tree/v0.2.3"
+    },
+    {
       "tag": "v0.2.2",
       "url": "https://github.com/plasticbugs/parrot-plugin-sierra/releases/tag/v0.2.2",
       "published": "2026-12-13",
@@ -89,7 +96,7 @@
     }
   ],
   "added": "2026-12-13",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "ScummVM, by the ScummVM team, GPL-2.0-or-later: the AGI and SCI engines; FRANK Quest, by Mikhail Matveev, GPL-3.0-or-later, by way of Cabal: ScummVM on the RP2350, which this is ported from; The SCUMM plugin's sampled sound on the sound chip, by the Parrot Cart contributors, GPL-3.0-or-later:; Parr\u2026"
 }

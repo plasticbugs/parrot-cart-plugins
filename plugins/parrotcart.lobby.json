@@ -1,0 +1,93 @@
+{
+  "schema": 2,
+  "id": "parrotcart.lobby",
+  "name": "Game Lobby",
+  "version": "0.2.1",
+  "by": "Parrot Cart",
+  "description": "Finds online ColecoVision games to join",
+  "repo": "plasticbugs/parrot-plugin-lobby",
+  "repo_id": 1510626890,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "",
+  "opens": [],
+  "uses": [
+    "usb-host"
+  ],
+  "tags": [
+    "online"
+  ],
+  "works_with": [
+    "keyboard",
+    "gamepad"
+  ],
+  "icon": "7c82384410c6eeee",
+  "file_icon": "0000000000000000",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-lobby/blob/v0.2.1/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-lobby/tree/v0.2.1",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-lobby/blob/v0.2.1/README.md",
+  "release": {
+    "tag": "v0.2.1",
+    "url": "https://github.com/plasticbugs/parrot-plugin-lobby/releases/tag/v0.2.1",
+    "published": "2026-12-24"
+  },
+  "download": {
+    "name": "LOBBY.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-lobby/releases/download/v0.2.1/LOBBY.CVP",
+    "size": 153109,
+    "sha256": "2470c8be0c80fb08ae6a10dea01e617cb6f2a3fbc19a787355bda7d41a907361"
+  },
+  "image": {
+    "size": 149248,
+    "sha256": "9a2e1c870e568fc318ccd0fb6e8541f8d1c38228fdc1169f578c573be894363e",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 3349,
+      "sha256": "7656ee745531063c4b7dc48a5f330410e94f778080efaf5d0f8500908e2cdcbb",
+      "lines": 150
+    },
+    "web": {
+      "file": "README.md",
+      "size": 6529,
+      "sha256": "dd38ed437608abe99d2834705e68e554c2d20c7197c68f04c618e7a144baddeb",
+      "url": "https://github.com/plasticbugs/parrot-plugin-lobby/blob/v0.2.1/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 2449,
+      "sha256": "0c60d0dbbd67905e0e0ad6e246f66b4f46fc2e5c375d40fca193ceb87d33405c"
+    },
+    {
+      "file": "screenshot-2.png",
+      "size": 2213,
+      "sha256": "c95a5512944dd5835959a798e8ae0ec23a9e5bc35ef8e8c182f1c04bedd9ffc4"
+    },
+    {
+      "file": "screenshot-3.png",
+      "size": 2210,
+      "sha256": "e7176b958a0333de0d53ede15c5d702e024e9c204145067f5c5a76e5d82991cf"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.2.1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-lobby/releases/tag/v0.2.1",
+      "published": "2026-12-24",
+      "version": "0.2.1",
+      "notes": "The first release. Game Lobby shows who is playing ColecoVision games online on FujiNet's game lobby, and lets you join them. You start it from Apps on the menu's Home page.\n\n- Pick an open room and press fire. Game Lobby gets the game onto your card, and the cart's menu starts it.\n- Press \\* to set the name the other players see.\n- It needs a Raspberry Pi Pico 2 W on a powered USB hub, set up as the cart's Wi-Fi adapter with the Online Updater plugin.\n- To play, the cart needs firmware 1.27 or newer.\n\nGame Lobby isn't made by the FujiNet project. The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-lobby/tree/v0.2.1"
+    }
+  ],
+  "added": "2026-12-24",
+  "updated": "2026-12-24",
+  "submission": null,
+  "credits": "The rooms come from the FujiNet game lobby, which Game Lobby only reads:; The games come from their own servers, which Game Lobby only reads. Each game is by its own makers.; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by Ha Thach and contributors, MIT:; Ras\u2026"
+}

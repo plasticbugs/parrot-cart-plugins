@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.mario",
   "name": "Mario Bros.",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "by": "Parrot Cart",
   "description": "Emulator for the 1983 two-player platform arcade game",
   "repo": "plasticbugs/parrot-plugin-mario",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mario/blob/v0.1.6/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-mario/blob/v0.1.7/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-mario/tree/v0.1.6",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mario/blob/v0.1.6/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-mario/tree/v0.1.7",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mario/blob/v0.1.7/README.md",
   "release": {
-    "tag": "v0.1.6",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mario/releases/tag/v0.1.6",
-    "published": "2026-12-13"
+    "tag": "v0.1.7",
+    "url": "https://github.com/plasticbugs/parrot-plugin-mario/releases/tag/v0.1.7",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "MARIO.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mario/releases/download/v0.1.6/MARIO.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-mario/releases/download/v0.1.7/MARIO.CVP",
     "size": 280460,
-    "sha256": "8b8966978aa09d61681d3769f2a3000cfd420b2559d2b51b45a0da5038acf3e8"
+    "sha256": "bca1513c62346b41fe1d8f9978da7db83f38b0a27a9b0768820d33136b92e3e0"
   },
   "image": {
     "size": 275712,
-    "sha256": "0fe1528ee20144ecbf24f89fe98f95c7135cabc85a05d6559d2e423e213459fc",
+    "sha256": "c17f9f7990ba2335d3c4dfe3a5a6eab63cfb26f683d0c1376184cd892123b6a2",
     "kind": "sram"
   },
   "readme": {
@@ -56,7 +56,7 @@
       "file": "README.md",
       "size": 4132,
       "sha256": "7e37c9b5caa125baa2a6715b7d2bc112da9f8b7ccb227f52cbc22143a5d7f329",
-      "url": "https://github.com/plasticbugs/parrot-plugin-mario/blob/v0.1.6/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-mario/blob/v0.1.7/README.md"
     }
   },
   "screenshots": [
@@ -67,6 +67,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.7",
+      "url": "https://github.com/plasticbugs/parrot-plugin-mario/releases/tag/v0.1.7",
+      "published": "2026-12-24",
+      "version": "0.1.7",
+      "notes": "Changes since 0.1.6:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-mario/tree/v0.1.7"
+    },
     {
       "tag": "v0.1.6",
       "url": "https://github.com/plasticbugs/parrot-plugin-mario/releases/tag/v0.1.6",
@@ -104,7 +111,7 @@
     }
   ],
   "added": "2026-11-29",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "MAME 0.288, BSD-3-Clause: the Mario Bros. driver by Mirko Buffoni and Couriersud, its sound netlist by Couriersud, the Z80 by Juergen Buchmueller and Andrei I. Holub, the MCS-48 by Dan Boris, Mirko Buffoni, Aaron Giles and Couriersud, the Z80 DMA by Couriersud, and the scheduler by Aaron Giles.; Pa\u2026"
 }

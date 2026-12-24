@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.lynx",
   "name": "Lynx",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "by": "Parrot Cart",
   "description": "Emulator for the Atari Lynx handheld",
   "repo": "plasticbugs/parrot-plugin-lynx",
@@ -29,24 +29,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-lynx/blob/v0.1.6/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-lynx/blob/v0.1.7/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-lynx/tree/v0.1.6",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-lynx/blob/v0.1.6/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-lynx/tree/v0.1.7",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-lynx/blob/v0.1.7/README.md",
   "release": {
-    "tag": "v0.1.6",
-    "url": "https://github.com/plasticbugs/parrot-plugin-lynx/releases/tag/v0.1.6",
-    "published": "2026-12-22"
+    "tag": "v0.1.7",
+    "url": "https://github.com/plasticbugs/parrot-plugin-lynx/releases/tag/v0.1.7",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "LYNX.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-lynx/releases/download/v0.1.6/LYNX.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-lynx/releases/download/v0.1.7/LYNX.CVP",
     "size": 206406,
-    "sha256": "9f8ad02d4daf824c5f05ab8584437e08811b52c8ea32518956a3e2dc79d9f53a"
+    "sha256": "303fe600aad62dc4306dc39db2da7305edb0e9604a29b95ce08ad5602e1bbab0"
   },
   "image": {
     "size": 201216,
-    "sha256": "d5585729b1bce7fa290998ba26dcd52e5beee980b3273d9f2d44c5dee198b8c0",
+    "sha256": "15be379168f4c3ee6dde78355a4f8dcfe28fa318fb93cc35ac4cb78fb18af992",
     "kind": "sram"
   },
   "readme": {
@@ -60,14 +60,14 @@
       "file": "README.md",
       "size": 4519,
       "sha256": "436b4a6e6045b373656465a30c862d8908f107be1a3e2e503cb1d3e68d8e7b95",
-      "url": "https://github.com/plasticbugs/parrot-plugin-lynx/blob/v0.1.6/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-lynx/blob/v0.1.7/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1479,
-      "sha256": "dfc68ab5b36a6221e08fbd454de5210d2b22d4b76332f828c6d1f093803e0782"
+      "size": 1481,
+      "sha256": "118f221f3c213ece63dbcb23439385029c61dd4975e0e7495e0e1c509ee1f68c"
     },
     {
       "file": "screenshot-2.png",
@@ -76,6 +76,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.7",
+      "url": "https://github.com/plasticbugs/parrot-plugin-lynx/releases/tag/v0.1.7",
+      "published": "2026-12-24",
+      "version": "0.1.7",
+      "notes": "Changes since 0.1.6:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nIt's made with Handy by K. Wilkins (zlib), the NES plugin's picture encoder (LGPL-2.1), TinyUSB (MIT) and OGX-Mini's Xbox pad drivers (MIT). The plugin is under the MIT license, except Handy (zlib) and the picture encoder (LGPL-2.1). The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-lynx/tree/v0.1.7"
+    },
     {
       "tag": "v0.1.6",
       "url": "https://github.com/plasticbugs/parrot-plugin-lynx/releases/tag/v0.1.6",
@@ -92,7 +99,7 @@
     }
   ],
   "added": "2026-12-19",
-  "updated": "2026-12-21",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "Handy, the Lynx emulator, by K. Wilkins, zlib, altered for the cart (vendor/handy/VENDORED.md):; The picture encoder (lib/nescv), from the Parrot Cart NES plugin, by the Parrot Cart contributors, GNU LGPL 2.1:; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by\u2026"
 }

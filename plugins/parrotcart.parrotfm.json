@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.parrotfm",
   "name": "Parrot FM",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "by": "Parrot Cart",
   "description": "FM synth, sampler and drum machine",
   "repo": "plasticbugs/parrot-plugin-parrotfm",
@@ -32,24 +32,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-parrotfm/blob/v0.2.1/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-parrotfm/blob/v0.2.2/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-parrotfm/tree/v0.2.1",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-parrotfm/blob/v0.2.1/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-parrotfm/tree/v0.2.2",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-parrotfm/blob/v0.2.2/README.md",
   "release": {
-    "tag": "v0.2.1",
-    "url": "https://github.com/plasticbugs/parrot-plugin-parrotfm/releases/tag/v0.2.1",
-    "published": "2026-12-13"
+    "tag": "v0.2.2",
+    "url": "https://github.com/plasticbugs/parrot-plugin-parrotfm/releases/tag/v0.2.2",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "PARROTFM.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-parrotfm/releases/download/v0.2.1/PARROTFM.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-parrotfm/releases/download/v0.2.2/PARROTFM.CVP",
     "size": 336334,
-    "sha256": "c2b2895d43286985ecb7758d1debc930e155c72417ed4c9ed8aaa1b2b0989c9a"
+    "sha256": "02a931d8d35ce0f39c880ad0c16d81fb824f593595081e0fe06ee0dbb1f1bce3"
   },
   "image": {
     "size": 331520,
-    "sha256": "d0beecf7e31789b0fb09dee92487bec2252f2493001c600c1849d278b8b8211d",
+    "sha256": "7572a9a3cde4cde0c5f17e1e3b46892f94586e7a6154e7a4111baf710a935fac",
     "kind": "sram"
   },
   "readme": {
@@ -63,7 +63,7 @@
       "file": "README.md",
       "size": 4211,
       "sha256": "438f08675bde79795b93f0ab140eecda54039ad5ec30fe7301e3532135366cde",
-      "url": "https://github.com/plasticbugs/parrot-plugin-parrotfm/blob/v0.2.1/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-parrotfm/blob/v0.2.2/README.md"
     }
   },
   "screenshots": [
@@ -85,6 +85,13 @@
   ],
   "history": [
     {
+      "tag": "v0.2.2",
+      "url": "https://github.com/plasticbugs/parrot-plugin-parrotfm/releases/tag/v0.2.2",
+      "published": "2026-12-24",
+      "version": "0.2.2",
+      "notes": "Changes since 0.2.1:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-parrotfm/tree/v0.2.2"
+    },
+    {
       "tag": "v0.2.1",
       "url": "https://github.com/plasticbugs/parrot-plugin-parrotfm/releases/tag/v0.2.1",
       "published": "2026-12-13",
@@ -93,7 +100,7 @@
     }
   ],
   "added": "2026-12-13",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; The FM sounds' scaling curves are from Music Synthesizer for Android, by Google, Apache 2.0:; TinyUSB, by Ha Thach and contributors, MIT:; Raspberry Pi Pico SDK, BSD 3-Clause: Source: https://github.com/plasticbugs/parrot-p\u2026"
 }

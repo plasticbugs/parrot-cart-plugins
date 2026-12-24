@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.virtualsgm",
   "name": "virtualSGM",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "by": "Parrot Cart",
   "description": "Emulator for ColecoVision games with a Super Game Module",
   "repo": "plasticbugs/parrot-plugin-virtualsgm",
@@ -29,24 +29,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/blob/v0.1.8/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/blob/v0.1.9/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/tree/v0.1.8",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/blob/v0.1.8/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/tree/v0.1.9",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/blob/v0.1.9/README.md",
   "release": {
-    "tag": "v0.1.8",
-    "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/releases/tag/v0.1.8",
-    "published": "2026-12-22"
+    "tag": "v0.1.9",
+    "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/releases/tag/v0.1.9",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "SGM.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/releases/download/v0.1.8/SGM.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/releases/download/v0.1.9/SGM.CVP",
     "size": 230137,
-    "sha256": "d16419ba85d77120b8d267d17fdb17f576b28de6e97ca19117db288cb40cf078"
+    "sha256": "780d98cb5ce8485f054b88a7fec51b2565636de5277e4d399c75254fc5c83fd1"
   },
   "image": {
     "size": 224768,
-    "sha256": "c019d390f2d346406991e9688db23d454c3db11410e67250f9a84ef64fa043d3",
+    "sha256": "b7285e2e701fe1cb08ec9ee0a3c43003c00096ede2425c7fadd7030cb6c2400e",
     "kind": "sram"
   },
   "readme": {
@@ -60,7 +60,7 @@
       "file": "README.md",
       "size": 10972,
       "sha256": "acdeea231e50bd27c4c72a0cea664f96a86e3f74c721818e86232bbdb4ea1d57",
-      "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/blob/v0.1.8/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/blob/v0.1.9/README.md"
     }
   },
   "screenshots": [
@@ -76,6 +76,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.9",
+      "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/releases/tag/v0.1.9",
+      "published": "2026-12-24",
+      "version": "0.1.9",
+      "notes": "Changes since 0.1.8:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nIt's made with MAME 0.288's Z80 (BSD 3-Clause), and it works as MAME 0.288's ColecoVision, Super Game Module and MegaCart do. USB pads use TinyUSB (MIT) and OGX-Mini's Xbox pad drivers (MIT). The plugin is under the MIT license. The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-virtualsgm/tree/v0.1.9"
+    },
     {
       "tag": "v0.1.8",
       "url": "https://github.com/plasticbugs/parrot-plugin-virtualsgm/releases/tag/v0.1.8",
@@ -113,7 +120,7 @@
     }
   ],
   "added": "2026-12-01",
-  "updated": "2026-12-21",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "The Z80 is MAME 0.288's, by Juergen Buchmueller and Andrei I. Holub, BSD 3-Clause:; The ColecoVision, the Super Game Module and the MegaCart work as MAME 0.288's do (the MAME team, BSD 3-Clause):; The video chip and the sound on the console come from the Parrot Cart MSX plugin, MIT:; TinyUSB by Ha\u2026"
 }

@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.pce",
   "name": "PC Engine",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "by": "Parrot Cart",
   "description": "Emulator for PC Engine and TurboGrafx-16 HuCard games",
   "repo": "plasticbugs/parrot-plugin-pcengine",
@@ -28,24 +28,24 @@
   "license": {
     "spdx": "GPL-3.0",
     "name": "GNU General Public License v3.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/blob/v0.2.2/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/blob/v0.2.3/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-pcengine/tree/v0.2.2",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-pcengine/blob/v0.2.2/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-pcengine/tree/v0.2.3",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-pcengine/blob/v0.2.3/README.md",
   "release": {
-    "tag": "v0.2.2",
-    "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/releases/tag/v0.2.2",
-    "published": "2026-12-22"
+    "tag": "v0.2.3",
+    "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/releases/tag/v0.2.3",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "PCE.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/releases/download/v0.2.2/PCE.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/releases/download/v0.2.3/PCE.CVP",
     "size": 172801,
-    "sha256": "5237cf68679babcf3287ac482c58fd0339a479d65979c29f87d1ccdf48fce283"
+    "sha256": "22d74f57184c647593fd0f663173cb1c572b189877874a79936ddf8977c89ebf"
   },
   "image": {
     "size": 167424,
-    "sha256": "60e0bd580983095ab3579915a4124e70766590f4b1e38884b2d6b6ac37f174d8",
+    "sha256": "95e1c49e418d0e8ef741bcd3a080a73cd40076510303aae2ae1ab573613948f1",
     "kind": "sram"
   },
   "readme": {
@@ -59,14 +59,14 @@
       "file": "README.md",
       "size": 5424,
       "sha256": "845467955dd9394729583b67c6a2203af51ea5e28bcc3eb84c45f31b80a0ab96",
-      "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/blob/v0.2.2/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/blob/v0.2.3/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1459,
-      "sha256": "9a8ac24949ee8ab18aea8d0e000c28a18d664ffa6cc407eb763c737c0723eec4"
+      "size": 1462,
+      "sha256": "58ae5d3633a821394d88d6a44df462bbc3bfdbaa770118b153676fb4ee07ed23"
     },
     {
       "file": "screenshot-2.png",
@@ -75,6 +75,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.2.3",
+      "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/releases/tag/v0.2.3",
+      "published": "2026-12-24",
+      "version": "0.2.3",
+      "notes": "Changes since 0.2.2:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nIt's made with PCE-GO by Alex Duchesne, from retro-go (GPL-2.0), in pico-pcePlus's copy (GPL-3.0), TinyUSB (MIT) and OGX-Mini's Xbox pad drivers (MIT). The plugin is under the GPL-3.0. The README and THIRD-PARTY.md have the full credits, and the source below has the changes made to PCE-GO.\n\nSource: https://github.com/plasticbugs/parrot-plugin-pcengine/tree/v0.2.3"
+    },
     {
       "tag": "v0.2.2",
       "url": "https://github.com/plasticbugs/parrot-plugin-pcengine/releases/tag/v0.2.2",
@@ -119,7 +126,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-12-21",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "PCE-GO by Alex Duchesne, from retro-go, under the GPL-2.0. It comes from HuExpress, Hu-Go! and Bero's PCE emulator.; This copy of PCE-GO is from pico-pcePlus, under the GPL-3.0. The source is at; TinyUSB by Ha Thach, under the MIT license. The source is at; OGX-Mini's Xbox pad drivers by wiredOppos\u2026"
 }

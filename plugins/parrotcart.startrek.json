@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.startrek",
   "name": "Star Trek",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 vector-based starship arcade game",
   "repo": "plasticbugs/parrot-plugin-startrek",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-startrek/blob/v0.1.8/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-startrek/blob/v0.1.9/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-startrek/tree/v0.1.8",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-startrek/blob/v0.1.8/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-startrek/tree/v0.1.9",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-startrek/blob/v0.1.9/README.md",
   "release": {
-    "tag": "v0.1.8",
-    "url": "https://github.com/plasticbugs/parrot-plugin-startrek/releases/tag/v0.1.8",
-    "published": "2026-12-02"
+    "tag": "v0.1.9",
+    "url": "https://github.com/plasticbugs/parrot-plugin-startrek/releases/tag/v0.1.9",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "STARTREK.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-startrek/releases/download/v0.1.8/STARTREK.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-startrek/releases/download/v0.1.9/STARTREK.CVP",
     "size": 249697,
-    "sha256": "3a7ba2176068e0a6d1139edad389e7d021703098e557512cbc179614f7b44086"
+    "sha256": "628d2aa5cbd4c9742740db59fdfe5cde36801cf1776529865e3341c3bbb49ebd"
   },
   "image": {
     "size": 245248,
-    "sha256": "8119150ed9c0a3377ce444ae4c070d9c31fdf5a206413b7d3e12103d7feb9ef2",
+    "sha256": "fbc8ab02a44498b35182e740863f2d0254681f14b9f87cf09273e03fe14b1518",
     "kind": "sram"
   },
   "readme": {
@@ -56,14 +56,14 @@
       "file": "README.md",
       "size": 5111,
       "sha256": "a36ce12a91f03e426cb3f3c7a50bd90dd7e7c11eb3333c79c6e114abaff6d632",
-      "url": "https://github.com/plasticbugs/parrot-plugin-startrek/blob/v0.1.8/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-startrek/blob/v0.1.9/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1281,
-      "sha256": "4c26c019d0277970fdbf90e9c2631ed577048bbb550a78b1bba0501ed63665ab"
+      "size": 1282,
+      "sha256": "8b2f7ae97ec642ddf9fb09ed528b1ffe5d1dbfdf001bcbd3c0a4a3a86aa06299"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.9",
+      "url": "https://github.com/plasticbugs/parrot-plugin-startrek/releases/tag/v0.1.9",
+      "published": "2026-12-24",
+      "version": "0.1.9",
+      "notes": "Changes since 0.1.8:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-startrek/tree/v0.1.9"
+    },
     {
       "tag": "v0.1.8",
       "url": "https://github.com/plasticbugs/parrot-plugin-startrek/releases/tag/v0.1.8",
@@ -109,7 +116,7 @@
     }
   ],
   "added": "2026-11-23",
-  "updated": "2026-12-02",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "Parts of this plugin are ports of MAME's code, or were checked against it. That code is under the BSD-3-Clause license, and its authors are:; Aaron Giles, for the Sega G80 vector driver, its vector generator, its security chip, the Universal Sound Board and the speech board.; Olivier Galibert, for\u2026"
 }

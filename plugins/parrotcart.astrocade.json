@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.astrocade",
   "name": "Astrocade",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "by": "Parrot Cart",
   "description": "Emulator for the Bally Astrocade console",
   "repo": "plasticbugs/parrot-plugin-astrocade",
@@ -31,24 +31,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-astrocade/blob/v0.1.0/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-astrocade/blob/v0.1.1/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-astrocade/tree/v0.1.0",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-astrocade/blob/v0.1.0/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-astrocade/tree/v0.1.1",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-astrocade/blob/v0.1.1/README.md",
   "release": {
-    "tag": "v0.1.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-astrocade/releases/tag/v0.1.0",
-    "published": "2026-12-19"
+    "tag": "v0.1.1",
+    "url": "https://github.com/plasticbugs/parrot-plugin-astrocade/releases/tag/v0.1.1",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "ASTRO.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-astrocade/releases/download/v0.1.0/ASTRO.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-astrocade/releases/download/v0.1.1/ASTRO.CVP",
     "size": 214976,
-    "sha256": "02d2fc849e457fc79a283f292c49e70327ffb905c61283554bf509038f2dcdc5"
+    "sha256": "c4ff75f8f661fbfcbfa51212a0e1283c138418fb801d0c621827d537b61509b0"
   },
   "image": {
     "size": 210688,
-    "sha256": "c5b83d635cdce15b0c5c355de9e0d6564a0f2049454e576f89907897f25d2368",
+    "sha256": "5eb13ee72e9e2331ce28531d52f06fc6f9dd9b61085dd745f97b023288effa5d",
     "kind": "sram"
   },
   "readme": {
@@ -62,14 +62,14 @@
       "file": "README.md",
       "size": 5583,
       "sha256": "b73037b704a426c121430e2f90c0f47ce26d089d18b8cb974a7f5a5a4c7aba57",
-      "url": "https://github.com/plasticbugs/parrot-plugin-astrocade/blob/v0.1.0/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-astrocade/blob/v0.1.1/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1297,
-      "sha256": "64b115a7ee7779ceba300867c6877eb109ad8cbbf8a620808b734d695f625aac"
+      "size": 1294,
+      "sha256": "38609cdce326d5e301da92ef7520bde565c170d064418f21b640817942a3d9a4"
     },
     {
       "file": "screenshot-2.png",
@@ -79,6 +79,13 @@
   ],
   "history": [
     {
+      "tag": "v0.1.1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-astrocade/releases/tag/v0.1.1",
+      "published": "2026-12-24",
+      "version": "0.1.1",
+      "notes": "Changes since 0.1.0:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nIt's made from MAME 0.288's Astrocade and Z80 (BSD 3-Clause), with the NES plugin's picture encoder (LGPL-2.1), TinyUSB (MIT) and OGX-Mini's Xbox pad drivers (MIT). The plugin is under the MIT license, with the MAME parts under BSD 3-Clause and the encoder under LGPL-2.1. The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-astrocade/tree/v0.1.1"
+    },
+    {
       "tag": "v0.1.0",
       "url": "https://github.com/plasticbugs/parrot-plugin-astrocade/releases/tag/v0.1.0",
       "published": "2026-12-19",
@@ -87,7 +94,7 @@
     }
   ],
   "added": "2026-12-19",
-  "updated": "2026-12-19",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "The Astrocade, from MAME 0.288's astrocde driver, by Nicola Salmoria, Mike Coates, Frank Palazzolo, Aaron Giles and Dirk Best, its sound by Aaron Giles and Frank Palazzolo, its controllers by Ryan Holtz, BSD 3-Clause:; The Z80, from MAME 0.288, by Juergen Buchmueller and Andrei I. Holub, BSD 3-Clau\u2026"
 }

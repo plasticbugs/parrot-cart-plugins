@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.mappy",
   "name": "Mappy",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "by": "Parrot Cart",
   "description": "Emulator for the 1983 police mouse arcade game",
   "repo": "plasticbugs/parrot-plugin-mappy",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mappy/blob/v0.1.9/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-mappy/blob/v0.1.10/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-mappy/tree/v0.1.9",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mappy/blob/v0.1.9/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-mappy/tree/v0.1.10",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mappy/blob/v0.1.10/README.md",
   "release": {
-    "tag": "v0.1.9",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mappy/releases/tag/v0.1.9",
-    "published": "2026-12-13"
+    "tag": "v0.1.10",
+    "url": "https://github.com/plasticbugs/parrot-plugin-mappy/releases/tag/v0.1.10",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "MAPPY.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mappy/releases/download/v0.1.9/MAPPY.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-mappy/releases/download/v0.1.10/MAPPY.CVP",
     "size": 199073,
-    "sha256": "dcf0f40698e4545428bcdde05a603ddc9ca19a95ce7a46ed8644c7b831d6fc8d"
+    "sha256": "2621d482cfa8ad39839325044a56527a22dcf71e3366a114f6216d545d3095a5"
   },
   "image": {
     "size": 193792,
-    "sha256": "fd22fd48b98c63d5a6d005ad5152bbc27b682e4c179021deb453fd3d6e10c710",
+    "sha256": "a9643ad706b196ac878ff934e1958bc115cfae6eb7e40fb18af1d0b74f2138f3",
     "kind": "sram"
   },
   "readme": {
@@ -56,14 +56,14 @@
       "file": "README.md",
       "size": 4771,
       "sha256": "3d5724f76abef71d14c0de00098b6b70652b16094ebbbc7022fc9465f61ad338",
-      "url": "https://github.com/plasticbugs/parrot-plugin-mappy/blob/v0.1.9/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-mappy/blob/v0.1.10/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1216,
-      "sha256": "5bfadefb7c6ba63f887fef6c34c455eee53479e3a744398c7928a9d3c14276db"
+      "size": 1240,
+      "sha256": "51cb56a80c63b9132240d4893e75d48abfe599fbf8dfa70de8c72c47961d30c7"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.10",
+      "url": "https://github.com/plasticbugs/parrot-plugin-mappy/releases/tag/v0.1.10",
+      "published": "2026-12-24",
+      "version": "0.1.10",
+      "notes": "Changes since 0.1.9:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-mappy/tree/v0.1.10"
+    },
     {
       "tag": "v0.1.9",
       "url": "https://github.com/plasticbugs/parrot-plugin-mappy/releases/tag/v0.1.9",
@@ -116,7 +123,7 @@
     }
   ],
   "added": "2026-11-23",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "Parts of this plugin are ports of MAME's code, or were checked against it. That code is under the BSD-3-Clause license, and its authors are:; Nicola Salmoria, for the Mappy driver, its video and the Namco I/O chips.; Nicola Salmoria and Aaron Giles, for the Namco sound chip.; Nathan Woods, for the\u2026"
 }

@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.dkongjr",
   "name": "Donkey Kong Jr.",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 vine-climbing arcade sequel",
   "repo": "plasticbugs/parrot-plugin-dkongjr",
@@ -26,24 +26,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/blob/v0.1.9/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/blob/v0.1.10/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/tree/v0.1.9",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/blob/v0.1.9/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/tree/v0.1.10",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/blob/v0.1.10/README.md",
   "release": {
-    "tag": "v0.1.9",
-    "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/releases/tag/v0.1.9",
-    "published": "2026-12-13"
+    "tag": "v0.1.10",
+    "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/releases/tag/v0.1.10",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "DKONGJR.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/releases/download/v0.1.9/DKONGJR.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/releases/download/v0.1.10/DKONGJR.CVP",
     "size": 161682,
-    "sha256": "d7d73713a551099a2f7bb952e6e1c34ab93cfa9c54f561d056ef619cc4e528ed"
+    "sha256": "80dd1ba281238dbfafaa97bbece61da1edb4db29d0aaef4f358b0bb2a7dff807"
   },
   "image": {
     "size": 156160,
-    "sha256": "f5305d64d610b6fd1ae7d4ab48a9d31b5ce2f2dd749a9396b2e16077245168e1",
+    "sha256": "3f2c3993fcaefb30743e5937e51f50bc034b9258decacc72e3416a1581fe81e6",
     "kind": "sram"
   },
   "readme": {
@@ -57,14 +57,14 @@
       "file": "README.md",
       "size": 4847,
       "sha256": "7b31a99a28a02b1ca44c7e7dae17ada11ccd09a22f026f259046349ce2990d10",
-      "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/blob/v0.1.9/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/blob/v0.1.10/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1302,
-      "sha256": "36f60774791210a881374175d14226ad7b7f4bb1129c33d7506a03ca523fc176"
+      "size": 1319,
+      "sha256": "aebfe618b0365dad5e9ab82a5314666be3d7b93e344f6e781c6ad7e62acd48be"
     },
     {
       "file": "screenshot-2.png",
@@ -73,6 +73,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.10",
+      "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/releases/tag/v0.1.10",
+      "published": "2026-12-24",
+      "version": "0.1.10",
+      "notes": "Changes since 0.1.9:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-dkongjr/tree/v0.1.10"
+    },
     {
       "tag": "v0.1.9",
       "url": "https://github.com/plasticbugs/parrot-plugin-dkongjr/releases/tag/v0.1.9",
@@ -117,7 +124,7 @@
     }
   ],
   "added": "2026-11-23",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "The board, its sound circuits, the 8035 and the Z80 follow MAME 0.288: dkong.cpp, dkonga.cpp and dkongv.cpp by Couriersud, the discrete sound modules by K. Wilkins, Couriersud, Derrick Renaud and Frank Palazzolo, mcs48.cpp by Dan Boris, Mirko Buffoni, Aaron Giles and Couriersud, and z80.cpp by Juer\u2026"
 }

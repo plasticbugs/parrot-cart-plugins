@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.pacman",
   "name": "Pac-Man",
-  "version": "0.1.14",
+  "version": "0.1.15",
   "by": "Parrot Cart",
   "description": "Emulator for the 1980 maze arcade game",
   "repo": "plasticbugs/parrot-plugin-pacman",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-pacman/blob/v0.1.14/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-pacman/blob/v0.1.15/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-pacman/tree/v0.1.14",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-pacman/blob/v0.1.14/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-pacman/tree/v0.1.15",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-pacman/blob/v0.1.15/README.md",
   "release": {
-    "tag": "v0.1.14",
-    "url": "https://github.com/plasticbugs/parrot-plugin-pacman/releases/tag/v0.1.14",
-    "published": "2026-12-13"
+    "tag": "v0.1.15",
+    "url": "https://github.com/plasticbugs/parrot-plugin-pacman/releases/tag/v0.1.15",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "PACMAN.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-pacman/releases/download/v0.1.14/PACMAN.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-pacman/releases/download/v0.1.15/PACMAN.CVP",
     "size": 254694,
-    "sha256": "824826ce7f3da24ec46e514080b2ca6416154107aec9cde6ce3c9ce808455229"
+    "sha256": "4b2539fd89503cbc707842d1d5ef9850e3c907488a108a69740f5bbd7a726049"
   },
   "image": {
     "size": 250624,
-    "sha256": "a3341a285f9b74c8089f980b2ec0b439e45839f6596c278aebb8729f43d2ba29",
+    "sha256": "e8b75249d7816ca031c1a098e320093f5daad15c273781935a58b8d5fc4fa134",
     "kind": "sram"
   },
   "readme": {
@@ -56,14 +56,14 @@
       "file": "README.md",
       "size": 4502,
       "sha256": "8904e32efea7d4a11b5af831e8c186b5b69c57548b52c97ee4fb556d584aaec1",
-      "url": "https://github.com/plasticbugs/parrot-plugin-pacman/blob/v0.1.14/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-pacman/blob/v0.1.15/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1229,
-      "sha256": "d06c571c43f1bb66923a2d6de19ad765e0bed991fa0796ff876a05864dd6f941"
+      "size": 1259,
+      "sha256": "992ce9a35ef0e6c67e5b4146306223d183826908cea3de3b6ab0f6bbcacfdd7f"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.15",
+      "url": "https://github.com/plasticbugs/parrot-plugin-pacman/releases/tag/v0.1.15",
+      "published": "2026-12-24",
+      "version": "0.1.15",
+      "notes": "Changes since 0.1.14:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-pacman/tree/v0.1.15"
+    },
     {
       "tag": "v0.1.14",
       "url": "https://github.com/plasticbugs/parrot-plugin-pacman/releases/tag/v0.1.14",
@@ -130,7 +137,7 @@
     }
   ],
   "added": "2026-11-22",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "The arcade emulation is a port of MAME 0.288's code, under the BSD-3-Clause license. Its authors are:; Nicola Salmoria and Stephane Humbert, for the Pac-Man driver.; Nicola Salmoria and Aaron Giles, for the Namco sound chip.; Aaron Giles, for MAME's scheduler and the watchdog.; Juergen Buchmueller\u2026"
 }

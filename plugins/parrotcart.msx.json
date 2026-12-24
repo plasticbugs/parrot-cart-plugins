@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.msx",
   "name": "MSX",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "by": "Parrot Cart",
   "description": "Emulator for MSX1 cartridge games",
   "repo": "plasticbugs/parrot-plugin-msx",
@@ -32,24 +32,24 @@
   "license": {
     "spdx": "GPL-3.0",
     "name": "GNU General Public License v3.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-msx/blob/v0.1.7/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-msx/blob/v0.1.8/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-msx/tree/v0.1.7",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-msx/blob/v0.1.7/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-msx/tree/v0.1.8",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-msx/blob/v0.1.8/README.md",
   "release": {
-    "tag": "v0.1.7",
-    "url": "https://github.com/plasticbugs/parrot-plugin-msx/releases/tag/v0.1.7",
-    "published": "2026-12-13"
+    "tag": "v0.1.8",
+    "url": "https://github.com/plasticbugs/parrot-plugin-msx/releases/tag/v0.1.8",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "MSX.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-msx/releases/download/v0.1.7/MSX.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-msx/releases/download/v0.1.8/MSX.CVP",
     "size": 244949,
-    "sha256": "ec73c1c78ab90bf5f24af8db4388a31a0b7ce3a47e49a533639f6387484cf1f7"
+    "sha256": "a03805b179b6dbe61b09e30c5ad752945995c5f0c0503b2e42e82297174c1c18"
   },
   "image": {
     "size": 239104,
-    "sha256": "bf47193e834c2fc46650cb1cd843bbd60083039b7ec4e3cd324af29c301885e6",
+    "sha256": "c4c25a1ce1de2c78c03583032fa2f75db2238cccab1183535ef5a0661a789f8c",
     "kind": "sram"
   },
   "readme": {
@@ -63,7 +63,7 @@
       "file": "README.md",
       "size": 6447,
       "sha256": "eab61eda7acccd520b1137fa97e2a04a0d70887225cae78cdb3ebcd51a1aadd0",
-      "url": "https://github.com/plasticbugs/parrot-plugin-msx/blob/v0.1.7/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-msx/blob/v0.1.8/README.md"
     }
   },
   "screenshots": [
@@ -84,6 +84,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.8",
+      "url": "https://github.com/plasticbugs/parrot-plugin-msx/releases/tag/v0.1.8",
+      "published": "2026-12-24",
+      "version": "0.1.8",
+      "notes": "Changes since 0.1.7:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nIt's made with the Z80 core by Juergen Buchmueller from MAME, by way of pico-smsplus (GPL-3.0), C-BIOS 0.29 (BSD), openMSX's software database, TinyUSB (MIT) and OGX-Mini's Xbox pad drivers (MIT). The plugin is under the GPL-3.0. The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-msx/tree/v0.1.8"
+    },
     {
       "tag": "v0.1.7",
       "url": "https://github.com/plasticbugs/parrot-plugin-msx/releases/tag/v0.1.7",
@@ -121,7 +128,7 @@
     }
   ],
   "added": "2026-11-19",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "The Z80 core by Juergen Buchmueller, from MAME, free for non-commercial use. It came by way of pico-smsplus by Frank Hoedemakers, under the GPL-3.0. The source is at https://github.com/PicoPlus-devel/pico-smsplus; C-BIOS 0.29 by the C-BIOS team, under a BSD license. Its notice is below. The source\u2026"
 }

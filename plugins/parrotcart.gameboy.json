@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.gameboy",
   "name": "Game Boy",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "by": "Parrot Cart",
   "description": "Emulator for the handheld console",
   "repo": "plasticbugs/parrot-plugin-gameboy",
@@ -29,24 +29,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-gameboy/blob/v0.1.10/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-gameboy/blob/v0.1.11/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-gameboy/tree/v0.1.10",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-gameboy/blob/v0.1.10/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-gameboy/tree/v0.1.11",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-gameboy/blob/v0.1.11/README.md",
   "release": {
-    "tag": "v0.1.10",
-    "url": "https://github.com/plasticbugs/parrot-plugin-gameboy/releases/tag/v0.1.10",
-    "published": "2026-12-13"
+    "tag": "v0.1.11",
+    "url": "https://github.com/plasticbugs/parrot-plugin-gameboy/releases/tag/v0.1.11",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "GB.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-gameboy/releases/download/v0.1.10/GB.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-gameboy/releases/download/v0.1.11/GB.CVP",
     "size": 149462,
-    "sha256": "7d17a7d7cae264b4167c0cd53d464ae7d0d73b1d8756593dd6ab0bf7361364f5"
+    "sha256": "fd05876cb61b4dd120eb98fbc5e67253bfb048cbacb88d7a3ab640b755539410"
   },
   "image": {
     "size": 146432,
-    "sha256": "09670a144c678c3b9cc0b564f2a95bc55066923bb2c6c3de5b6cd73bd0841337",
+    "sha256": "fa54a2b27cbe3af3ece515b7664ea1499dc9f16863fd4b61aedc24a19e8380a7",
     "kind": "sram"
   },
   "readme": {
@@ -60,14 +60,14 @@
       "file": "README.md",
       "size": 3205,
       "sha256": "067f92017236bd12ac7a8f5be3de476ca72c0f3e6f2f502f93cec956b9c82e25",
-      "url": "https://github.com/plasticbugs/parrot-plugin-gameboy/blob/v0.1.10/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-gameboy/blob/v0.1.11/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1530,
-      "sha256": "728147d57be969028d1099c677195d88b44d410929c42599ab98799cc77e3ff1"
+      "size": 1515,
+      "sha256": "fbc4b897275bc8d9036350148ca8f7cd3d591ca09e2b82ce8a2c2c41ba1b4864"
     },
     {
       "file": "screenshot-2.png",
@@ -76,6 +76,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.11",
+      "url": "https://github.com/plasticbugs/parrot-plugin-gameboy/releases/tag/v0.1.11",
+      "published": "2026-12-24",
+      "version": "0.1.11",
+      "notes": "Changes since 0.1.10:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-gameboy/tree/v0.1.11"
+    },
     {
       "tag": "v0.1.10",
       "url": "https://github.com/plasticbugs/parrot-plugin-gameboy/releases/tag/v0.1.10",
@@ -120,7 +127,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "Peanut-GB 1.3.0 by Mahyar Koshkouei, under the MIT license. The source is at https://github.com/deltabeard/Peanut-GB; Game Boy Color support from Peanut-GB's cgb branch, by froggestspirit, adapted by Tomas Vecera.; minigbapu by Alex Baines and Mahyar Koshkouei, from Peanut-GB's examples, under the\u2026"
 }

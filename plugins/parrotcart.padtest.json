@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.padtest",
   "name": "Pad Test",
-  "version": "0.1.14",
+  "version": "0.1.15",
   "by": "Parrot Cart",
   "description": "Tester for USB gamepads",
   "repo": "plasticbugs/parrot-plugin-padtest",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-padtest/blob/v0.1.14/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-padtest/blob/v0.1.15/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-padtest/tree/v0.1.14",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-padtest/blob/v0.1.14/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-padtest/tree/v0.1.15",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-padtest/blob/v0.1.15/README.md",
   "release": {
-    "tag": "v0.1.14",
-    "url": "https://github.com/plasticbugs/parrot-plugin-padtest/releases/tag/v0.1.14",
-    "published": "2026-12-13"
+    "tag": "v0.1.15",
+    "url": "https://github.com/plasticbugs/parrot-plugin-padtest/releases/tag/v0.1.15",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "PADTEST.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-padtest/releases/download/v0.1.14/PADTEST.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-padtest/releases/download/v0.1.15/PADTEST.CVP",
     "size": 133881,
-    "sha256": "37e6e9054392ced0c80c1004f243686866b00171ca6c5d8e57bdb7602cea2b7d"
+    "sha256": "fadcc12e2d273dc1afac50992e816ca30ef42e152d6994c86ef477a761aa86f4"
   },
   "image": {
     "size": 128000,
-    "sha256": "951b6bf4afd0e8d2823a0050a6eff183b1a941e945d4f6e868cf3481488c4eba",
+    "sha256": "d17b0635054965e30e430da1e25b591964ddb2d0c6294dd12c24de7f5ffed38d",
     "kind": "sram"
   },
   "readme": {
@@ -56,14 +56,14 @@
       "file": "README.md",
       "size": 5876,
       "sha256": "0e67172e755ad8ac1eeba10195b03c90c96084a038231f8283b63658f0456608",
-      "url": "https://github.com/plasticbugs/parrot-plugin-padtest/blob/v0.1.14/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-padtest/blob/v0.1.15/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1251,
-      "sha256": "f5f176ba0dfc2d565bc52b24f722d9ccaeb6c4bd7a293af202a10b5e53e9c22b"
+      "size": 1284,
+      "sha256": "12280bb8ac92110f3d456f981771767e60d0f76391f0466e3a5f2cf0d3f46315"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.15",
+      "url": "https://github.com/plasticbugs/parrot-plugin-padtest/releases/tag/v0.1.15",
+      "published": "2026-12-24",
+      "version": "0.1.15",
+      "notes": "Changes since 0.1.14:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-padtest/tree/v0.1.15"
+    },
     {
       "tag": "v0.1.14",
       "url": "https://github.com/plasticbugs/parrot-plugin-padtest/releases/tag/v0.1.14",
@@ -109,7 +116,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "TinyUSB by Ha Thach, under the MIT license. The source is at https://github.com/hathach/tinyusb; The Xbox pad code is based on OGX-Mini's, under the MIT license: Copyright (c) 2024 wiredOpposite, (c) 2024 OpenStickCommunity, (c) 2021 Jason Skuby, (c) 2020 Ryan Wendland. The source is at https://git\u2026"
 }

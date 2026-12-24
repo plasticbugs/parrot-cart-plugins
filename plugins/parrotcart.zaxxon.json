@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.zaxxon",
   "name": "Zaxxon",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 isometric space shooter arcade game",
   "repo": "plasticbugs/parrot-plugin-zaxxon",
@@ -26,24 +26,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/blob/v0.1.2/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/blob/v0.1.3/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/tree/v0.1.2",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/blob/v0.1.2/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/tree/v0.1.3",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/blob/v0.1.3/README.md",
   "release": {
-    "tag": "v0.1.2",
-    "url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/releases/tag/v0.1.2",
-    "published": "2026-12-13"
+    "tag": "v0.1.3",
+    "url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/releases/tag/v0.1.3",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "ZAXXON.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/releases/download/v0.1.2/ZAXXON.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/releases/download/v0.1.3/ZAXXON.CVP",
     "size": 233985,
-    "sha256": "15b3cbc21ef1580ae878a5b98bd43835f15d52dbe3142ce5d1b8d1e16d5f70de"
+    "sha256": "d531adf9e2e0f475c1e0e834107aab7ade5f484b784086420df275b22977902a"
   },
   "image": {
     "size": 232192,
-    "sha256": "120f9159834656b4a08c6c3c7d909233bcac98c9d0e20ef57541c661ecbc726c",
+    "sha256": "96098684814e477db743b281f443caca6c56feeee53931295b1a5919a2500a27",
     "kind": "sram"
   },
   "readme": {
@@ -57,7 +57,7 @@
       "file": "README.md",
       "size": 4347,
       "sha256": "8842086051e7dfdb926b267a7999ea4846e181eb4baef9a680a286b19cbb6f60",
-      "url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/blob/v0.1.2/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/blob/v0.1.3/README.md"
     }
   },
   "screenshots": [
@@ -74,6 +74,13 @@
   ],
   "history": [
     {
+      "tag": "v0.1.3",
+      "url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/releases/tag/v0.1.3",
+      "published": "2026-12-24",
+      "version": "0.1.3",
+      "notes": "Changes since 0.1.2:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-zaxxon/tree/v0.1.3"
+    },
+    {
       "tag": "v0.1.2",
       "url": "https://github.com/plasticbugs/parrot-plugin-zaxxon/releases/tag/v0.1.2",
       "published": "2026-12-13",
@@ -89,7 +96,7 @@
     }
   ],
   "added": "2026-12-13",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "How the board works, its video and what sets off its sounds: MAME 0.288's Zaxxon driver, by Nicola Salmoria and Stephane Humbert, BSD 3-Clause. The notes on its sound board are by Frank Palazzolo.; The Z80: MAME 0.288's, by Juergen Buchmueller and Andrei I. Holub, BSD 3-Clause, from the starter kit\u2026"
 }

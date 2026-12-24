@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.ti99",
   "name": "TI-99/4A",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "by": "Parrot Cart",
   "description": "Emulator for the TI-99/4A computer",
   "repo": "plasticbugs/parrot-plugin-ti99",
@@ -33,24 +33,24 @@
   "license": {
     "spdx": null,
     "name": "See the LICENSE file",
-    "url": "https://github.com/plasticbugs/parrot-plugin-ti99/blob/v0.2.0/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-ti99/blob/v0.2.1/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-ti99/tree/v0.2.0",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-ti99/blob/v0.2.0/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-ti99/tree/v0.2.1",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-ti99/blob/v0.2.1/README.md",
   "release": {
-    "tag": "v0.2.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-ti99/releases/tag/v0.2.0",
-    "published": "2026-12-13"
+    "tag": "v0.2.1",
+    "url": "https://github.com/plasticbugs/parrot-plugin-ti99/releases/tag/v0.2.1",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "TI99.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-ti99/releases/download/v0.2.0/TI99.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-ti99/releases/download/v0.2.1/TI99.CVP",
     "size": 180185,
-    "sha256": "14cd5cc14b9d4f0e5869c5a79f1ecb9c6953f1d90080deeb941bb3564d758291"
+    "sha256": "c7ce8b05ec69233ffb172bd49cd0b363cd30ac518d89e8c5ba6b7e863cd3f70b"
   },
   "image": {
     "size": 175616,
-    "sha256": "db1e42932b22aa6c92878986bf90bc8361c5505d7f67d6d358a2d3a5d3df3896",
+    "sha256": "0d3bbdd6607934edb6b0da9994a7a5a753674b8c38e64e34be2e5e7708af417c",
     "kind": "sram"
   },
   "readme": {
@@ -64,7 +64,7 @@
       "file": "README.md",
       "size": 7928,
       "sha256": "1f3666908aba8cc46ddedda97f19dcb72d03d4eb4c727e3259be760bc209d98f",
-      "url": "https://github.com/plasticbugs/parrot-plugin-ti99/blob/v0.2.0/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-ti99/blob/v0.2.1/README.md"
     }
   },
   "screenshots": [
@@ -81,6 +81,13 @@
   ],
   "history": [
     {
+      "tag": "v0.2.1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-ti99/releases/tag/v0.2.1",
+      "published": "2026-12-24",
+      "version": "0.2.1",
+      "notes": "Changes since 0.2.0:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-ti99/tree/v0.2.1"
+    },
+    {
       "tag": "v0.2.0",
       "url": "https://github.com/plasticbugs/parrot-plugin-ti99/releases/tag/v0.2.0",
       "published": "2026-12-13",
@@ -89,7 +96,7 @@
     }
   ],
   "added": "2026-12-13",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "The TMS9900 and TMS9901 come from DS99/4a by Dave Bernazzani (wavemotion-dave). Thanks profusely, Dave. Free for non-commercial use:; Parts of its CPU core come from Classic99 by Mike Brent, used with his permission; They came here through pico-994A, Frank Hoedemakers' port to the Raspberry Pi Pico\u2026"
 }

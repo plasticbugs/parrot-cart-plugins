@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.psgsynth",
   "name": "PSG Synth",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "by": "Parrot Cart",
   "description": "Synth for USB MIDI keyboards",
   "repo": "plasticbugs/parrot-plugin-psgsynth",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/blob/v1.0.6/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/blob/v1.0.7/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/tree/v1.0.6",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/blob/v1.0.6/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/tree/v1.0.7",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/blob/v1.0.7/README.md",
   "release": {
-    "tag": "v1.0.6",
-    "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/releases/tag/v1.0.6",
-    "published": "2026-12-13"
+    "tag": "v1.0.7",
+    "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/releases/tag/v1.0.7",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "PSGSYNTH.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/releases/download/v1.0.6/PSGSYNTH.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/releases/download/v1.0.7/PSGSYNTH.CVP",
     "size": 113036,
-    "sha256": "8033cfb68d4b095cb71bd7c1994e898112adc544608418d1758cb1df6a03b455"
+    "sha256": "6105af3bb99a5a5bdf28d238d97caac1915b45281af92f390b946947789f36b0"
   },
   "image": {
     "size": 110336,
-    "sha256": "1367891a013cd33fad67ce51f9a6ec7541948cef68c093f818924c58cac0ee46",
+    "sha256": "cead32b08f536f533049935a974d16fe870757a2679f10e309bb7cf5dcfa1c3a",
     "kind": "sram"
   },
   "readme": {
@@ -56,7 +56,7 @@
       "file": "README.md",
       "size": 2883,
       "sha256": "5beb122454d0ca86dd0f3da93e2b155bce9207f651284eb465bcb4c379b15daa",
-      "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/blob/v1.0.6/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/blob/v1.0.7/README.md"
     }
   },
   "screenshots": [
@@ -67,8 +67,8 @@
     },
     {
       "file": "screenshot-2.png",
-      "size": 1299,
-      "sha256": "4b3055ccf14c4c48a4950ba9c79dd95ac14815ed34e57890a371325e0184e95c"
+      "size": 1296,
+      "sha256": "ca5001ed17ca879f1d9f7a2c4528420cbc624423d36a219de6c1351188bbfd46"
     },
     {
       "file": "screenshot-3.png",
@@ -77,6 +77,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v1.0.7",
+      "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/releases/tag/v1.0.7",
+      "published": "2026-12-24",
+      "version": "1.0.7",
+      "notes": "Changes since 1.0.6:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-psgsynth/tree/v1.0.7"
+    },
     {
       "tag": "v1.0.6",
       "url": "https://github.com/plasticbugs/parrot-plugin-psgsynth/releases/tag/v1.0.6",
@@ -114,7 +121,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "TinyUSB by Ha Thach, under the MIT license. The source is at https://github.com/hathach/tinyusb; The plugin itself is by Parrot Cart."
 }

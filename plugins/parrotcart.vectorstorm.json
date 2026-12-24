@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.vectorstorm",
   "name": "Vector Storm",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "by": "Parrot Cart",
   "description": "Twin stick shooter made of neon lines",
   "repo": "plasticbugs/parrot-plugin-vectorstorm",
@@ -27,24 +27,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-vectorstorm/blob/v0.1.0/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-vectorstorm/blob/v0.1.1/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-vectorstorm/tree/v0.1.0",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-vectorstorm/blob/v0.1.0/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-vectorstorm/tree/v0.1.1",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-vectorstorm/blob/v0.1.1/README.md",
   "release": {
-    "tag": "v0.1.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-vectorstorm/releases/tag/v0.1.0",
-    "published": "2026-12-13"
+    "tag": "v0.1.1",
+    "url": "https://github.com/plasticbugs/parrot-plugin-vectorstorm/releases/tag/v0.1.1",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "VECTOR.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-vectorstorm/releases/download/v0.1.0/VECTOR.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-vectorstorm/releases/download/v0.1.1/VECTOR.CVP",
     "size": 281565,
-    "sha256": "a4cd1be750a6df71f4b9368e80a5654d443da12f47e9815302bddbb0cb28cb93"
+    "sha256": "ac55da5427abc082692c4532831b5fa55809ddba2f2b78ca6f2b61b6282b5f90"
   },
   "image": {
     "size": 279040,
-    "sha256": "12ce203af17e19e89a4b09320daa6511192f72d2cedb027ad1d96ef756ce40f4",
+    "sha256": "883a779b4b576a53d5cf7af4622ce6f7600d788e8446ad98c0689a96fbe156c7",
     "kind": "sram"
   },
   "readme": {
@@ -58,7 +58,7 @@
       "file": "README.md",
       "size": 2852,
       "sha256": "9736fc0d9c5e0246339b25f56a04b18b6d247f86a2e6aa601151163cfd73e28f",
-      "url": "https://github.com/plasticbugs/parrot-plugin-vectorstorm/blob/v0.1.0/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-vectorstorm/blob/v0.1.1/README.md"
     }
   },
   "screenshots": [
@@ -80,6 +80,13 @@
   ],
   "history": [
     {
+      "tag": "v0.1.1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-vectorstorm/releases/tag/v0.1.1",
+      "published": "2026-12-24",
+      "version": "0.1.1",
+      "notes": "Changes since 0.1.0:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-vectorstorm/tree/v0.1.1"
+    },
+    {
       "tag": "v0.1.0",
       "url": "https://github.com/plasticbugs/parrot-plugin-vectorstorm/releases/tag/v0.1.0",
       "published": "2026-12-13",
@@ -88,7 +95,7 @@
     }
   ],
   "added": "2026-12-13",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "Lua 5.4.8, by Roberto Ierusalimschy, Luiz Henrique de Figueiredo and Waldemar Celes at PUC-Rio, MIT:; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by Ha Thach and contributors, MIT:; OGX-Mini's Xbox pad drivers, by wiredOpposite, OpenStickCommunity, Jason Sku\u2026"
 }

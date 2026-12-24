@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.c64",
   "name": "C64",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "by": "Parrot Cart",
   "description": "Emulator for the Commodore 64 computer",
   "repo": "plasticbugs/parrot-plugin-c64",
@@ -31,24 +31,24 @@
   "license": {
     "spdx": "GPL-2.0",
     "name": "GNU General Public License v2.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-c64/blob/v0.1.1/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-c64/blob/v0.1.2/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-c64/tree/v0.1.1",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-c64/blob/v0.1.1/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-c64/tree/v0.1.2",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-c64/blob/v0.1.2/README.md",
   "release": {
-    "tag": "v0.1.1",
-    "url": "https://github.com/plasticbugs/parrot-plugin-c64/releases/tag/v0.1.1",
-    "published": "2026-12-13"
+    "tag": "v0.1.2",
+    "url": "https://github.com/plasticbugs/parrot-plugin-c64/releases/tag/v0.1.2",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "C64.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-c64/releases/download/v0.1.1/C64.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-c64/releases/download/v0.1.2/C64.CVP",
     "size": 156844,
-    "sha256": "e33345d6fbb759650a9b5f46bbae7c07b82afdb0d19054efb1d28eddf1b6c1f2"
+    "sha256": "c951023e21b43ec892e302f2707254e6096c003b7be6930e72bf9aed0308a265"
   },
   "image": {
     "size": 151808,
-    "sha256": "4d3ddf0b1e4dd0cd00436e46d5b0846f3b70ba0602534473eb6f674881b86fb9",
+    "sha256": "b597de65a322a18607ce84ccbc4112161df3085c24aaa6f34d66f2dd58f42e6b",
     "kind": "sram"
   },
   "readme": {
@@ -62,14 +62,14 @@
       "file": "README.md",
       "size": 4499,
       "sha256": "13f4b7ad3ebe101330b587447590c503638b0d9b81b228eb40e3fea46da37f7e",
-      "url": "https://github.com/plasticbugs/parrot-plugin-c64/blob/v0.1.1/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-c64/blob/v0.1.2/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1248,
-      "sha256": "f5a4ac5bd160488c411266f2f089d49ff0ef6bf4a0cbc3230cd7ade388f51880"
+      "size": 1251,
+      "sha256": "5180c906c5c2611cd8c8d495bd8e1aab2ca3d2c344c360b1e40e54c6ea17f591"
     },
     {
       "file": "screenshot-2.png",
@@ -79,6 +79,13 @@
   ],
   "history": [
     {
+      "tag": "v0.1.2",
+      "url": "https://github.com/plasticbugs/parrot-plugin-c64/releases/tag/v0.1.2",
+      "published": "2026-12-24",
+      "version": "0.1.2",
+      "notes": "Changes since 0.1.1:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-c64/tree/v0.1.2"
+    },
+    {
       "tag": "v0.1.1",
       "url": "https://github.com/plasticbugs/parrot-plugin-c64/releases/tag/v0.1.1",
       "published": "2026-12-13",
@@ -87,7 +94,7 @@
     }
   ],
   "added": "2026-12-13",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "Frodo, the C64 emulator this is built on, by Christian Bauer, GPL 2.0 or later:; FRANK C64, the RP2350 port of Frodo this started from, by Mikhail Matveev and DnCraptor, GPL 2.0 or later:; VICE, which FRANK C64's VIC-II follows:; Parrot Cart plugin template and SDK, by the Parrot Cart contributors,\u2026"
 }

@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.nes",
   "name": "NES",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "by": "Parrot Cart",
   "description": "Emulator for Nintendo's 8-bit console",
   "repo": "plasticbugs/parrot-plugin-nes",
@@ -28,24 +28,24 @@
   "license": {
     "spdx": "LGPL-2.1",
     "name": "GNU Lesser General Public License v2.1",
-    "url": "https://github.com/plasticbugs/parrot-plugin-nes/blob/v0.6.0/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-nes/blob/v0.6.1/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-nes/tree/v0.6.0",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-nes/blob/v0.6.0/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-nes/tree/v0.6.1",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-nes/blob/v0.6.1/README.md",
   "release": {
-    "tag": "v0.6.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-nes/releases/tag/v0.6.0",
-    "published": "2026-12-19"
+    "tag": "v0.6.1",
+    "url": "https://github.com/plasticbugs/parrot-plugin-nes/releases/tag/v0.6.1",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "NES.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-nes/releases/download/v0.6.0/NES.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-nes/releases/download/v0.6.1/NES.CVP",
     "size": 213288,
-    "sha256": "1431f4fc2fb0245ebaaf891b321e4b8341ac82f5d9ca3164110d9529441a2ddb"
+    "sha256": "399e83a055ad4eb64a9a3ad444fe29c64ea285b7414009b1c0ead30834421974"
   },
   "image": {
     "size": 208640,
-    "sha256": "dfb38de7442c31594c430ab4b44f9ffbb488ee06b9ce301ee7714a815dd7eeec",
+    "sha256": "84d3ced6c44ff844a033c5b71d02b14ed24c0d81ff70695acde58a3cc148cd39",
     "kind": "sram"
   },
   "readme": {
@@ -59,14 +59,14 @@
       "file": "README.md",
       "size": 4725,
       "sha256": "5bd815b5e2718546aae1a11ec2f59cc897a9ce3a84a407c20fde5b37e65a6b71",
-      "url": "https://github.com/plasticbugs/parrot-plugin-nes/blob/v0.6.0/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-nes/blob/v0.6.1/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1423,
-      "sha256": "06a785a8bb11df1a430aa0fec115ab2e45edc1cae7f82223d480d5f7007553eb"
+      "size": 1424,
+      "sha256": "45ac97a92d5b9c036c051c2b239b79cbfc4f794ca6bab29502b4b269444a5d4b"
     },
     {
       "file": "screenshot-2.png",
@@ -75,6 +75,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.6.1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-nes/releases/tag/v0.6.1",
+      "published": "2026-12-24",
+      "version": "0.6.1",
+      "notes": "Changes since 0.6.0:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nIt's made with QuickNES by Shay Green (blargg), from the frank-nes fork (LGPL-2.1-or-later), emu2413 by Mitsutaka Okazaki, TinyUSB (MIT) and OGX-Mini's Xbox pad drivers (MIT). The plugin is under the LGPL-2.1. The README and THIRD-PARTY.md have the full credits, and the source below has the changes made to QuickNES.\n\nSource: https://github.com/plasticbugs/parrot-plugin-nes/tree/v0.6.1"
+    },
     {
       "tag": "v0.6.0",
       "url": "https://github.com/plasticbugs/parrot-plugin-nes/releases/tag/v0.6.0",
@@ -126,7 +133,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-12-19",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "QuickNES, from NesEmu 0.7.0 by Shay Green (blargg), in the frank-nes fork, under the LGPL-2.1-or-later. The source is at https://github.com/rh1tech/frank-nes; emu2413 by Mitsutaka Okazaki, changed for VRC7 by xodnizel, under its own permissive license.; TinyUSB by Ha Thach, under the MIT license. T\u2026"
 }

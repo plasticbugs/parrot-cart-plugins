@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.psgtracker",
   "name": "PSG Tracker",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "by": "Parrot Cart",
   "description": "Step sequencer for the console's sound chip",
   "repo": "plasticbugs/parrot-plugin-psgtracker",
@@ -29,24 +29,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/blob/v0.1.4/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/blob/v0.1.5/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/tree/v0.1.4",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/blob/v0.1.4/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/tree/v0.1.5",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/blob/v0.1.5/README.md",
   "release": {
-    "tag": "v0.1.4",
-    "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/releases/tag/v0.1.4",
-    "published": "2026-12-13"
+    "tag": "v0.1.5",
+    "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/releases/tag/v0.1.5",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "PSGTRACK.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/releases/download/v0.1.4/PSGTRACK.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/releases/download/v0.1.5/PSGTRACK.CVP",
     "size": 171905,
-    "sha256": "c788a7fdd71a4f33685f0c3f08dfef3cbcaaf34cfef5cd4706778a020f16339f"
+    "sha256": "a166d9c6b2f78bac85c9865b3d479eab547111c9b58371bd6f79c5a76c3ccc37"
   },
   "image": {
     "size": 161280,
-    "sha256": "c53984c626006abb2af105ba1997191fede7b6f6bfb7a1942578f013e2fbf749",
+    "sha256": "ba504d2317889021ef7f7495e0f3a62c33d5d95fdf628d639b467aa7237a8c0f",
     "kind": "sram"
   },
   "readme": {
@@ -60,7 +60,7 @@
       "file": "README.md",
       "size": 9791,
       "sha256": "3e8deef22734183e7f0899c3b9da6ba41f1356aaf0c8da43df9fc640c0254f47",
-      "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/blob/v0.1.4/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/blob/v0.1.5/README.md"
     }
   },
   "screenshots": [
@@ -81,6 +81,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.5",
+      "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/releases/tag/v0.1.5",
+      "published": "2026-12-24",
+      "version": "0.1.5",
+      "notes": "Changes since 0.1.4:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-psgtracker/tree/v0.1.5"
+    },
     {
       "tag": "v0.1.4",
       "url": "https://github.com/plasticbugs/parrot-plugin-psgtracker/releases/tag/v0.1.4",
@@ -104,7 +111,7 @@
     }
   ],
   "added": "2026-11-29",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "Every sound is made by this plugin's own code, from the chip's tones and noise. There are no samples. The screen art and the icon are its own too.; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by Ha Thach and contributors, MIT:; OGX-Mini's Xbox pad drivers, b\u2026"
 }

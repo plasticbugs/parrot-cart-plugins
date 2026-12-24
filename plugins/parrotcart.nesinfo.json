@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.nesinfo",
   "name": "NES Info",
-  "version": "1.0.2",
+  "version": "1.0.5",
   "by": "Parrot Cart",
   "description": "Viewer for NES ROM headers",
   "repo": "plasticbugs/parrot-plugin-nesinfo",
@@ -22,24 +22,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-nesinfo/blob/v1.0.2/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-nesinfo/blob/v1.0.5/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-nesinfo/tree/v1.0.2",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-nesinfo/blob/v1.0.2/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-nesinfo/tree/v1.0.5",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-nesinfo/blob/v1.0.5/README.md",
   "release": {
-    "tag": "v1.0.2",
-    "url": "https://github.com/plasticbugs/parrot-plugin-nesinfo/releases/tag/v1.0.2",
-    "published": "2026-11-24"
+    "tag": "v1.0.5",
+    "url": "https://github.com/plasticbugs/parrot-plugin-nesinfo/releases/tag/v1.0.5",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "NESINFO.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-nesinfo/releases/download/v1.0.2/NESINFO.CVP",
-    "size": 68697,
-    "sha256": "48f9b7d9b7e6d946b7dfcaff606b0bed6bc7875b5a79a3dbab1ad8f0045b83d1"
+    "url": "https://github.com/plasticbugs/parrot-plugin-nesinfo/releases/download/v1.0.5/NESINFO.CVP",
+    "size": 69721,
+    "sha256": "0296732238ee50d2a1a6275632459781e5cd70ceaee60c3225f91d8c1448bb03"
   },
   "image": {
-    "size": 66816,
-    "sha256": "06e0d9ad091146c3c2c499285beee29e3da54b77f002f7edc48145de280b0ec4",
+    "size": 67840,
+    "sha256": "b702dabcbf66726cd17ed8ad302fc798b88518666fb29bc4cb9d1da8a2ab943d",
     "kind": "sram"
   },
   "readme": {
@@ -53,14 +53,14 @@
       "file": "README.md",
       "size": 2132,
       "sha256": "62cc00c4e378c596bcd85d4a61371b33a815eabd14a6b14fab101b0ca3abba95",
-      "url": "https://github.com/plasticbugs/parrot-plugin-nesinfo/blob/v1.0.2/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-nesinfo/blob/v1.0.5/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1094,
-      "sha256": "cc150fc4dc0d3f35565bc9b2dfa4b6e71e0fa43e71323e9871f05aec666cb142"
+      "size": 1396,
+      "sha256": "d86758b171087edf791f6b803160740d0cf6cec70f97af5a9477e5bdb3a4c2ff"
     },
     {
       "file": "screenshot-2.png",
@@ -69,6 +69,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v1.0.5",
+      "url": "https://github.com/plasticbugs/parrot-plugin-nesinfo/releases/tag/v1.0.5",
+      "published": "2026-12-24",
+      "version": "1.0.5",
+      "notes": "Changes since 1.0.2:\n\n- When the cart's light is turned off in the menu (firmware 1.18), it stays off while NES Info runs.\n- Files stored on the card in more than 1,024 pieces open now.\n- Fixes the stray lines and screen glitches on consoles without the Super Game Module.\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-nesinfo/tree/v1.0.5"
+    },
     {
       "tag": "v1.0.2",
       "url": "https://github.com/plasticbugs/parrot-plugin-nesinfo/releases/tag/v1.0.2",
@@ -85,7 +92,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-11-24",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "NES Info is by Parrot Cart. It uses no third-party emulator or library."
 }

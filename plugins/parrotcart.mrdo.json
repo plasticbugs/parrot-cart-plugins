@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.mrdo",
   "name": "Mr. Do!",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 digging arcade game",
   "repo": "plasticbugs/parrot-plugin-mrdo",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/blob/v0.1.8/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/blob/v0.1.9/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-mrdo/tree/v0.1.8",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mrdo/blob/v0.1.8/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-mrdo/tree/v0.1.9",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mrdo/blob/v0.1.9/README.md",
   "release": {
-    "tag": "v0.1.8",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/releases/tag/v0.1.8",
-    "published": "2026-12-13"
+    "tag": "v0.1.9",
+    "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/releases/tag/v0.1.9",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "MRDO.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/releases/download/v0.1.8/MRDO.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/releases/download/v0.1.9/MRDO.CVP",
     "size": 245451,
-    "sha256": "698451b6c3669db1b59bfdced92a9a2aa8ed9f402ffad594446cdf3afe746cc3"
+    "sha256": "d90498bb354b54546fcc597ef96a50ccf1a054ab97300eff719b589f2fd9235f"
   },
   "image": {
     "size": 241152,
-    "sha256": "ca8d6157a906933bec780beb466ceac2a64a237d940dfd4c5a245634292ae42d",
+    "sha256": "4914f8d0d874927ae85000a500bb0b19125af8fa33ace7c068dd4f30eb400ee4",
     "kind": "sram"
   },
   "readme": {
@@ -56,14 +56,14 @@
       "file": "README.md",
       "size": 4665,
       "sha256": "ed2c6cce30f55966195c3a98bee25b48c5bf40c2a47d246dd06a42d6b22d758c",
-      "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/blob/v0.1.8/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/blob/v0.1.9/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1219,
-      "sha256": "f3c6b1286bf75039fd9e74eaef8faf0feddce054e9141f3165e27e8622c285d6"
+      "size": 1228,
+      "sha256": "6d9dce19ede051e37f32d7218280be16f616d009f8b29411b30005f0c1c48372"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.9",
+      "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/releases/tag/v0.1.9",
+      "published": "2026-12-24",
+      "version": "0.1.9",
+      "notes": "Changes since 0.1.8:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-mrdo/tree/v0.1.9"
+    },
     {
       "tag": "v0.1.8",
       "url": "https://github.com/plasticbugs/parrot-plugin-mrdo/releases/tag/v0.1.8",
@@ -123,7 +130,7 @@
     }
   ],
   "added": "2026-11-22",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "The arcade emulation is a port of MAME 0.288's code, under the BSD-3-Clause license. Its authors are:; Nicola Salmoria, for the Mr. Do! driver and the SN76496 sound chip.; Juergen Buchmueller and Andrei I. Holub, for the Z80 CPU.; Aaron Giles, for MAME's scheduler, screen and tilemaps. You can find\u2026"
 }

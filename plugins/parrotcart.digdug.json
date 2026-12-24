@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.digdug",
   "name": "Dig Dug",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 tunnel-digging arcade game",
   "repo": "plasticbugs/parrot-plugin-digdug",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-digdug/blob/v0.1.9/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-digdug/blob/v0.1.10/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-digdug/tree/v0.1.9",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-digdug/blob/v0.1.9/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-digdug/tree/v0.1.10",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-digdug/blob/v0.1.10/README.md",
   "release": {
-    "tag": "v0.1.9",
-    "url": "https://github.com/plasticbugs/parrot-plugin-digdug/releases/tag/v0.1.9",
-    "published": "2026-12-13"
+    "tag": "v0.1.10",
+    "url": "https://github.com/plasticbugs/parrot-plugin-digdug/releases/tag/v0.1.10",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "DIGDUG.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-digdug/releases/download/v0.1.9/DIGDUG.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-digdug/releases/download/v0.1.10/DIGDUG.CVP",
     "size": 271478,
-    "sha256": "e6c970fe99a39054131df9b9bca39ffa744b009996353dbca02e8376986f4f1b"
+    "sha256": "5c7aa69557c1134a7f90838414ce9c84b60ff694a648d8b842f565dd372991b6"
   },
   "image": {
     "size": 268032,
-    "sha256": "c8356b1ea5388832f9e431032d38d9420912f66137675705e4e58c783063e067",
+    "sha256": "4a3b3ff844035723bd4710b11ace2a23e3bc54470b460c1bfb4c8ae499cda993",
     "kind": "sram"
   },
   "readme": {
@@ -56,7 +56,7 @@
       "file": "README.md",
       "size": 6121,
       "sha256": "5e4f695649d14d576ab6a63c550dc1732520542ea7ed65bd68b1634f1e22091c",
-      "url": "https://github.com/plasticbugs/parrot-plugin-digdug/blob/v0.1.9/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-digdug/blob/v0.1.10/README.md"
     }
   },
   "screenshots": [
@@ -67,6 +67,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.10",
+      "url": "https://github.com/plasticbugs/parrot-plugin-digdug/releases/tag/v0.1.10",
+      "published": "2026-12-24",
+      "version": "0.1.10",
+      "notes": "Changes since 0.1.9:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-digdug/tree/v0.1.10"
+    },
     {
       "tag": "v0.1.9",
       "url": "https://github.com/plasticbugs/parrot-plugin-digdug/releases/tag/v0.1.9",
@@ -104,7 +111,7 @@
     }
   ],
   "added": "2026-11-29",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "MAME's Dig Dug driver (galaga.cpp, digdug.cpp), by Nicola Salmoria, BSD 3-Clause:; MAME's Z80 (Juergen Buchmueller, Andrei I. Holub), MB88xx (Ernesto Corvi), Namco 06XX, 51XX and 53XX (Mike Harris, Aaron Giles), ER-2055 (Aaron Giles), Namco WSG sound (Nicola Salmoria, Aaron Giles), scheduler (Aaron\u2026"
 }

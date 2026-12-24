@@ -139,7 +139,7 @@ class UpdatePage(unittest.TestCase):
     def test_firmware_json(self):
         fw = json.loads(read(os.path.join(self.out, "firmware.json")))
         self.assertEqual(fw, build_site.load_firmware())
-        self.assertEqual((fw["version"], fw["size"]), ("1.20", 799744))
+        self.assertEqual((fw["version"], fw["size"]), ("1.27", 973312))
         self.assertEqual(fw["support"], "https://parrotcart.com/support/#firmware")
         bad = dict(fw, sha256="x")
         path = os.path.join(tmp(), "firmware.json")

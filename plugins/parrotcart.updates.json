@@ -1,0 +1,94 @@
+{
+  "schema": 2,
+  "id": "parrotcart.updates",
+  "name": "Online Updater",
+  "version": "0.2.6",
+  "by": "Parrot Cart",
+  "description": "Plugin and firmware updates over Wi-Fi",
+  "repo": "plasticbugs/parrot-plugin-updates",
+  "repo_id": 1510626838,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "",
+  "opens": [],
+  "uses": [
+    "usb-host"
+  ],
+  "tags": [
+    "online",
+    "tools"
+  ],
+  "works_with": [
+    "keyboard",
+    "gamepad"
+  ],
+  "icon": "7e813c4218240018",
+  "file_icon": "0000000000000000",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-updates/blob/v0.2.6/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-updates/tree/v0.2.6",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-updates/blob/v0.2.6/README.md",
+  "release": {
+    "tag": "v0.2.6",
+    "url": "https://github.com/plasticbugs/parrot-plugin-updates/releases/tag/v0.2.6",
+    "published": "2026-12-24"
+  },
+  "download": {
+    "name": "UPDATES.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-updates/releases/download/v0.2.6/UPDATES.CVP",
+    "size": 1262080,
+    "sha256": "b45a91cf082fe6ed2c7c6b1af768192dd153b48bb777705e1fbe0158edc47c21"
+  },
+  "image": {
+    "size": 167424,
+    "sha256": "9cd1d761c6e598712c161a7756001f07e273771775902e957f3dff4d59f0936e",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 4016,
+      "sha256": "42db55325c6a6dcd4ed7aedbc67e185b75a5c40e1ee7c24af48fc55953f2aeef",
+      "lines": 178
+    },
+    "web": {
+      "file": "README.md",
+      "size": 8754,
+      "sha256": "28989007e0d18f3d49e9d9fe61a476d4f9e3f9736d1bead8b41b2045a4bbfabb",
+      "url": "https://github.com/plasticbugs/parrot-plugin-updates/blob/v0.2.6/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 2687,
+      "sha256": "734bfb2bd1578578bc2cd1a7f6c7a89a78aed51dd5490dacaee89419e493cab6"
+    },
+    {
+      "file": "screenshot-2.png",
+      "size": 1364,
+      "sha256": "d263a1d8d70855812d0855ba074cb089e6f68aa06d5761ec9fab7acd31c64c93"
+    },
+    {
+      "file": "screenshot-3.png",
+      "size": 1998,
+      "sha256": "77d0e5c88d032ce6778c5446d920bca0664db878ea78830167c71aed9bc664e2"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.2.6",
+      "url": "https://github.com/plasticbugs/parrot-plugin-updates/releases/tag/v0.2.6",
+      "published": "2026-12-24",
+      "version": "0.2.6",
+      "notes": "The first release. Online Updater updates the plugins on your SD card over Wi-Fi, with no computer. You start it from Apps on the menu's Home page.\n\n- It lists the plugins on your card that have a newer version, and the ones you don't have yet. Tick what you want, and it downloads and installs them.\n- It gets new cart firmware too. The menu installs it the next time it starts.\n- You need a Raspberry Pi Pico 2 W and a powered USB hub. Plug a new Pico 2 W into the hub, and Online Updater turns it into the cart's Wi-Fi adapter.\n- Pick your Wi-Fi network on the TV, or on your phone by scanning the code on the TV.\n- The adapter's firmware, Parrot Wi-Fi 0.2.4, comes inside. Press 4 to update an adapter you already have.\n\nThe README, THIRD-PARTY.md and pico/NOTICES.txt have the credits and licenses.\n\nSource: https://github.com/plasticbugs/parrot-plugin-updates/tree/v0.2.6"
+    }
+  ],
+  "added": "2026-12-24",
+  "updated": "2026-12-24",
+  "submission": null,
+  "credits": "Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by Ha Thach and contributors, MIT:; Raspberry Pi Pico SDK, BSD 3-Clause:; The QR code is Online Updater's own, MIT, made from the QR code standard (ISO/IEC 18004).; Parrot Wi-Fi 0.2.4, the adapter's firmware, by th\u2026"
+}

@@ -1,0 +1,92 @@
+{
+  "schema": 2,
+  "id": "parrotcart.racer",
+  "name": "Polygon Prix",
+  "version": "0.2.2",
+  "by": "Parrot Cart",
+  "description": "3D racing game with open-wheel cars",
+  "repo": "plasticbugs/parrot-plugin-polygonprix",
+  "repo_id": 1510626685,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "",
+  "opens": [],
+  "uses": [
+    "usb-host"
+  ],
+  "tags": [
+    "games"
+  ],
+  "works_with": [
+    "gamepad"
+  ],
+  "icon": "7e18dbdb3cdbdb7e",
+  "file_icon": "0000000000000000",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-polygonprix/blob/v0.2.2/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-polygonprix/tree/v0.2.2",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-polygonprix/blob/v0.2.2/README.md",
+  "release": {
+    "tag": "v0.2.2",
+    "url": "https://github.com/plasticbugs/parrot-plugin-polygonprix/releases/tag/v0.2.2",
+    "published": "2026-12-24"
+  },
+  "download": {
+    "name": "RACER.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-polygonprix/releases/download/v0.2.2/RACER.CVP",
+    "size": 120867,
+    "sha256": "31a351793728adae7345b7b2ec40608162b09a0ef52bd6d3ea44ddd38e37e761"
+  },
+  "image": {
+    "size": 118272,
+    "sha256": "a8b7adb5da018fcd080f25af6bec7df5e51706ca775ca7a311bbc92989a9532b",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 2083,
+      "sha256": "42bbf64f15f59e052ab3df4379101388cc303f172e4becd4acd5d592c44cae04",
+      "lines": 98
+    },
+    "web": {
+      "file": "README.md",
+      "size": 2082,
+      "sha256": "7fb8e3a6ea2df0279068d862b15a9e3e32b4d9ef79c2e875fd7379fd75d39825",
+      "url": "https://github.com/plasticbugs/parrot-plugin-polygonprix/blob/v0.2.2/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 1911,
+      "sha256": "6c4219a6d2af3eb93874e6de7d0d3d884b6f46037cd9be86d5ed46c255df2e65"
+    },
+    {
+      "file": "screenshot-2.png",
+      "size": 1758,
+      "sha256": "7c3510044abc5377f6599ead848f7821c6ed2944c1ee9425f9c6d5af768c531d"
+    },
+    {
+      "file": "screenshot-3.png",
+      "size": 1460,
+      "sha256": "76b25dc1ca9a1249899579e215124fe8d09caaa341ffba891e40aa3437b5004a"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.2.2",
+      "url": "https://github.com/plasticbugs/parrot-plugin-polygonprix/releases/tag/v0.2.2",
+      "published": "2026-12-24",
+      "version": "0.2.2",
+      "notes": "The first release. Polygon Prix is a 3D racing game with open-wheel cars, and you start it from Apps on the menu's Home page.\n\n- Race a field of rivals on three courses: Meadow Ring, Harbour City and Summit Pass. Checkpoints add time to the clock.\n- Keys 1 to 4 pick one of four views, and # pauses.\n- The stick steers, right fire is the gas and left fire is the brake. The Super Action Controller, the Driving Module and the Roller Controller work too.\n- On a USB pad, the left stick steers and the triggers are the gas and the brake. Pads need a powered USB hub.\n- It doesn't keep records yet.\n\nIt's built with the Parrot Cart SDK (MIT), the Raspberry Pi Pico SDK (BSD 3-Clause) and TinyUSB (MIT). The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-polygonprix/tree/v0.2.2"
+    }
+  ],
+  "added": "2026-12-24",
+  "updated": "2026-12-24",
+  "submission": null,
+  "credits": "Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by Ha Thach and contributors, MIT:; Raspberry Pi Pico SDK, BSD 3-Clause"
+}

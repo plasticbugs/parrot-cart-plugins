@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.lua",
   "name": "Lua",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "by": "Parrot Cart",
   "description": "Write and run Lua programs on the console",
   "repo": "plasticbugs/parrot-plugin-lua",
@@ -29,24 +29,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-lua/blob/v0.1.10/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-lua/blob/v0.1.11/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-lua/tree/v0.1.10",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-lua/blob/v0.1.10/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-lua/tree/v0.1.11",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-lua/blob/v0.1.11/README.md",
   "release": {
-    "tag": "v0.1.10",
-    "url": "https://github.com/plasticbugs/parrot-plugin-lua/releases/tag/v0.1.10",
-    "published": "2026-12-13"
+    "tag": "v0.1.11",
+    "url": "https://github.com/plasticbugs/parrot-plugin-lua/releases/tag/v0.1.11",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "LUA.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-lua/releases/download/v0.1.10/LUA.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-lua/releases/download/v0.1.11/LUA.CVP",
     "size": 255542,
-    "sha256": "98887924f8497abf7a648d69534934cba8330f3e60cc3fc96d800c7d7ac8865e"
+    "sha256": "b0aa25c6540f60d5fae069af208669d815ec8048e24386f320a1cfabb5daef78"
   },
   "image": {
     "size": 252672,
-    "sha256": "3b562d617b3b005f11827dffaa44ce269b9131e062bc9c31b143f79b96dd8fe3",
+    "sha256": "645607d5a13a6bc74607db7e866efe2e1cdc34930c8907edeaa17ceee2ad3747",
     "kind": "sram"
   },
   "readme": {
@@ -60,7 +60,7 @@
       "file": "README.md",
       "size": 3971,
       "sha256": "1e729edc178bd9058d5f09d808633a4f5399b6b987a535c05982a3d875b18313",
-      "url": "https://github.com/plasticbugs/parrot-plugin-lua/blob/v0.1.10/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-lua/blob/v0.1.11/README.md"
     }
   },
   "screenshots": [
@@ -81,6 +81,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.11",
+      "url": "https://github.com/plasticbugs/parrot-plugin-lua/releases/tag/v0.1.11",
+      "published": "2026-12-24",
+      "version": "0.1.11",
+      "notes": "Changes since 0.1.10:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-lua/tree/v0.1.11"
+    },
     {
       "tag": "v0.1.10",
       "url": "https://github.com/plasticbugs/parrot-plugin-lua/releases/tag/v0.1.10",
@@ -125,7 +132,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "Lua 5.4.8, by Roberto Ierusalimschy, Luiz Henrique de Figueiredo and Waldemar Celes at PUC-Rio, MIT:; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by Ha Thach and contributors, MIT:; OGX-Mini's Xbox pad drivers, by wiredOpposite, OpenStickCommunity, Jason Sku\u2026"
 }

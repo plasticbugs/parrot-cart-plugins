@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.popeye",
   "name": "Popeye",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 heart-catching arcade game",
   "repo": "plasticbugs/parrot-plugin-popeye",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-popeye/blob/v0.1.7/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-popeye/blob/v0.1.8/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-popeye/tree/v0.1.7",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-popeye/blob/v0.1.7/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-popeye/tree/v0.1.8",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-popeye/blob/v0.1.8/README.md",
   "release": {
-    "tag": "v0.1.7",
-    "url": "https://github.com/plasticbugs/parrot-plugin-popeye/releases/tag/v0.1.7",
-    "published": "2026-12-13"
+    "tag": "v0.1.8",
+    "url": "https://github.com/plasticbugs/parrot-plugin-popeye/releases/tag/v0.1.8",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "POPEYE.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-popeye/releases/download/v0.1.7/POPEYE.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-popeye/releases/download/v0.1.8/POPEYE.CVP",
     "size": 254558,
-    "sha256": "0bb80dc9f07f0f948d35f1d2ebd3945c3ffee6aea5971c2c8a6ae173b7dd1bb4"
+    "sha256": "700f0369f6dc084f69256a525eefade0700db86cb4cba5fa6f55dc9a9ce72ce0"
   },
   "image": {
     "size": 249344,
-    "sha256": "5b630726019153b5c084effabe010a63e7581b5356ea05630fe5742da2dfd8e7",
+    "sha256": "110be551353b1717ee706c0e047fe5d00a398922df7db95f373271eebf329e56",
     "kind": "sram"
   },
   "readme": {
@@ -56,7 +56,7 @@
       "file": "README.md",
       "size": 4670,
       "sha256": "1d25c59e4195ab550259b77c2b2ca5ccafcda982325927853c501f0742b5e626",
-      "url": "https://github.com/plasticbugs/parrot-plugin-popeye/blob/v0.1.7/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-popeye/blob/v0.1.8/README.md"
     }
   },
   "screenshots": [
@@ -67,6 +67,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.8",
+      "url": "https://github.com/plasticbugs/parrot-plugin-popeye/releases/tag/v0.1.8",
+      "published": "2026-12-24",
+      "version": "0.1.8",
+      "notes": "Changes since 0.1.7:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-popeye/tree/v0.1.8"
+    },
     {
       "tag": "v0.1.7",
       "url": "https://github.com/plasticbugs/parrot-plugin-popeye/releases/tag/v0.1.7",
@@ -104,7 +111,7 @@
     }
   ],
   "added": "2026-11-29",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "MAME 0.288's Popeye driver (popeye.cpp, nlpopeye.cpp), by smf, Nicola Salmoria and Couriersud, BSD 3-Clause:; MAME 0.288's Z80 (Juergen Buchmueller, Andrei I. Holub), scheduler (Aaron Giles) and AY-3-8910 (Couriersud), in C in the plugin kit's lib/, BSD 3-Clause:; Parrot Cart plugin template and SD\u2026"
 }

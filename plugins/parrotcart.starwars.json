@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.starwars",
   "name": "Star Wars",
-  "version": "0.1.16",
+  "version": "0.1.17",
   "by": "Parrot Cart",
   "description": "Emulator for the vector-based arcade game",
   "repo": "plasticbugs/parrot-plugin-starwars",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-starwars/blob/v0.1.16/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-starwars/blob/v0.1.17/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-starwars/tree/v0.1.16",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-starwars/blob/v0.1.16/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-starwars/tree/v0.1.17",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-starwars/blob/v0.1.17/README.md",
   "release": {
-    "tag": "v0.1.16",
-    "url": "https://github.com/plasticbugs/parrot-plugin-starwars/releases/tag/v0.1.16",
-    "published": "2026-12-13"
+    "tag": "v0.1.17",
+    "url": "https://github.com/plasticbugs/parrot-plugin-starwars/releases/tag/v0.1.17",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "STARWARS.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-starwars/releases/download/v0.1.16/STARWARS.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-starwars/releases/download/v0.1.17/STARWARS.CVP",
     "size": 188300,
-    "sha256": "a6aa6888f5a7ed3c3e950f743c31153939166ad76df07210efd8c24ef93d8f70"
+    "sha256": "4d0178d5dd378fcf5dc270b69d6132b2c96416af06a90491543cbfddc202c5a6"
   },
   "image": {
     "size": 183808,
-    "sha256": "58625ff7cb1816a19d4c8125ac0c6089a773c9d8d013fbded2eb4522b5fdb355",
+    "sha256": "820b898c3d23ef4153f0bbe5d2ae121876eecec849e6b7962ce1e4b2290fbd3e",
     "kind": "sram"
   },
   "readme": {
@@ -56,14 +56,14 @@
       "file": "README.md",
       "size": 5933,
       "sha256": "f7f128bfd53dacddb63f5394565dae6c15bf6eb5c7b6af99dde83db2cf5f34d8",
-      "url": "https://github.com/plasticbugs/parrot-plugin-starwars/blob/v0.1.16/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-starwars/blob/v0.1.17/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1273,
-      "sha256": "f5fff1d2e5d44c18286685303e9b862e07ce9f657c2597b3ac0da7f9dc289b14"
+      "size": 1294,
+      "sha256": "bbf524362b829b3299e2ac5e9384e70d201f3155990a00f84f09f61c7dbfa5ee"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.17",
+      "url": "https://github.com/plasticbugs/parrot-plugin-starwars/releases/tag/v0.1.17",
+      "published": "2026-12-24",
+      "version": "0.1.17",
+      "notes": "Changes since 0.1.16:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-starwars/tree/v0.1.17"
+    },
     {
       "tag": "v0.1.16",
       "url": "https://github.com/plasticbugs/parrot-plugin-starwars/releases/tag/v0.1.16",
@@ -137,7 +144,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "Parts of this plugin are ports of MAME's code, or were checked against it. That code is under the BSD-3-Clause license, and its authors are:; Steve Baines and Frank Palazzolo, for the Star Wars driver and the matrix processor.; Mathis Rosenhauer, for the vector generator, with thanks to Eric Smith,\u2026"
 }

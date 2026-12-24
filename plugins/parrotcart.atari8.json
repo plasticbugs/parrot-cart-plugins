@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.atari8",
   "name": "Atari 8-bit",
-  "version": "0.1.3",
+  "version": "0.2.5",
   "by": "Parrot Cart",
   "description": "Emulator for Atari 8-bit computers and the Atari 5200",
   "repo": "plasticbugs/parrot-plugin-atari8",
@@ -17,7 +17,8 @@
     ".atr",
     ".xfd",
     ".car",
-    ".a52"
+    ".a52",
+    ".fuji"
   ],
   "uses": [
     "usb-host",
@@ -36,38 +37,38 @@
   "license": {
     "spdx": "GPL-3.0",
     "name": "GNU General Public License v3.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-atari8/blob/v0.1.3/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-atari8/blob/v0.2.5/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-atari8/tree/v0.1.3",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-atari8/blob/v0.1.3/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-atari8/tree/v0.2.5",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-atari8/blob/v0.2.5/README.md",
   "release": {
-    "tag": "v0.1.3",
-    "url": "https://github.com/plasticbugs/parrot-plugin-atari8/releases/tag/v0.1.3",
-    "published": "2026-12-13"
+    "tag": "v0.2.5",
+    "url": "https://github.com/plasticbugs/parrot-plugin-atari8/releases/tag/v0.2.5",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "ATARI8.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-atari8/releases/download/v0.1.3/ATARI8.CVP",
-    "size": 260484,
-    "sha256": "3f58ed3aa1952cf21cf24db2121d12ac5e358f56594c8d8a260e05ebe637bdc4"
+    "url": "https://github.com/plasticbugs/parrot-plugin-atari8/releases/download/v0.2.5/ATARI8.CVP",
+    "size": 325521,
+    "sha256": "6252028ef18e981e5513232534ed5a16985c58a786a4a532afc0c37dae3e902e"
   },
   "image": {
-    "size": 253184,
-    "sha256": "5b81a6d85f7067b6eb983afc3b5f8d3af724ef0a9d38094878f405b643d1b4ae",
+    "size": 312832,
+    "sha256": "db2ae75182c3b0fee66e3c4ba7c54ac9d7caad5d209b45d9b4afb2d37bdd3479",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 6788,
-      "sha256": "798e72c30fbfbcdb9839e2614602e9f2ff6572949571fb9ac6ef0123e1b80a9f",
-      "lines": 315
+      "size": 12177,
+      "sha256": "cdc3b2caa8a8c86a0198bf6a5571609576b1e95e5451ccd60440c9f5becf4b84",
+      "lines": 528
     },
     "web": {
       "file": "README.md",
-      "size": 6673,
-      "sha256": "4022531459540d9b418a89326645c5822ad73e39d887518975b8a5c8f9a402b1",
-      "url": "https://github.com/plasticbugs/parrot-plugin-atari8/blob/v0.1.3/README.md"
+      "size": 11807,
+      "sha256": "2f8603614de139780f2871c007ce80eb95bd7d5a12a904a73417613b5373be57",
+      "url": "https://github.com/plasticbugs/parrot-plugin-atari8/blob/v0.2.5/README.md"
     }
   },
   "screenshots": [
@@ -79,6 +80,13 @@
   ],
   "history": [
     {
+      "tag": "v0.2.5",
+      "url": "https://github.com/plasticbugs/parrot-plugin-atari8/releases/tag/v0.2.5",
+      "published": "2026-12-24",
+      "version": "0.2.5",
+      "notes": "Changes since 0.1.3:\n\n- The plugin can be a FujiNet, the network adapter for Atari computers. FujiNet's CONFIG program runs on it, with disks from the card and from TNFS servers. The README has the setup.\n- FujiNet's game lobby and BBS programs work, and so do games that use FujiNet's network, such as Fujitzee and Blackjack.\n- For the network, the cart needs a Wi-Fi adapter with Parrot Wi-Fi 0.2.1 or later on the powered hub. Everything else works without one.\n- Thin light lines in text and logos show now, and inverse text is easier to read.\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-atari8/tree/v0.2.5"
+    },
+    {
       "tag": "v0.1.3",
       "url": "https://github.com/plasticbugs/parrot-plugin-atari8/releases/tag/v0.1.3",
       "published": "2026-12-13",
@@ -87,7 +95,7 @@
     }
   ],
   "added": "2026-12-13",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "atari800, by the atari800 development team, GPL-2.0-or-later:; Pico2Atari8, the RP2350 version of atari800 this plugin started from, by alijani1, GPL-3.0:; AltirraOS and Altirra BASIC, by Avery Lee, free to copy with their notice:; The picture encoder (lib/nescv), from the NES plugin by the Parrot\u2026"
 }

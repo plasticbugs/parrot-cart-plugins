@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.odyssey2",
   "name": "Odyssey 2",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "by": "Parrot Cart",
   "description": "Emulator for Odyssey 2 and Videopac games",
   "repo": "plasticbugs/parrot-plugin-odyssey2",
@@ -28,24 +28,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/blob/v0.1.3/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/blob/v0.1.4/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/tree/v0.1.3",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/blob/v0.1.3/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/tree/v0.1.4",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/blob/v0.1.4/README.md",
   "release": {
-    "tag": "v0.1.3",
-    "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/releases/tag/v0.1.3",
-    "published": "2026-12-13"
+    "tag": "v0.1.4",
+    "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/releases/tag/v0.1.4",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "ODYSSEY2.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/releases/download/v0.1.3/ODYSSEY2.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/releases/download/v0.1.4/ODYSSEY2.CVP",
     "size": 148216,
-    "sha256": "852b1a024e06bc9d713feefea00c851ca1b062e6adfa4b853e8f46d86feb0cca"
+    "sha256": "93cea9323cc247e237a13cd9650579e9a9ab44bb79d7fd65446ce419bdd6e5b8"
   },
   "image": {
     "size": 143616,
-    "sha256": "3f2addbe6a9b59552736510a5db0287182c95cceacbea8950c1d29d50f361acb",
+    "sha256": "b24adb4815afd497a65a96e1f525f36c0ef60572dc8c2746c170c2103e25df57",
     "kind": "sram"
   },
   "readme": {
@@ -59,7 +59,7 @@
       "file": "README.md",
       "size": 4024,
       "sha256": "2e121f8e21188468456cf1e4fd813eb90ca84fe933569b96088be77dd058d39a",
-      "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/blob/v0.1.3/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/blob/v0.1.4/README.md"
     }
   },
   "screenshots": [
@@ -75,6 +75,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.4",
+      "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/releases/tag/v0.1.4",
+      "published": "2026-12-24",
+      "version": "0.1.4",
+      "notes": "Changes since 0.1.3:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nIt's made with O2EM (Daniel Boris, Andre de la Rocha and Arlindo M. de Oliveira) and O2EM 2 (LABBE Corentin) under the Clarified Artistic License, as pico-pacPlus ports them to the RP2350. The 8244's sound follows MAME's i8244 (BSD 3-Clause). It also uses the Parrot Cart plugin template and SDK (MIT), TinyUSB (MIT), OGX-Mini's Xbox pad drivers (MIT) and the Raspberry Pi Pico SDK (BSD 3-Clause). The plugin's code is MIT. `vendor/o2em/VENDORED.md` lists the changes to O2EM, and the README and THIRD-PARTY.md have the full credits. The plugin has no BIOS or games in it.\n\nSource: https://github.com/plasticbugs/parrot-plugin-odyssey2/tree/v0.1.4"
+    },
     {
       "tag": "v0.1.3",
       "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/releases/tag/v0.1.3",
@@ -98,7 +105,7 @@
     }
   ],
   "added": "2026-11-29",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "O2EM, by Daniel Boris, Andre de la Rocha and Arlindo M. de Oliveira, and O2EM 2, by LABBE Corentin, Clarified Artistic License:; pico-pacPlus, the RP2350 port of O2EM 2 that this copy comes from (changes listed in vendor/o2em/VENDORED.md):; The 8244's sound follows MAME's i8244, by Wilbert Pol and\u2026"
 }

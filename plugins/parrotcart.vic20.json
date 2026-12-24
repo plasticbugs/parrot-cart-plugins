@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.vic20",
   "name": "VIC-20",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "by": "Parrot Cart",
   "description": "Emulator for the Commodore VIC-20 computer",
   "repo": "plasticbugs/parrot-plugin-vic20",
@@ -36,24 +36,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-vic20/blob/v0.1.1/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-vic20/blob/v0.1.2/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-vic20/tree/v0.1.1",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-vic20/blob/v0.1.1/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-vic20/tree/v0.1.2",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-vic20/blob/v0.1.2/README.md",
   "release": {
-    "tag": "v0.1.1",
-    "url": "https://github.com/plasticbugs/parrot-plugin-vic20/releases/tag/v0.1.1",
-    "published": "2026-12-22"
+    "tag": "v0.1.2",
+    "url": "https://github.com/plasticbugs/parrot-plugin-vic20/releases/tag/v0.1.2",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "VIC20.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-vic20/releases/download/v0.1.1/VIC20.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-vic20/releases/download/v0.1.2/VIC20.CVP",
     "size": 184299,
-    "sha256": "87700b0c1ad092126555e14e7386ab79cd144acdbcfeb44746d356b27072c76d"
+    "sha256": "b16afa730b72467984c80d7085a8059b2d71a9dcc6be5a8f743f19be9bbd6f2c"
   },
   "image": {
     "size": 178944,
-    "sha256": "aa5a2111ec016df6e9d42738d167e91abb9afa15c91da1029550574f54384eb6",
+    "sha256": "9f4cc40bc5eef6fef1ee7f5db76c9a44daa61f416eb0b96ff67c33697a1bb805",
     "kind": "sram"
   },
   "readme": {
@@ -67,14 +67,14 @@
       "file": "README.md",
       "size": 6259,
       "sha256": "960534c32edc2b5a581cffd4fc16cf37428a001f91b20de3b8529e185938916f",
-      "url": "https://github.com/plasticbugs/parrot-plugin-vic20/blob/v0.1.1/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-vic20/blob/v0.1.2/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1518,
-      "sha256": "391e5c22cff24cd59bbaaa67806c2de93f338e49b1ea426a0dd753523e7b4830"
+      "size": 1517,
+      "sha256": "e4d8ef93ac069ae45525c4e666cddf33a0a7a4ff555a440a4fa0660736c79a54"
     },
     {
       "file": "screenshot-2.png",
@@ -83,6 +83,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.2",
+      "url": "https://github.com/plasticbugs/parrot-plugin-vic20/releases/tag/v0.1.2",
+      "published": "2026-12-24",
+      "version": "0.1.2",
+      "notes": "Changes since 0.1.1:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nIt's made from MAME 0.288's VIC-20 (BSD 3-Clause), with the NES plugin's picture encoder (LGPL-2.1), TinyUSB (MIT) and OGX-Mini's Xbox pad drivers (MIT). The plugin is under the BSD 3-Clause license, except the picture encoder (LGPL-2.1). The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-vic20/tree/v0.1.2"
+    },
     {
       "tag": "v0.1.1",
       "url": "https://github.com/plasticbugs/parrot-plugin-vic20/releases/tag/v0.1.1",
@@ -99,7 +106,7 @@
     }
   ],
   "added": "2026-12-19",
-  "updated": "2026-12-21",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "The VIC-20 follows MAME 0.288's vic20 driver: vic20.cpp by Curt Coder, the 6560 VIC by Peter Trauner, the 6522 VIA by Peter Trauner and Mathis Rosenhauer, the 6502 by Olivier Galibert and the scheduler by Aaron Giles, BSD 3-Clause:; The picture encoder, lib/nescv, from the Parrot Cart NES plugin, b\u2026"
 }

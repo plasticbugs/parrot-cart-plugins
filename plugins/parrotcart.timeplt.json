@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.timeplt",
   "name": "Time Pilot",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 air combat arcade game",
   "repo": "plasticbugs/parrot-plugin-timeplt",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/blob/v0.1.10/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/blob/v0.1.11/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-timeplt/tree/v0.1.10",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-timeplt/blob/v0.1.10/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-timeplt/tree/v0.1.11",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-timeplt/blob/v0.1.11/README.md",
   "release": {
-    "tag": "v0.1.10",
-    "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/releases/tag/v0.1.10",
-    "published": "2026-12-13"
+    "tag": "v0.1.11",
+    "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/releases/tag/v0.1.11",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "TIMEPLT.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/releases/download/v0.1.10/TIMEPLT.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/releases/download/v0.1.11/TIMEPLT.CVP",
     "size": 241853,
-    "sha256": "552c2360287707eab7a53745be8c9a8837b8b59d1e13a1579a741e12db78584e"
+    "sha256": "fbb55bdae5a0470de8174dd2e2caad4224419b893aa9412aa4bbbc70b003c57f"
   },
   "image": {
     "size": 238080,
-    "sha256": "e311879044381b5ea8db1ca432aacad682f11186998078776d066da96affbf1d",
+    "sha256": "58081e6e7cf7ae1e383303283e7f1b1affd4006ab4615b325063cbbe5335eed1",
     "kind": "sram"
   },
   "readme": {
@@ -56,14 +56,14 @@
       "file": "README.md",
       "size": 4505,
       "sha256": "e91716bffdaa29dfd31a234c4215f30b030dab7f49e17fc1add746b430c8abb8",
-      "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/blob/v0.1.10/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/blob/v0.1.11/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1268,
-      "sha256": "9a712c1098f4c4dd0dcec2a715a958dac9ef2025def8b77ff2bdb2bb84f62408"
+      "size": 1276,
+      "sha256": "18ce05e54cdfe54135828f35ad0a20b46f412f9b774877342fa5add0935c23f1"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.11",
+      "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/releases/tag/v0.1.11",
+      "published": "2026-12-24",
+      "version": "0.1.11",
+      "notes": "Changes since 0.1.10:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-timeplt/tree/v0.1.11"
+    },
     {
       "tag": "v0.1.10",
       "url": "https://github.com/plasticbugs/parrot-plugin-timeplt/releases/tag/v0.1.10",
@@ -130,7 +137,7 @@
     }
   ],
   "added": "2026-11-22",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "Parts of this plugin are ports of MAME's code, or were checked against it. That code is under the BSD-3-Clause license, and its authors are:; Nicola Salmoria, for the Time Pilot driver and its sound board.; Juergen Buchmueller, for the Z80 CPU, and Andrei I. Holub for its instruction list.; Courier\u2026"
 }

@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "plasticbugs.novawake",
   "name": "Nova Wake",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "by": "plasticbugs",
   "description": "Rail shooter in flat-shaded 3D polygons",
   "repo": "plasticbugs/parrot-plugin-novawake",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-novawake/blob/v0.1.0/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-novawake/blob/v0.1.1/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-novawake/tree/v0.1.0",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-novawake/blob/v0.1.0/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-novawake/tree/v0.1.1",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-novawake/blob/v0.1.1/README.md",
   "release": {
-    "tag": "v0.1.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-novawake/releases/tag/v0.1.0",
-    "published": "2026-12-21"
+    "tag": "v0.1.1",
+    "url": "https://github.com/plasticbugs/parrot-plugin-novawake/releases/tag/v0.1.1",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "NOVAWAKE.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-novawake/releases/download/v0.1.0/NOVAWAKE.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-novawake/releases/download/v0.1.1/NOVAWAKE.CVP",
     "size": 169132,
-    "sha256": "448a42e872424aab304a740813d6072afd0b7557edc653196f6ecf330481cec4"
+    "sha256": "2891760f6560519cad5d4a4d5a4bd1258a2ca6d741d71836e7a66a6b1f6f73b6"
   },
   "image": {
     "size": 164608,
-    "sha256": "043906fdbec4e2b821a08e7dc508c4bfed87798ac33985d1604c4ff9995a4f4f",
+    "sha256": "b7ce3a5481e7ccfdbd822b27a1435d215f7ba73a6c2e7e2e5925ce22ccd1acfb",
     "kind": "sram"
   },
   "readme": {
@@ -56,7 +56,7 @@
       "file": "README.md",
       "size": 3895,
       "sha256": "34b7ffe023644a6ad8567103a6416d8bf0d6b4f950c0966f8bbf811b158e844f",
-      "url": "https://github.com/plasticbugs/parrot-plugin-novawake/blob/v0.1.0/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-novawake/blob/v0.1.1/README.md"
     }
   },
   "screenshots": [
@@ -78,6 +78,13 @@
   ],
   "history": [
     {
+      "tag": "v0.1.1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-novawake/releases/tag/v0.1.1",
+      "published": "2026-12-24",
+      "version": "0.1.1",
+      "notes": "Changes since 0.1.0:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nIt's built with the Parrot Cart SDK (MIT), the Raspberry Pi Pico SDK (BSD 3-Clause) and TinyUSB (MIT). The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-novawake/tree/v0.1.1"
+    },
+    {
       "tag": "v0.1.0",
       "url": "https://github.com/plasticbugs/parrot-plugin-novawake/releases/tag/v0.1.0",
       "published": "2026-12-21",
@@ -86,7 +93,7 @@
     }
   ],
   "added": "2026-12-21",
-  "updated": "2026-12-21",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "Nova Wake's game, ships, stages and music are by plasticbugs.; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by Ha Thach and contributors, MIT:; Raspberry Pi Pico SDK, BSD 3-Clause: Source"
 }

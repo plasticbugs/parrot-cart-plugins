@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.videopoker",
   "name": "Real Video Poker",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "by": "Parrot Cart",
   "description": "Casino video poker with five games and a tutor",
   "repo": "plasticbugs/parrot-plugin-videopoker",
@@ -27,24 +27,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-videopoker/blob/v0.1.0/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-videopoker/blob/v0.1.1/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-videopoker/tree/v0.1.0",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-videopoker/blob/v0.1.0/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-videopoker/tree/v0.1.1",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-videopoker/blob/v0.1.1/README.md",
   "release": {
-    "tag": "v0.1.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-videopoker/releases/tag/v0.1.0",
-    "published": "2026-12-14"
+    "tag": "v0.1.1",
+    "url": "https://github.com/plasticbugs/parrot-plugin-videopoker/releases/tag/v0.1.1",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "VPOKER.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-videopoker/releases/download/v0.1.0/VPOKER.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-videopoker/releases/download/v0.1.1/VPOKER.CVP",
     "size": 267323,
-    "sha256": "c3afd89a88106fc39cfc4e77bff5559fec5d5bdaeec33e39e2e5c9549ce7cbd1"
+    "sha256": "71946a7d3c0fa526fd64c71bfa55c048c50ccd9807ebc5e3cfd4ac0fa4a1f845"
   },
   "image": {
     "size": 263424,
-    "sha256": "e96c7fc7bfa1f780ab497d56628c8b3b7d7392b55208eb8b0cc49ec4b39842f0",
+    "sha256": "8324b11015a8012c0191acfa8cb8ff0360fbc29e9f90ef09092cf1c3479a3cc9",
     "kind": "sram"
   },
   "readme": {
@@ -58,7 +58,7 @@
       "file": "README.md",
       "size": 4499,
       "sha256": "c0f66fc5a0120dfdfd935c96d33379e4a320edc0d42ae4fa75af37b1f1a3abd0",
-      "url": "https://github.com/plasticbugs/parrot-plugin-videopoker/blob/v0.1.0/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-videopoker/blob/v0.1.1/README.md"
     }
   },
   "screenshots": [
@@ -80,6 +80,13 @@
   ],
   "history": [
     {
+      "tag": "v0.1.1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-videopoker/releases/tag/v0.1.1",
+      "published": "2026-12-24",
+      "version": "0.1.1",
+      "notes": "Changes since 0.1.0:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-videopoker/tree/v0.1.1"
+    },
+    {
       "tag": "v0.1.0",
       "url": "https://github.com/plasticbugs/parrot-plugin-videopoker/releases/tag/v0.1.0",
       "published": "2026-12-14",
@@ -88,7 +95,7 @@
     }
   ],
   "added": "2026-12-13",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "Pay tables and returns as published by the Wizard of Odds: . The tutor's hold lists start from that site's strategies.; Lua 5.4.8, by Roberto Ierusalimschy, Luiz Henrique de Figueiredo and Waldemar Celes at PUC-Rio, MIT:; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; T\u2026"
 }

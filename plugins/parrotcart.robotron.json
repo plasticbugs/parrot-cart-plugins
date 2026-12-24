@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.robotron",
   "name": "Robotron: 2084",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "by": "Parrot Cart",
   "description": "Emulator for the 1982 twin-stick arcade shooter",
   "repo": "plasticbugs/parrot-plugin-robotron",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-robotron/blob/v0.1.8/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-robotron/blob/v0.1.9/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-robotron/tree/v0.1.8",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-robotron/blob/v0.1.8/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-robotron/tree/v0.1.9",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-robotron/blob/v0.1.9/README.md",
   "release": {
-    "tag": "v0.1.8",
-    "url": "https://github.com/plasticbugs/parrot-plugin-robotron/releases/tag/v0.1.8",
-    "published": "2026-12-13"
+    "tag": "v0.1.9",
+    "url": "https://github.com/plasticbugs/parrot-plugin-robotron/releases/tag/v0.1.9",
+    "published": "2026-12-24"
   },
   "download": {
     "name": "ROBOTRON.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-robotron/releases/download/v0.1.8/ROBOTRON.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-robotron/releases/download/v0.1.9/ROBOTRON.CVP",
     "size": 167436,
-    "sha256": "b6e591b2cb69e8ccd82305c3d28cd6a0772cfdde92004bcc11275f36fae6ec8e"
+    "sha256": "e54206a12ceb4537ba6b1c90e8d08a300e344d2275d59d7af4f89f90bc609d35"
   },
   "image": {
     "size": 163072,
-    "sha256": "764b0d00626913111d77ee942c2602103b03d4ca5b0bb9b574c44066d84f933c",
+    "sha256": "44cfacba627587d4a531f127773c4ac578f147fa5c28502a67cdb488dde746dd",
     "kind": "sram"
   },
   "readme": {
@@ -56,14 +56,14 @@
       "file": "README.md",
       "size": 5109,
       "sha256": "8b1179ce541528237ebc6876cd555f7cca321a4ae4530aea7757fdf931e5edeb",
-      "url": "https://github.com/plasticbugs/parrot-plugin-robotron/blob/v0.1.8/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-robotron/blob/v0.1.9/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1253,
-      "sha256": "08991b7ce448eae010f415358a5bec759db055f4043e205b31d204bfedbda523"
+      "size": 1277,
+      "sha256": "c8f0a908fcb6c6008e8f645a60566dd6b66a5628700cb2fbe0925cc18501d9c5"
     },
     {
       "file": "screenshot-2.png",
@@ -72,6 +72,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.9",
+      "url": "https://github.com/plasticbugs/parrot-plugin-robotron/releases/tag/v0.1.9",
+      "published": "2026-12-24",
+      "version": "0.1.9",
+      "notes": "Changes since 0.1.8:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-robotron/tree/v0.1.9"
+    },
     {
       "tag": "v0.1.8",
       "url": "https://github.com/plasticbugs/parrot-plugin-robotron/releases/tag/v0.1.8",
@@ -109,7 +116,7 @@
     }
   ],
   "added": "2026-11-23",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "Parts of this plugin are ports of MAME's code, or were checked against it. That code is under the BSD-3-Clause license, and its authors are:; Aaron Giles, for the Williams driver, its blitter and video, the 6800 CPU family (which plays the sound) and MAME's screen timing.; Nathan Woods, for the 680\u2026"
 }
