@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.jrpacman",
   "name": "Jr. Pac-Man",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "by": "Parrot Cart",
   "description": "Emulator for the 1983 scrolling maze arcade game",
   "repo": "plasticbugs/parrot-plugin-jrpacman",
@@ -25,24 +25,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/blob/v0.1.8/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/blob/v0.1.9/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/tree/v0.1.8",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/blob/v0.1.8/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/tree/v0.1.9",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/blob/v0.1.9/README.md",
   "release": {
-    "tag": "v0.1.8",
-    "url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/releases/tag/v0.1.8",
-    "published": "2026-12-13"
+    "tag": "v0.1.9",
+    "url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/releases/tag/v0.1.9",
+    "published": "2026-12-25"
   },
   "download": {
     "name": "JRPACMAN.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/releases/download/v0.1.8/JRPACMAN.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/releases/download/v0.1.9/JRPACMAN.CVP",
     "size": 270562,
-    "sha256": "8ad923ab0a6b1dc452c3a51bf94e27e553b084494a0bec33b828bb398cb868c9"
+    "sha256": "b57b831e00a9a85aa3dadd270e11f7bbeda57aea5d99f59b174339f11cf875da"
   },
   "image": {
     "size": 265216,
-    "sha256": "58f1821c51afa6572c942aefd5660ad66cc6c3b9803ba9f42ab0c71c5b91b0d4",
+    "sha256": "3182f5e225e1b0abdd21ba5cee7c154025a34e4e996828e0b0013cf2d83e6f0e",
     "kind": "sram"
   },
   "readme": {
@@ -56,7 +56,7 @@
       "file": "README.md",
       "size": 4706,
       "sha256": "be9ac61a216b952eeb25620c91c9321799162f56365a4391325166d3897135b8",
-      "url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/blob/v0.1.8/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/blob/v0.1.9/README.md"
     }
   },
   "screenshots": [
@@ -67,6 +67,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.9",
+      "url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/releases/tag/v0.1.9",
+      "published": "2026-12-25",
+      "version": "0.1.9",
+      "notes": "Changes since 0.1.8:\n\n- On a Collectorvision Phoenix, going back to the menu could leave a black screen for about 20 seconds. The menu comes back right away now. Update the cart to firmware 1.27 too, which has the same fix for the menu, ColecoVision and Movies.\n\nSource: https://github.com/plasticbugs/parrot-plugin-jrpacman/tree/v0.1.9"
+    },
     {
       "tag": "v0.1.8",
       "url": "https://github.com/plasticbugs/parrot-plugin-jrpacman/releases/tag/v0.1.8",
@@ -90,7 +97,7 @@
     }
   ],
   "added": "2026-12-01",
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "submission": null,
   "credits": "MAME 0.288, BSD 3-Clause:; Jr. Pac-Man's board, from jrpacman.cpp and pacman.cpp by Nicola Salmoria, with the decryption table by David Caldwell; the Z80, by Juergen Buchmueller and Andrei I. Holub; the scheduler, by Aaron Giles; Namco's sound chip, by Nicola Salmoria and Aaron Giles; the colour we\u2026"
 }
