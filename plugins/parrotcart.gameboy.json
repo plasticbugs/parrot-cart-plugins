@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.gameboy",
   "name": "Game Boy",
-  "version": "0.1.13",
+  "version": "0.1.14",
   "by": "Parrot Cart",
   "description": "Emulator for the handheld console",
   "repo": "plasticbugs/parrot-plugin-gameboy",
@@ -30,24 +30,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-gameboy/blob/v0.1.13/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-gameboy/blob/v0.1.14/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-gameboy/tree/v0.1.13",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-gameboy/blob/v0.1.13/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-gameboy/tree/v0.1.14",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-gameboy/blob/v0.1.14/README.md",
   "release": {
-    "tag": "v0.1.13",
-    "url": "https://github.com/plasticbugs/parrot-plugin-gameboy/releases/tag/v0.1.13",
+    "tag": "v0.1.14",
+    "url": "https://github.com/plasticbugs/parrot-plugin-gameboy/releases/tag/v0.1.14",
     "published": "2026-12-27"
   },
   "download": {
     "name": "GB.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-gameboy/releases/download/v0.1.13/GB.CVP",
-    "size": 157633,
-    "sha256": "e69367b421193f0c087e53246db8f28c541edc5e6de147845f833c78cc7453e7"
+    "url": "https://github.com/plasticbugs/parrot-plugin-gameboy/releases/download/v0.1.14/GB.CVP",
+    "size": 157889,
+    "sha256": "7c096173744dea5fbdf4ee645d35b35699aed804d11b5ca5eed5e06ae3dcaf04"
   },
   "image": {
-    "size": 153856,
-    "sha256": "20faf6f03848a9c70c3998738706e2086965728ea22c0e7e0c03ef9fb8d1105d",
+    "size": 154112,
+    "sha256": "d22af2153bb892ad53281672bb49adcfe577e8bf529bb1fbe343574653ac9de9",
     "kind": "sram"
   },
   "readme": {
@@ -61,14 +61,14 @@
       "file": "README.md",
       "size": 4488,
       "sha256": "3bc61b487197d3a80fb06b7065bb5ae37c225213d7f23d1fd85819d0f8f9fcfa",
-      "url": "https://github.com/plasticbugs/parrot-plugin-gameboy/blob/v0.1.13/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-gameboy/blob/v0.1.14/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1542,
-      "sha256": "3ef283ff91820ddc99837a01a63bef98de43a7b003504bec8a4c94058dd8635d"
+      "size": 1532,
+      "sha256": "6286f1ec689f9c5d37e8993271924153041f4a1825a162336f234c694d4f1a40"
     },
     {
       "file": "screenshot-2.png",
@@ -77,6 +77,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.14",
+      "url": "https://github.com/plasticbugs/parrot-plugin-gameboy/releases/tag/v0.1.14",
+      "published": "2026-12-27",
+      "version": "0.1.14",
+      "notes": "Changes since 0.1.13:\n\n- Games that show two backgrounds by swapping them every frame, such as Chikyuu Kaihou Gun ZAS, no longer flash when there is a lot on the screen. The plugin gave up blending them when it fell behind. Now it keeps blending and shows fewer pictures a second instead. The game runs at the same speed.\n\nSource: https://github.com/plasticbugs/parrot-plugin-gameboy/tree/v0.1.14"
+    },
     {
       "tag": "v0.1.13",
       "url": "https://github.com/plasticbugs/parrot-plugin-gameboy/releases/tag/v0.1.13",
