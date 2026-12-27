@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "version": "1.27",
-  "size": 973312,
-  "sha256": "f0e54216e80790f5e7fd927ca39771f14013db06af90c737c5778fd23ceb2e7a",
+  "version": "1.28",
+  "size": 978944,
+  "sha256": "ba89c050a8ba2449e367dd9cbc3a3d521c19947830c8479ff89f366890cf7f66",
   "url": "https://parrotcart.com/firmware/PARROTCART.UF2",
   "support": "https://parrotcart.com/support/#firmware"
 }
