@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.updates",
   "name": "Online Updater",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "by": "Parrot Cart",
   "description": "Plugin and firmware updates over Wi-Fi",
   "repo": "plasticbugs/parrot-plugin-updates",
@@ -27,38 +27,38 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-updates/blob/v0.3.0/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-updates/blob/v0.3.1/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-updates/tree/v0.3.0",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-updates/blob/v0.3.0/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-updates/tree/v0.3.1",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-updates/blob/v0.3.1/README.md",
   "release": {
-    "tag": "v0.3.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-updates/releases/tag/v0.3.0",
-    "published": "2026-12-24"
+    "tag": "v0.3.1",
+    "url": "https://github.com/plasticbugs/parrot-plugin-updates/releases/tag/v0.3.1",
+    "published": "2026-12-27"
   },
   "download": {
     "name": "UPDATES.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-updates/releases/download/v0.3.0/UPDATES.CVP",
-    "size": 1278464,
-    "sha256": "cf5568191ab5ea54d3914ca95fbc4f66b0edf26e28898fd70baf38f45f30274c"
+    "url": "https://github.com/plasticbugs/parrot-plugin-updates/releases/download/v0.3.1/UPDATES.CVP",
+    "size": 1368576,
+    "sha256": "5254f2db47a609840f2a1a6fb25421857fd3cbf33dcd5aba6b48092a70df06ab"
   },
   "image": {
     "size": 182784,
-    "sha256": "f5508e49141d620de06983ff56f94250dccea8a22cb9a6c7f758e66ea3bf23cf",
+    "sha256": "69a713c5df1bae153ea8d1c2f0d1bea4377cb9eeb2aad07ccdb4508198b87981",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
       "size": 4799,
-      "sha256": "5303606a9581b0f9cd4ed8f5534f33f6c15585292a7fcbeb120d76a4fee62aa9",
+      "sha256": "b3f32bc04a7cc18238e681c2e0da9e4387f41a4d631ad45375351969b3e6a863",
       "lines": 214
     },
     "web": {
       "file": "README.md",
       "size": 10334,
-      "sha256": "38152b196308f636ffe8d89ee1b5bd21e6bf93d7e23daa51ecb07c7dc2332565",
-      "url": "https://github.com/plasticbugs/parrot-plugin-updates/blob/v0.3.0/README.md"
+      "sha256": "edeb1e195c70dd4fb74be111f7af0f1b46a7721fbab0bc8ac5677c6bb6ca201b",
+      "url": "https://github.com/plasticbugs/parrot-plugin-updates/blob/v0.3.1/README.md"
     }
   },
   "screenshots": [
@@ -80,6 +80,13 @@
   ],
   "history": [
     {
+      "tag": "v0.3.1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-updates/releases/tag/v0.3.1",
+      "published": "2026-12-27",
+      "version": "0.3.1",
+      "notes": "The Wi-Fi adapter's new firmware, for the new Transmit Files plugin.\n\nChanges since 0.3.0:\n\n- Parrot Wi-Fi 0.3.0 is inside. With it, Transmit Files can put files on the SD card from a phone or a computer.\n- If your adapter has older firmware, Home offers the update. The adapter keeps your Wi-Fi network.\n- Everything else is the same as in 0.3.0.\n\nThe README, THIRD-PARTY.md and pico/NOTICES.txt have the credits and licenses.\n\nSource: https://github.com/plasticbugs/parrot-plugin-updates/tree/v0.3.1"
+    },
+    {
       "tag": "v0.3.0",
       "url": "https://github.com/plasticbugs/parrot-plugin-updates/releases/tag/v0.3.0",
       "published": "2026-12-24",
@@ -95,7 +102,7 @@
     }
   ],
   "added": "2026-12-24",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "submission": null,
-  "credits": "Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by Ha Thach and contributors, MIT:; Raspberry Pi Pico SDK, BSD 3-Clause:; The QR code is Online Updater's own, MIT, made from the QR code standard (ISO/IEC 18004).; Parrot Wi-Fi 0.2.4, the adapter's firmware, by th\u2026"
+  "credits": "Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by Ha Thach and contributors, MIT:; Raspberry Pi Pico SDK, BSD 3-Clause:; The QR code is Online Updater's own, MIT, made from the QR code standard (ISO/IEC 18004).; Parrot Wi-Fi 0.3.0, the adapter's firmware, by th\u2026"
 }
