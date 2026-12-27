@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.vic20",
   "name": "VIC-20",
-  "version": "0.1.2",
+  "version": "0.1.4",
   "by": "Parrot Cart",
   "description": "Emulator for the Commodore VIC-20 computer",
   "repo": "plasticbugs/parrot-plugin-vic20",
@@ -17,11 +17,12 @@
     ".20",
     ".40",
     ".60",
-    ".70",
+    ".rom",
     ".prg"
   ],
   "uses": [
-    "usb-host"
+    "usb-host",
+    "psram"
   ],
   "tags": [
     "computers"
@@ -36,45 +37,45 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-vic20/blob/v0.1.2/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-vic20/blob/v0.1.4/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-vic20/tree/v0.1.2",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-vic20/blob/v0.1.2/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-vic20/tree/v0.1.4",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-vic20/blob/v0.1.4/README.md",
   "release": {
-    "tag": "v0.1.2",
-    "url": "https://github.com/plasticbugs/parrot-plugin-vic20/releases/tag/v0.1.2",
-    "published": "2026-12-24"
+    "tag": "v0.1.4",
+    "url": "https://github.com/plasticbugs/parrot-plugin-vic20/releases/tag/v0.1.4",
+    "published": "2026-12-27"
   },
   "download": {
     "name": "VIC20.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-vic20/releases/download/v0.1.2/VIC20.CVP",
-    "size": 184299,
-    "sha256": "b16afa730b72467984c80d7085a8059b2d71a9dcc6be5a8f743f19be9bbd6f2c"
+    "url": "https://github.com/plasticbugs/parrot-plugin-vic20/releases/download/v0.1.4/VIC20.CVP",
+    "size": 206897,
+    "sha256": "6298d1ad7893978190775c43c552a6a7c041387b62a69d1eedf74a8e72779275"
   },
   "image": {
-    "size": 178944,
-    "sha256": "9f4cc40bc5eef6fef1ee7f5db76c9a44daa61f416eb0b96ff67c33697a1bb805",
+    "size": 199424,
+    "sha256": "48fbecd3f2d6729c135b984ff784fcf6835dbd803cf38cdecfdecc1311aa9944",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 4843,
-      "sha256": "4dff78f4cfa75c254bde33eb6e56b7c5ae5f80ea49cea6761740b10ede59d283",
-      "lines": 205
+      "size": 6961,
+      "sha256": "03a53b2e46a8e059627d2def76e70e882971a4fe7e800a6469a0bb7caf4ff42b",
+      "lines": 284
     },
     "web": {
       "file": "README.md",
-      "size": 6259,
-      "sha256": "960534c32edc2b5a581cffd4fc16cf37428a001f91b20de3b8529e185938916f",
-      "url": "https://github.com/plasticbugs/parrot-plugin-vic20/blob/v0.1.2/README.md"
+      "size": 9025,
+      "sha256": "60a5cc3313cf84b0ab32152bb103dd498b431ff2ebe0d04aa410eecdfad6cc98",
+      "url": "https://github.com/plasticbugs/parrot-plugin-vic20/blob/v0.1.4/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1517,
-      "sha256": "e4d8ef93ac069ae45525c4e666cddf33a0a7a4ff555a440a4fa0660736c79a54"
+      "size": 1554,
+      "sha256": "154f54a1602e6b67fdacb445144b63393e036f71dc4fc6cae4ba806637497bad"
     },
     {
       "file": "screenshot-2.png",
@@ -83,6 +84,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.4",
+      "url": "https://github.com/plasticbugs/parrot-plugin-vic20/releases/tag/v0.1.4",
+      "published": "2026-12-27",
+      "version": "0.1.4",
+      "notes": "Changes since 0.1.2:\n\n- 16K cartridges in two files now load. Put both in the same folder, like `Moon Patrol-6000.prg` and `Moon Patrol-a000.prg`, and open either one. Before, one half went to READY and the other to a black screen.\n- 16K cartridges in one `.prg` file load too, and so do two `.prg` files in a zip.\n- The Mega-Cart works. Put its 2 MB `.rom` file in `/VIC-20`, unzipped, and open it. Its menu, games and programs run at full speed.\n- Hold both fire buttons and press 0 to go back to the Mega-Cart's menu from a game. That's B, A and Select on a USB pad, and F12 on a USB keyboard.\n- The Mega-Cart's favorites and settings are saved in a `.sav` file beside the ROM.\n- `.rom` cartridges for $A000 open too. A `.70` file doesn't open by itself any more. Open the `.60` or `.a0` file it belongs to.\n- `.20`, `.40`, `.60`, `.70`, `.a0` and `.b0` files that still have their load address in front now load.\n- The Scott Adams adventures start by themselves, whatever their files are called.\n- A `.prg` program in a zip with other files, like a text file, could be damaged as it loaded. That's fixed.\n- When half of a cartridge is missing, the screen says which file it needs. It says more about why other files can't be used, too.\n\nIt's made from MAME's VIC-20 and Mega-Cart (BSD 3-Clause), with the NES plugin's picture encoder (LGPL-2.1), TinyUSB (MIT) and OGX-Mini's Xbox pad drivers (MIT). The plugin is under the BSD 3-Clause license, except the picture encoder (LGPL-2.1). The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-vic20/tree/v0.1.4"
+    },
     {
       "tag": "v0.1.2",
       "url": "https://github.com/plasticbugs/parrot-plugin-vic20/releases/tag/v0.1.2",
@@ -106,7 +114,7 @@
     }
   ],
   "added": "2026-12-19",
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "submission": null,
-  "credits": "The VIC-20 follows MAME 0.288's vic20 driver: vic20.cpp by Curt Coder, the 6560 VIC by Peter Trauner, the 6522 VIA by Peter Trauner and Mathis Rosenhauer, the 6502 by Olivier Galibert and the scheduler by Aaron Giles, BSD 3-Clause:; The picture encoder, lib/nescv, from the Parrot Cart NES plugin, b\u2026"
+  "credits": "The VIC-20 follows MAME 0.288's vic20 driver: vic20.cpp by Curt Coder, the 6560 VIC by Peter Trauner, the 6522 VIA by Peter Trauner and Mathis Rosenhauer, the 6502 by Olivier Galibert and the scheduler by Aaron Giles, BSD 3-Clause:; The Mega-Cart follows MAME's megacart.cpp by Curt Coder, BSD 3-Cla\u2026"
 }
