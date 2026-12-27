@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.mac128",
   "name": "Macintosh 128K",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "by": "Parrot Cart",
   "description": "Emulator for the original Macintosh computer, the 128K",
   "repo": "plasticbugs/parrot-plugin-mac128",
@@ -28,45 +28,45 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mac128/blob/v0.1.0/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-mac128/blob/v0.2.0/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-mac128/tree/v0.1.0",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mac128/blob/v0.1.0/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-mac128/tree/v0.2.0",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mac128/blob/v0.2.0/README.md",
   "release": {
-    "tag": "v0.1.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mac128/releases/tag/v0.1.0",
+    "tag": "v0.2.0",
+    "url": "https://github.com/plasticbugs/parrot-plugin-mac128/releases/tag/v0.2.0",
     "published": "2026-12-27"
   },
   "download": {
     "name": "MAC128.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mac128/releases/download/v0.1.0/MAC128.CVP",
-    "size": 145870,
-    "sha256": "c17acd26f1fdf99098aac1873514c0cdbb1ecbbc7dc7d004d4164734fa51b314"
+    "url": "https://github.com/plasticbugs/parrot-plugin-mac128/releases/download/v0.2.0/MAC128.CVP",
+    "size": 189939,
+    "sha256": "af096d014d4996515efa714b991f4e582260ece3d5a922f9049b5b2d8a86ebe6"
   },
   "image": {
-    "size": 143104,
-    "sha256": "1665a568374f1e69460b325d404a36ee0a3007e4fa837267937f06ca1ec312a1",
+    "size": 185856,
+    "sha256": "cc776d866316147f8ae3ea89d9749b264aa133426b71f8281266f0d95213c23a",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 2254,
-      "sha256": "75ccb3917a16c926ebc3128ed095e28fdc5d680449030d9c5b63855741288505",
-      "lines": 108
+      "size": 3571,
+      "sha256": "ec6ec5e69bc5fb10c616656e83eca71c973601488c318d565992ec2777a004cf",
+      "lines": 167
     },
     "web": {
       "file": "README.md",
-      "size": 2201,
-      "sha256": "d606e567626019da0596d805f9544114487f6de1ef9ef0b5c5b598eef6a5524a",
-      "url": "https://github.com/plasticbugs/parrot-plugin-mac128/blob/v0.1.0/README.md"
+      "size": 3527,
+      "sha256": "8609e5a4cdfb9dde8d66f3cafe7e5e73371c90a63e7a9a68413d784342889029",
+      "url": "https://github.com/plasticbugs/parrot-plugin-mac128/blob/v0.2.0/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1321,
-      "sha256": "42ddfa7d3be50b142d9b1da9a6ed972787864cdfec1df5ca2b32f03b3432a792"
+      "size": 1314,
+      "sha256": "639be89f24acb2be0a0d2fa63272458d3425adbc3daff5f9d702bf74a6fcd2ed"
     },
     {
       "file": "screenshot-2.png",
@@ -75,6 +75,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.2.0",
+      "url": "https://github.com/plasticbugs/parrot-plugin-mac128/releases/tag/v0.2.0",
+      "published": "2026-12-27",
+      "version": "0.2.0",
+      "notes": "The Mac prints.\n\n- File > Print in MacPaint, MacWrite and the Finder works. Before, it stopped the Mac.\n- Each page is saved as a PDF in `/MAC/PRINTS` on the card.\n- With a Pico 2 W in the hub (Parrot Wi-Fi 0.5.0 or later), pages also come out of an AirPrint printer on your network. Press F2 or keypad 1 to pick it.\n- `PRINTERS.DSK` has Printers, a small Mac application that picks the printer too. Put it on the card as `/MAC/DISK2.DSK`.\n- Taking the card out no longer stops the Mac. It keeps what it has to save until the card is back.\n\nNot there yet:\n\n- Sound.\n- Changing disks while it runs. Rename the disk images on a computer.\n\nSource: https://github.com/plasticbugs/parrot-plugin-mac128/tree/v0.2.0"
+    },
     {
       "tag": "v0.1.0",
       "url": "https://github.com/plasticbugs/parrot-plugin-mac128/releases/tag/v0.1.0",
