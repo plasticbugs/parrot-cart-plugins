@@ -6,6 +6,10 @@ This plugin plays Game Boy and Game Boy Color games on the ColecoVision.
 
 Copy `GB.CVP` into the `/PLUGINS` folder on the card. Put your `.gb` and `.gbc` files in `/Game Boy` or `/Game Boy Color`, or anywhere else on the card. Pick one in the menu to play it.
 
+A `.zip` file works too. The plugin plays the first Game Boy game inside, up to 8 MB. Zips in `/Game Boy`, and in folders inside it, open right away. Anywhere else, `/Game Boy Color` too, the menu may ask which plugin to open the zip with. Pick Game Boy. To skip that question for Color games, put their zips in a folder inside `/Game Boy`, such as `/Game Boy/Color`.
+
+A zip takes a little longer to start, because the cart unpacks it each time.
+
 USB pads need a powered hub on the cart's USB port, because the cart can't power them. A Switch Pro Controller or a plain HID pad works.
 
 ## Controls
@@ -16,6 +20,7 @@ On the ColecoVision controller:
 - Left fire is B, and right fire is A.
 - Keypad # is Start, and keypad * is Select.
 - Keypad 1 to 5 pick the colors. 1 is pea soup, 2 is gray, 3 is sky and 4 is sunset. 5 is full color, for Game Boy Color games.
+- Keypad 6 turns flicker blending off and on. The border turns white for on and magenta for off.
 - Hold keypad 7 for a second to save a state, or 9 to load it.
 - Press RESET on the console to go back to the menu, or hold both fire buttons and \* for 2 seconds (Select and Start on a USB pad).
 
@@ -29,10 +34,16 @@ On a USB pad:
 
 A second pad controls the game too.
 
+## Flicker
+
+Many games show things on every other frame, and the Game Boy's slow screen blends them. Some draw a second background that way, or more sprites than the Game Boy can show at once. The console doesn't show every frame, so parts of the picture could be missing. The plugin blends them as the Game Boy's screen does. Things that blink on purpose still blink. Keypad 6 turns it off if a game looks better without it. It's on again the next time you start a game.
+
 ## Saves
 
 - Battery saves go next to the game, with the same name, so `Zelda.gb` saves to `Zelda.sav`. Other emulators use the same files. The cart writes them as the game changes them and when you press RESET.
 - A save state holds the whole Game Boy. It goes next to the game as a `.state` file, one for each game.
+- A zip's saves go by the zip's name. `Zelda.zip` and `Zelda.gb` in the same folder share `Zelda.sav` and `Zelda.state`.
+- If you move a game to another folder, move its `.sav` and `.state` files with it.
 - While you hold 7 or 9, the border turns yellow. Then it turns green when the state is saved, cyan when it's loaded, or red if it didn't work.
 
 ## Credits
@@ -68,5 +79,6 @@ the start of this README.
 
 ## License
 
-The plugin is under the MIT license (`LICENSE`). `THIRD-PARTY.md` lists
+The plugin is under the MIT license (`LICENSE`), and its zip reader under
+BSD 3-Clause (`src/LICENSE-gbzip`). `THIRD-PARTY.md` lists
 the parts that came from elsewhere, and their licenses.
