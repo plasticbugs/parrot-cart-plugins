@@ -53,9 +53,9 @@ them on a US layout:
 ## PAL and NTSC
 
 A C64 is PAL (Europe, 50 pictures a second) or NTSC (North America, 60).
-The plugin is a PAL C64 unless you change it. Most games were made for
-PAL. An NTSC C64 suits games made in North America, and scrolling is
-smoother on a ColecoVision, which shows 60 pictures a second too.
+Most games were made for PAL. An NTSC C64 suits games made in North
+America, and scrolling is smoother on a ColecoVision, which shows 60
+pictures a second too.
 
 Changing it starts the game again from the beginning, and the screen says
 which one is on. Some PAL games are too fast on an NTSC C64, flicker,
@@ -71,8 +71,13 @@ Until you choose, the file's name decides:
 
 - `NTSC` as a word in the name is NTSC.
 - `(USA)`, `(US)` or `(U)` alone in brackets, round or square, is NTSC.
-- `PAL` or `fixed` in the name, `(Europe)` or `(UK)`, and any other name
-  are PAL.
+- `PAL` or `fixed` in the name, and `(Europe)` or `(UK)`, are PAL.
+
+If the name doesn't say, the plugin shows a page as the game starts. Press
+1 for PAL or 2 for NTSC (L or R on a USB pad), and all games like it start
+that way from then on. Press fire to start in PAL and be asked again next
+time. It goes on by itself after 5 seconds. The same choice is on the page
+you see when you change a game.
 
 ## What it needs
 

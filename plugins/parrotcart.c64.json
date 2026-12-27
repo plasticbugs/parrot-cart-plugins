@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.c64",
   "name": "C64",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "by": "Parrot Cart",
   "description": "Emulator for the Commodore 64 computer",
   "repo": "plasticbugs/parrot-plugin-c64",
@@ -31,45 +31,45 @@
   "license": {
     "spdx": "GPL-2.0",
     "name": "GNU General Public License v2.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-c64/blob/v0.1.4/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-c64/blob/v0.1.5/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-c64/tree/v0.1.4",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-c64/blob/v0.1.4/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-c64/tree/v0.1.5",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-c64/blob/v0.1.5/README.md",
   "release": {
-    "tag": "v0.1.4",
-    "url": "https://github.com/plasticbugs/parrot-plugin-c64/releases/tag/v0.1.4",
+    "tag": "v0.1.5",
+    "url": "https://github.com/plasticbugs/parrot-plugin-c64/releases/tag/v0.1.5",
     "published": "2026-12-27"
   },
   "download": {
     "name": "C64.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-c64/releases/download/v0.1.4/C64.CVP",
-    "size": 199257,
-    "sha256": "3b82071c6e1afcfd5154fb0b74cb5a3f46b96bb2d2c12ea262507d85808886c2"
+    "url": "https://github.com/plasticbugs/parrot-plugin-c64/releases/download/v0.1.5/C64.CVP",
+    "size": 202344,
+    "sha256": "6459c14915bd0ec0b60b1e5ccfe516d3dcffa39bafadfdcbbfc4ec105564a895"
   },
   "image": {
-    "size": 191744,
-    "sha256": "cf336bec813aee62688ad893635ac9f4cf7d4a89efb6ea133afb4703fcd9298a",
+    "size": 194560,
+    "sha256": "7bfcbe1f5649135b3fbbc561e4ade393693efdbcbffdd3d2ab7037e576272ffd",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 7001,
-      "sha256": "47b1d3e146db8c28f5f2aab17805dcf54f625030897a8912eee898058bf1f0f0",
-      "lines": 314
+      "size": 7272,
+      "sha256": "7c3943073e9dc75ab0973d4a026d928d8b49339c958a02e9c6a6faf81ddb02f9",
+      "lines": 325
     },
     "web": {
       "file": "README.md",
-      "size": 6973,
-      "sha256": "b06b14eb09bfcdbcbb281419f4db04b4c808aa766c4b955670da364bff05247d",
-      "url": "https://github.com/plasticbugs/parrot-plugin-c64/blob/v0.1.4/README.md"
+      "size": 7242,
+      "sha256": "64dc0123e5b1e4d512606cfbfea056c3f730c6f2362d39c3b2bed66c913b527e",
+      "url": "https://github.com/plasticbugs/parrot-plugin-c64/blob/v0.1.5/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
       "size": 1242,
-      "sha256": "d259a81e5879e97b03c8df216f88219fa1c6b217c7b1149d69d1ea140f14290a"
+      "sha256": "8ebdcfa5f031e1004e9105f915c4d16f3fada3f28380531066407d07d2c4681f"
     },
     {
       "file": "screenshot-2.png",
@@ -78,6 +78,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.5",
+      "url": "https://github.com/plasticbugs/parrot-plugin-c64/releases/tag/v0.1.5",
+      "published": "2026-12-27",
+      "version": "0.1.5",
+      "notes": "Changes since 0.1.4:\n\n- Choose once whether games with no PAL or NTSC in their name start as PAL or NTSC. The plugin asks when you open one. Press 1 for PAL or 2 for NTSC (L or R on a USB pad).\n- A game marked USA, Europe, PAL or NTSC still starts as its name says, and a game you changed yourself stays as you left it.\n- The page you see when you change a game between PAL and NTSC stays up a little longer, and has the same choice.\n\nSource: https://github.com/plasticbugs/parrot-plugin-c64/tree/v0.1.5"
+    },
     {
       "tag": "v0.1.4",
       "url": "https://github.com/plasticbugs/parrot-plugin-c64/releases/tag/v0.1.4",

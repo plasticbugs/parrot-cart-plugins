@@ -155,7 +155,7 @@ GOOD TO KNOW
   usual 32 KB clusters. Every
   plugin fits.
 - The adapter's firmware,
-  Parrot Wi-Fi 0.3.0, is
+  Parrot Wi-Fi 0.4.0, is
   inside UPDATES.CVP. That
   makes the file about 1.1 MB.
 - Online Updater only writes
@@ -186,7 +186,7 @@ CREDITS
   Updater's own, MIT, made
   from the QR code standard
   (ISO/IEC 18004).
-- Parrot Wi-Fi 0.3.0, the
+- Parrot Wi-Fi 0.4.0, the
   adapter's firmware, by the
   Parrot Cart contributors,
   MIT. It is built with the
