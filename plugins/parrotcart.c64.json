@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.c64",
   "name": "C64",
-  "version": "0.1.2",
+  "version": "0.1.4",
   "by": "Parrot Cart",
   "description": "Emulator for the Commodore 64 computer",
   "repo": "plasticbugs/parrot-plugin-c64",
@@ -31,45 +31,45 @@
   "license": {
     "spdx": "GPL-2.0",
     "name": "GNU General Public License v2.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-c64/blob/v0.1.2/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-c64/blob/v0.1.4/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-c64/tree/v0.1.2",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-c64/blob/v0.1.2/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-c64/tree/v0.1.4",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-c64/blob/v0.1.4/README.md",
   "release": {
-    "tag": "v0.1.2",
-    "url": "https://github.com/plasticbugs/parrot-plugin-c64/releases/tag/v0.1.2",
-    "published": "2026-12-24"
+    "tag": "v0.1.4",
+    "url": "https://github.com/plasticbugs/parrot-plugin-c64/releases/tag/v0.1.4",
+    "published": "2026-12-27"
   },
   "download": {
     "name": "C64.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-c64/releases/download/v0.1.2/C64.CVP",
-    "size": 156844,
-    "sha256": "c951023e21b43ec892e302f2707254e6096c003b7be6930e72bf9aed0308a265"
+    "url": "https://github.com/plasticbugs/parrot-plugin-c64/releases/download/v0.1.4/C64.CVP",
+    "size": 199257,
+    "sha256": "3b82071c6e1afcfd5154fb0b74cb5a3f46b96bb2d2c12ea262507d85808886c2"
   },
   "image": {
-    "size": 151808,
-    "sha256": "b597de65a322a18607ce84ccbc4112161df3085c24aaa6f34d66f2dd58f42e6b",
+    "size": 191744,
+    "sha256": "cf336bec813aee62688ad893635ac9f4cf7d4a89efb6ea133afb4703fcd9298a",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 4524,
-      "sha256": "e37700d90999168e8d1187497f1451dbb52f7f55d281184e55ffd3e41a4e8f55",
-      "lines": 213
+      "size": 7001,
+      "sha256": "47b1d3e146db8c28f5f2aab17805dcf54f625030897a8912eee898058bf1f0f0",
+      "lines": 314
     },
     "web": {
       "file": "README.md",
-      "size": 4499,
-      "sha256": "13f4b7ad3ebe101330b587447590c503638b0d9b81b228eb40e3fea46da37f7e",
-      "url": "https://github.com/plasticbugs/parrot-plugin-c64/blob/v0.1.2/README.md"
+      "size": 6973,
+      "sha256": "b06b14eb09bfcdbcbb281419f4db04b4c808aa766c4b955670da364bff05247d",
+      "url": "https://github.com/plasticbugs/parrot-plugin-c64/blob/v0.1.4/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1251,
-      "sha256": "5180c906c5c2611cd8c8d495bd8e1aab2ca3d2c344c360b1e40e54c6ea17f591"
+      "size": 1242,
+      "sha256": "d259a81e5879e97b03c8df216f88219fa1c6b217c7b1149d69d1ea140f14290a"
     },
     {
       "file": "screenshot-2.png",
@@ -78,6 +78,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.4",
+      "url": "https://github.com/plasticbugs/parrot-plugin-c64/releases/tag/v0.1.4",
+      "published": "2026-12-27",
+      "version": "0.1.4",
+      "notes": "Changes since 0.1.2:\n\n- The sound is much closer to a real C64's. It now plays as samples, with the low notes, waveforms, filters and sampled speech that were missing.\n- Samples slow the picture down in busy games. Both fire buttons and 5 (L, R and ZL on a USB pad, Ctrl+F10 on a keyboard) change to the console's tones and back. The choice is kept for each game.\n- With tones, low notes keep their tune better than before.\n- Speech and music that games play with the C64's timers run at the right speed.\n- The C64 can be PAL or NTSC. Hold both fire buttons and # for 2 seconds (L, R and Select on a USB pad, Ctrl+F12 on a keyboard) to change it. The game starts again.\n- The choice is kept for each game, in /C64/PALNTSC.SAV on the card.\n- A game with (USA), (U) or NTSC in its file name starts as NTSC. Everything else starts as PAL, as before.\n- F12 with a .prg open loads and runs the program again.\n\nSource: https://github.com/plasticbugs/parrot-plugin-c64/tree/v0.1.4"
+    },
     {
       "tag": "v0.1.2",
       "url": "https://github.com/plasticbugs/parrot-plugin-c64/releases/tag/v0.1.2",
@@ -94,7 +101,7 @@
     }
   ],
   "added": "2026-12-13",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "submission": null,
-  "credits": "Frodo, the C64 emulator this is built on, by Christian Bauer, GPL 2.0 or later:; FRANK C64, the RP2350 port of Frodo this started from, by Mikhail Matveev and DnCraptor, GPL 2.0 or later:; VICE, which FRANK C64's VIC-II follows:; Parrot Cart plugin template and SDK, by the Parrot Cart contributors,\u2026"
+  "credits": "Frodo, the C64 emulator this is built on, by Christian Bauer, GPL 2.0 or later:; FRANK C64, the RP2350 port of Frodo this started from, by Mikhail Matveev and DnCraptor, GPL 2.0 or later:; reSID, the SID emulator by Dag Lem, GPL 2.0 or later. The SID here is written for this plugin, with reSID's me\u2026"
 }
