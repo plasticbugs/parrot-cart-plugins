@@ -1,0 +1,90 @@
+{
+  "schema": 2,
+  "id": "parrotcart.mac128",
+  "name": "Macintosh 128K",
+  "version": "0.1.0",
+  "by": "Parrot Cart",
+  "description": "Emulator for the original Macintosh computer, the 128K",
+  "repo": "plasticbugs/parrot-plugin-mac128",
+  "repo_id": 1514229126,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/MAC",
+  "opens": [],
+  "uses": [
+    "usb-host",
+    "psram"
+  ],
+  "tags": [
+    "computers"
+  ],
+  "works_with": [
+    "gamepad",
+    "keyboard",
+    "mouse"
+  ],
+  "icon": "1818ff7e3c664200",
+  "file_icon": "0000000000000000",
+  "license": {
+    "spdx": "BSD-3-Clause",
+    "name": "BSD 3-Clause \"New\" or \"Revised\" License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-mac128/blob/v0.1.0/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-mac128/tree/v0.1.0",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mac128/blob/v0.1.0/README.md",
+  "release": {
+    "tag": "v0.1.0",
+    "url": "https://github.com/plasticbugs/parrot-plugin-mac128/releases/tag/v0.1.0",
+    "published": "2026-12-27"
+  },
+  "download": {
+    "name": "MAC128.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-mac128/releases/download/v0.1.0/MAC128.CVP",
+    "size": 145870,
+    "sha256": "c17acd26f1fdf99098aac1873514c0cdbb1ecbbc7dc7d004d4164734fa51b314"
+  },
+  "image": {
+    "size": 143104,
+    "sha256": "1665a568374f1e69460b325d404a36ee0a3007e4fa837267937f06ca1ec312a1",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 2254,
+      "sha256": "75ccb3917a16c926ebc3128ed095e28fdc5d680449030d9c5b63855741288505",
+      "lines": 108
+    },
+    "web": {
+      "file": "README.md",
+      "size": 2201,
+      "sha256": "d606e567626019da0596d805f9544114487f6de1ef9ef0b5c5b598eef6a5524a",
+      "url": "https://github.com/plasticbugs/parrot-plugin-mac128/blob/v0.1.0/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 1321,
+      "sha256": "42ddfa7d3be50b142d9b1da9a6ed972787864cdfec1df5ca2b32f03b3432a792"
+    },
+    {
+      "file": "screenshot-2.png",
+      "size": 445,
+      "sha256": "0ea9b635caa0d13d5179ef14221b6e07d1addf4308ab42596d0e371c4a0f6fb4"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.0",
+      "url": "https://github.com/plasticbugs/parrot-plugin-mac128/releases/tag/v0.1.0",
+      "published": "2026-12-27",
+      "version": "0.1.0",
+      "notes": "The first release: the original Macintosh 128K, from your own ROM and disk images.\n\n- The view follows the mouse, or what you type. Right fire or F1 shows the whole screen at half size.\n- Use a USB mouse and keyboard on a powered hub, or the controller's stick and left fire.\n- Put your 64 KB ROM at `/MAC/MAC128K.ROM` and a 400K disk image at `/MAC/DISK1.DSK`. A second disk goes at `/MAC/DISK2.DSK`.\n- What the Mac saves goes into the disk images on the card, so keep copies.\n\nNot there yet:\n\n- Sound.\n- Printing. Choosing Print stops the Mac, and you have to switch the console off and on.\n- Changing disks while it runs. Rename the disk images on a computer.\n\nSource: https://github.com/plasticbugs/parrot-plugin-mac128/tree/v0.1.0"
+    }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "submission": null,
+  "credits": "The 68000 is Musashi, by Karl Stenerud, from MAME, BSD 3-Clause:; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by Ha Thach and contributors, MIT:; Raspberry Pi Pico SDK, BSD 3-Clause: Source"
+}
