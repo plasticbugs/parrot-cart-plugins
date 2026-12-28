@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.transmitfiles",
   "name": "Transmit Files",
-  "version": "0.1.0",
+  "version": "0.2.1",
   "by": "Parrot Cart",
   "description": "Sends files to the SD card over Wi-Fi",
   "repo": "plasticbugs/parrot-plugin-transmitfiles",
@@ -26,38 +26,38 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-transmitfiles/blob/v0.1.0/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-transmitfiles/blob/v0.2.1/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-transmitfiles/tree/v0.1.0",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-transmitfiles/blob/v0.1.0/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-transmitfiles/tree/v0.2.1",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-transmitfiles/blob/v0.2.1/README.md",
   "release": {
-    "tag": "v0.1.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-transmitfiles/releases/tag/v0.1.0",
-    "published": "2026-12-27"
+    "tag": "v0.2.1",
+    "url": "https://github.com/plasticbugs/parrot-plugin-transmitfiles/releases/tag/v0.2.1",
+    "published": "2026-12-28"
   },
   "download": {
     "name": "TRANSMIT.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-transmitfiles/releases/download/v0.1.0/TRANSMIT.CVP",
-    "size": 156769,
-    "sha256": "a447b847db2969d491a565647dca0026d08b7bf7c50b31de7bf60f86d52bf5c8"
+    "url": "https://github.com/plasticbugs/parrot-plugin-transmitfiles/releases/download/v0.2.1/TRANSMIT.CVP",
+    "size": 179737,
+    "sha256": "e2bff44c506dadfb727596dc56d565eaf9c26be85fd6afc6e615b7c73652365a"
   },
   "image": {
-    "size": 153088,
-    "sha256": "f821e87c349a2e2c765221604f5000038ef19e22db98ad8af8e51059a08966e1",
+    "size": 175104,
+    "sha256": "864db7d239945e6b0a8caf45824705c1b956a2916389f3c05206f9325dfc8bc0",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3169,
-      "sha256": "9f90e4727b5c8f0a6927a768269fcd8ea92af65b8d1f7327d738dc5a21cbd74e",
-      "lines": 140
+      "size": 4121,
+      "sha256": "b1a8c0f3dec15e7437e004224c7f2cbd99e0f16bc888d3b472daf8ac1aca0fab",
+      "lines": 180
     },
     "web": {
       "file": "README.md",
-      "size": 4307,
-      "sha256": "dce1b9a43eff81ec0cf7a507a52b1f4c67ccff1088bb96f43ee07de6a5f5156c",
-      "url": "https://github.com/plasticbugs/parrot-plugin-transmitfiles/blob/v0.1.0/README.md"
+      "size": 7279,
+      "sha256": "1931eaf24d18905601c56a816e58202eda781d86532c6a102612183e8c9dd73c",
+      "url": "https://github.com/plasticbugs/parrot-plugin-transmitfiles/blob/v0.2.1/README.md"
     }
   },
   "screenshots": [
@@ -78,6 +78,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.2.1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-transmitfiles/releases/tag/v0.2.1",
+      "published": "2026-12-28",
+      "version": "0.2.1",
+      "notes": "See and tidy up the SD card from your phone or computer, without taking it out of the cart.\n\nChanges since 0.1.0:\n\n- The page has a new tab, Your SD card. Open folders there, and move, rename, delete or download files. You can also make new folders.\n- Deleted files go to the Trash. You can put them back until you empty it.\n- A lock marks what has to stay, such as the folders your plugins use.\n- The cart now reads the Wi-Fi adapter about three times as fast. How much quicker sending a file is also depends on your network and your SD card.\n\nGood to know:\n\n- The new tab needs Parrot Wi-Fi 0.4.0 or newer on the adapter. Online Updater puts it on. With 0.3.0 you can still send files.\n- If the power goes off during a move, open Transmit Files again before you do anything else with the card. It finishes the move.\n- Files aren't encrypted on the way, so use a network you trust.\n\nSource: https://github.com/plasticbugs/parrot-plugin-transmitfiles/tree/v0.2.1"
+    },
     {
       "tag": "v0.1.0",
       "url": "https://github.com/plasticbugs/parrot-plugin-transmitfiles/releases/tag/v0.1.0",

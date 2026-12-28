@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.updates",
   "name": "Online Updater",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "by": "Parrot Cart",
   "description": "Plugin and firmware updates over Wi-Fi",
   "repo": "plasticbugs/parrot-plugin-updates",
@@ -27,24 +27,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-updates/blob/v0.3.3/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-updates/blob/v0.3.4/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-updates/tree/v0.3.3",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-updates/blob/v0.3.3/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-updates/tree/v0.3.4",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-updates/blob/v0.3.4/README.md",
   "release": {
-    "tag": "v0.3.3",
-    "url": "https://github.com/plasticbugs/parrot-plugin-updates/releases/tag/v0.3.3",
-    "published": "2026-12-27"
+    "tag": "v0.3.4",
+    "url": "https://github.com/plasticbugs/parrot-plugin-updates/releases/tag/v0.3.4",
+    "published": "2026-12-28"
   },
   "download": {
     "name": "UPDATES.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-updates/releases/download/v0.3.3/UPDATES.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-updates/releases/download/v0.3.4/UPDATES.CVP",
     "size": 1469440,
-    "sha256": "2c72bbfad77afa500a5f698007ac583c63d8985ff728c24958f88ccf4879d3cd"
+    "sha256": "fc67eb5aa6f17e303fa08f303cd0642b319b9552231f9632e4df04f964bf660a"
   },
   "image": {
     "size": 182784,
-    "sha256": "170af562a4f6b7e608d2536c56a8587856cb4f5deba3599e31820a05165fa49d",
+    "sha256": "5b53295d9e531ad34e6ee48b7bb1fa6ab170db9e604d14ff8a735528a3545e12",
     "kind": "sram"
   },
   "readme": {
@@ -58,7 +58,7 @@
       "file": "README.md",
       "size": 10334,
       "sha256": "d23ccaeacfb3cb1c42093f8507db4870b84413adcc90c8fd0fa14c2ac89446c5",
-      "url": "https://github.com/plasticbugs/parrot-plugin-updates/blob/v0.3.3/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-updates/blob/v0.3.4/README.md"
     }
   },
   "screenshots": [
@@ -79,6 +79,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.3.4",
+      "url": "https://github.com/plasticbugs/parrot-plugin-updates/releases/tag/v0.3.4",
+      "published": "2026-12-28",
+      "version": "0.3.4",
+      "notes": "Faster reading from the Wi-Fi adapter.\n\nChanges since 0.3.3:\n\n- The cart now reads the Wi-Fi adapter about three times as fast. How much quicker a download is also depends on your network and your SD card.\n- The adapter's firmware is the same, Parrot Wi-Fi 0.5.0, so there's nothing to update on the Pico.\n\nThe README, THIRD-PARTY.md and pico/NOTICES.txt have the credits and licenses.\n\nSource: https://github.com/plasticbugs/parrot-plugin-updates/tree/v0.3.4"
+    },
     {
       "tag": "v0.3.3",
       "url": "https://github.com/plasticbugs/parrot-plugin-updates/releases/tag/v0.3.3",

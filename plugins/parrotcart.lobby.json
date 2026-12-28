@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.lobby",
   "name": "Game Lobby",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "by": "Parrot Cart",
   "description": "Finds online ColecoVision games to join",
   "repo": "plasticbugs/parrot-plugin-lobby",
@@ -26,24 +26,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-lobby/blob/v0.2.1/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-lobby/blob/v0.2.2/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-lobby/tree/v0.2.1",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-lobby/blob/v0.2.1/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-lobby/tree/v0.2.2",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-lobby/blob/v0.2.2/README.md",
   "release": {
-    "tag": "v0.2.1",
-    "url": "https://github.com/plasticbugs/parrot-plugin-lobby/releases/tag/v0.2.1",
-    "published": "2026-12-24"
+    "tag": "v0.2.2",
+    "url": "https://github.com/plasticbugs/parrot-plugin-lobby/releases/tag/v0.2.2",
+    "published": "2026-12-28"
   },
   "download": {
     "name": "LOBBY.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-lobby/releases/download/v0.2.1/LOBBY.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-lobby/releases/download/v0.2.2/LOBBY.CVP",
     "size": 153109,
-    "sha256": "2470c8be0c80fb08ae6a10dea01e617cb6f2a3fbc19a787355bda7d41a907361"
+    "sha256": "3e880e2ba44694382d7456d083298fce8b7d3cf020cb83f9299bdf185f9df238"
   },
   "image": {
     "size": 149248,
-    "sha256": "9a2e1c870e568fc318ccd0fb6e8541f8d1c38228fdc1169f578c573be894363e",
+    "sha256": "1c7127c35658096326ce1e22db341ef260001e7cdd4c534b5e9d00543264e8b4",
     "kind": "sram"
   },
   "readme": {
@@ -57,7 +57,7 @@
       "file": "README.md",
       "size": 6529,
       "sha256": "dd38ed437608abe99d2834705e68e554c2d20c7197c68f04c618e7a144baddeb",
-      "url": "https://github.com/plasticbugs/parrot-plugin-lobby/blob/v0.2.1/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-lobby/blob/v0.2.2/README.md"
     }
   },
   "screenshots": [
@@ -79,6 +79,13 @@
   ],
   "history": [
     {
+      "tag": "v0.2.2",
+      "url": "https://github.com/plasticbugs/parrot-plugin-lobby/releases/tag/v0.2.2",
+      "published": "2026-12-28",
+      "version": "0.2.2",
+      "notes": "Faster reading from the Wi-Fi adapter.\n\nChanges since 0.2.1:\n\n- The cart now reads the Wi-Fi adapter about three times as fast. How much quicker loading a game is also depends on your network and your SD card.\n- Everything else is the same.\n\nGame Lobby isn't made by the FujiNet project. The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-lobby/tree/v0.2.2"
+    },
+    {
       "tag": "v0.2.1",
       "url": "https://github.com/plasticbugs/parrot-plugin-lobby/releases/tag/v0.2.1",
       "published": "2026-12-24",
@@ -87,7 +94,7 @@
     }
   ],
   "added": "2026-12-24",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "submission": null,
   "credits": "The rooms come from the FujiNet game lobby, which Game Lobby only reads:; The games come from their own servers, which Game Lobby only reads. Each game is by its own makers.; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by Ha Thach and contributors, MIT:; Ras\u2026"
 }

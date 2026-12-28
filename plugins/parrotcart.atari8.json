@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.atari8",
   "name": "Atari 8-bit",
-  "version": "0.2.5",
+  "version": "0.2.7",
   "by": "Parrot Cart",
   "description": "Emulator for Atari 8-bit computers and the Atari 5200",
   "repo": "plasticbugs/parrot-plugin-atari8",
@@ -37,38 +37,38 @@
   "license": {
     "spdx": "GPL-3.0",
     "name": "GNU General Public License v3.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-atari8/blob/v0.2.5/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-atari8/blob/v0.2.7/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-atari8/tree/v0.2.5",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-atari8/blob/v0.2.5/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-atari8/tree/v0.2.7",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-atari8/blob/v0.2.7/README.md",
   "release": {
-    "tag": "v0.2.5",
-    "url": "https://github.com/plasticbugs/parrot-plugin-atari8/releases/tag/v0.2.5",
-    "published": "2026-12-24"
+    "tag": "v0.2.7",
+    "url": "https://github.com/plasticbugs/parrot-plugin-atari8/releases/tag/v0.2.7",
+    "published": "2026-12-28"
   },
   "download": {
     "name": "ATARI8.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-atari8/releases/download/v0.2.5/ATARI8.CVP",
-    "size": 325521,
-    "sha256": "6252028ef18e981e5513232534ed5a16985c58a786a4a532afc0c37dae3e902e"
+    "url": "https://github.com/plasticbugs/parrot-plugin-atari8/releases/download/v0.2.7/ATARI8.CVP",
+    "size": 326196,
+    "sha256": "fd74f3242c460c62a4a04fc706ed9335451428554ffc6df9263f04af04efab12"
   },
   "image": {
-    "size": 312832,
-    "sha256": "db2ae75182c3b0fee66e3c4ba7c54ac9d7caad5d209b45d9b4afb2d37bdd3479",
+    "size": 312576,
+    "sha256": "6ad3fa41d95cd160bf3d2cb6476b9963e74d6092099c824961b1a1c7dc75447b",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 12177,
-      "sha256": "cdc3b2caa8a8c86a0198bf6a5571609576b1e95e5451ccd60440c9f5becf4b84",
-      "lines": 528
+      "size": 13108,
+      "sha256": "17ae0fcf1ec554f0366682f6bb07e07632bc05ffb96047553e54d1a87903b2fd",
+      "lines": 567
     },
     "web": {
       "file": "README.md",
-      "size": 11807,
-      "sha256": "2f8603614de139780f2871c007ce80eb95bd7d5a12a904a73417613b5373be57",
-      "url": "https://github.com/plasticbugs/parrot-plugin-atari8/blob/v0.2.5/README.md"
+      "size": 12732,
+      "sha256": "a2fbf171f7fd703c02cd8f5789400a47924a6722e734f9871f82a8373225d0fc",
+      "url": "https://github.com/plasticbugs/parrot-plugin-atari8/blob/v0.2.7/README.md"
     }
   },
   "screenshots": [
@@ -79,6 +79,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.2.7",
+      "url": "https://github.com/plasticbugs/parrot-plugin-atari8/releases/tag/v0.2.7",
+      "published": "2026-12-28",
+      "version": "0.2.7",
+      "notes": "Changes since 0.2.5:\n\n- See the lines a game draws past the ColecoVision's 192. Hold both fire buttons and press 5 to squeeze the whole picture in, 6 or 9 to move the view up or down, and 8 for the usual view. It works in 8-bit and 5200 games.\n- On a USB keyboard those are F8, F9, F10 and F11. On a USB pad, press the right stick in to squeeze.\n- The cart now reads the Wi-Fi adapter about three times as fast. How much quicker loading a disk from a FujiNet server is also depends on your network and your SD card.\n\nSource: https://github.com/plasticbugs/parrot-plugin-atari8/tree/v0.2.7"
+    },
     {
       "tag": "v0.2.5",
       "url": "https://github.com/plasticbugs/parrot-plugin-atari8/releases/tag/v0.2.5",
@@ -95,7 +102,7 @@
     }
   ],
   "added": "2026-12-13",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "submission": null,
   "credits": "atari800, by the atari800 development team, GPL-2.0-or-later:; Pico2Atari8, the RP2350 version of atari800 this plugin started from, by alijani1, GPL-3.0:; AltirraOS and Altirra BASIC, by Avery Lee, free to copy with their notice:; The picture encoder (lib/nescv), from the NES plugin by the Parrot\u2026"
 }

@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.mac128",
   "name": "Macintosh 128K",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "by": "Parrot Cart",
   "description": "Emulator for the original Macintosh computer, the 128K",
   "repo": "plasticbugs/parrot-plugin-mac128",
@@ -28,24 +28,24 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mac128/blob/v0.2.0/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-mac128/blob/v0.2.1/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-mac128/tree/v0.2.0",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mac128/blob/v0.2.0/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-mac128/tree/v0.2.1",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-mac128/blob/v0.2.1/README.md",
   "release": {
-    "tag": "v0.2.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mac128/releases/tag/v0.2.0",
-    "published": "2026-12-27"
+    "tag": "v0.2.1",
+    "url": "https://github.com/plasticbugs/parrot-plugin-mac128/releases/tag/v0.2.1",
+    "published": "2026-12-28"
   },
   "download": {
     "name": "MAC128.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-mac128/releases/download/v0.2.0/MAC128.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-mac128/releases/download/v0.2.1/MAC128.CVP",
     "size": 189939,
-    "sha256": "af096d014d4996515efa714b991f4e582260ece3d5a922f9049b5b2d8a86ebe6"
+    "sha256": "40febffee6affee0eca062a60bec87415384362ecf59ba8b38546afb73aaade7"
   },
   "image": {
     "size": 185856,
-    "sha256": "cc776d866316147f8ae3ea89d9749b264aa133426b71f8281266f0d95213c23a",
+    "sha256": "4afd5c9f5e4dc8e6dc15b40c727dc77f0f0c4627a2e0d903f418b7e7d8ee677b",
     "kind": "sram"
   },
   "readme": {
@@ -59,14 +59,14 @@
       "file": "README.md",
       "size": 3527,
       "sha256": "8609e5a4cdfb9dde8d66f3cafe7e5e73371c90a63e7a9a68413d784342889029",
-      "url": "https://github.com/plasticbugs/parrot-plugin-mac128/blob/v0.2.0/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-mac128/blob/v0.2.1/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1314,
-      "sha256": "639be89f24acb2be0a0d2fa63272458d3425adbc3daff5f9d702bf74a6fcd2ed"
+      "size": 1316,
+      "sha256": "a15c7c8db9d0039ea5d7dbb3ffd6037124cf74c264f51cc9491a254278c3ecf0"
     },
     {
       "file": "screenshot-2.png",
@@ -75,6 +75,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.2.1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-mac128/releases/tag/v0.2.1",
+      "published": "2026-12-28",
+      "version": "0.2.1",
+      "notes": "Faster reading from the Wi-Fi adapter.\n\nChanges since 0.2.0:\n\n- The cart now reads the Wi-Fi adapter about three times as fast. The Mac uses it only to print.\n- Everything else is the same. `PRINTERS.DSK` hasn't changed, so keep the one you have.\n\nNot there yet:\n\n- Sound.\n- Changing disks while it runs. Rename the disk images on a computer.\n\nSource: https://github.com/plasticbugs/parrot-plugin-mac128/tree/v0.2.1"
+    },
     {
       "tag": "v0.2.0",
       "url": "https://github.com/plasticbugs/parrot-plugin-mac128/releases/tag/v0.2.0",

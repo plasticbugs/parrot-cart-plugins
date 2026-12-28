@@ -49,6 +49,24 @@ the keys (US layout):
 - Caps Lock: CAPS, the ` key:
   the Atari key
 
+Some games draw more lines
+than the ColecoVision shows.
+To see the rest, hold both
+fire buttons on a controller
+and press:
+
+- 5: squeeze the whole picture
+  in, and back
+- 6: move the view up, 9: move
+  it down
+- 8: the usual view
+
+On a USB keyboard these are
+F8, F9, F10 and F11. On a USB
+pad, press the right stick in
+to squeeze. They work on the
+5200 too.
+
 To go back to the cart's menu,
 press RESET on the console, or
 hold both fire buttons and *
@@ -348,6 +366,25 @@ higher or lower than usual,
 the picture moves to follow it
 after half a second.
 
+About a third of Atari games
+use more than 192 lines, up to
+240, and lose a few at the top
+and bottom. Squeezing the
+picture shows them all by
+leaving out a few lines spread
+over the screen, so small text
+looks a little rougher. A game
+with 192 lines or fewer looks
+the same. Some busy games
+update the picture less often
+while it's squeezed. When you
+move the view it stays there
+until you go back to the usual
+view or another program
+starts. The game sees the fire
+buttons until you press the
+number.
+
 Each Atari colour becomes one
 of the ColecoVision's 15 from
 the same family, so yellow
@@ -444,9 +481,9 @@ ninja -C build
 
 - test/run.sh atari8
   atari8-open atari8-usb
-  atari8-5200 tries it on a
-  model of the console
-  (docs/testing.md)
+  atari8-5200 atari8-view
+  tries it on a model of the
+  console (docs/testing.md)
 - test/run.sh atari8-fujinet
   atari8-fujinet-serial
   atari8-fujinet-host
@@ -516,7 +553,9 @@ ninja -C build
 - test/bench.sh GAME.xex 900
   150 times it on a model of
   the cart's processor at 150
-  MHz (tools/armcount)
+  MHz (tools/armcount), and
+  SQUEEZE=1 before it with the
+  picture squeezed
 - tools/a8palette/build.sh
   makes src/a8palette.h from
   atari800's palette code
