@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.vectrex",
   "name": "Vectrex",
-  "version": "0.2.2",
+  "version": "0.3.0",
   "by": "Parrot Cart",
   "description": "Emulator for the vector-based home console",
   "repo": "plasticbugs/parrot-plugin-vectrex",
@@ -16,6 +16,7 @@
   ],
   "uses": [
     "usb-host",
+    "psram",
     "standalone"
   ],
   "tags": [
@@ -29,45 +30,45 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/blob/v0.2.2/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/blob/v0.3.0/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-vectrex/tree/v0.2.2",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-vectrex/blob/v0.2.2/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-vectrex/tree/v0.3.0",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-vectrex/blob/v0.3.0/README.md",
   "release": {
-    "tag": "v0.2.2",
-    "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/releases/tag/v0.2.2",
-    "published": "2026-12-24"
+    "tag": "v0.3.0",
+    "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/releases/tag/v0.3.0",
+    "published": "2026-12-28"
   },
   "download": {
     "name": "VECTREX.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/releases/download/v0.2.2/VECTREX.CVP",
-    "size": 189880,
-    "sha256": "f6324f2cefaf709d5055c5f460b508b3a1fecdc0eab3c86307186ad89c424e4c"
+    "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/releases/download/v0.3.0/VECTREX.CVP",
+    "size": 190108,
+    "sha256": "fdb55dfbbeeea480712b4442917f5094574d3da311aa6b333d14ad6ec50f8e71"
   },
   "image": {
-    "size": 185600,
-    "sha256": "780bd938e33fabba2c597e132cf94d2a367069f34add9bb7c54d123f66a96ddd",
+    "size": 185088,
+    "sha256": "0005e5c41bb7b777d2d5f19ebfbc96786c7327215b7f85d3dfd00a429011f624",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3768,
-      "sha256": "840ae53cadec906e4af3f8ebb6ff213cf102b5ef1882c9d199748c936285b90f",
-      "lines": 171
+      "size": 4508,
+      "sha256": "fc3425deb44b2e4c4ac62b40fd0f850820c30f707111cea1d34be1edea612671",
+      "lines": 203
     },
     "web": {
       "file": "README.md",
-      "size": 4438,
-      "sha256": "fb0babb62690215b87f5f79bcdaf5e153d279905b6c46009f5509904cdb5dd72",
-      "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/blob/v0.2.2/README.md"
+      "size": 5178,
+      "sha256": "c9ee5a0c5667b45033c42993908fe9a21c83d230492177e3554586bf4bf85c5a",
+      "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/blob/v0.3.0/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1251,
-      "sha256": "e410c311112c9b7f3d2b69933d4e5d3567f1cf7b07e8b9a71b40298ad445d8cb"
+      "size": 1274,
+      "sha256": "ef53118d87b138b591507ff4589f08da7a5c6bf971a982691c82276e8bc18a24"
     },
     {
       "file": "screenshot-2.png",
@@ -76,6 +77,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.3.0",
+      "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/releases/tag/v0.3.0",
+      "published": "2026-12-28",
+      "version": "0.3.0",
+      "notes": "Changes since 0.2.2:\n\n- Plays the big cartridges of 128K, 192K and 256K, such as Vectorblade and Telengard. Name the file `.vec` and put it anywhere on the card. The cart's PSRAM holds the game.\n- What those games save goes on the card, in `/Vectrex`. The game's own file is never changed.\n\nSource: https://github.com/plasticbugs/parrot-plugin-vectrex/tree/v0.3.0"
+    },
     {
       "tag": "v0.2.2",
       "url": "https://github.com/plasticbugs/parrot-plugin-vectrex/releases/tag/v0.2.2",
@@ -120,7 +128,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "submission": null,
-  "credits": "The Vectrex's VIA, beam and cartridge follow MAME's Vectrex driver by Mathis Rosenhauer and others. BSD-3-Clause. Source: https://github.com/mamedev/mame; The 6809 was written for the cart's Star Wars plugin and checked against MAME's.; MAME's license text is in the plugin's source.; TinyUSB by Ha\u2026"
+  "credits": "The Vectrex's VIA, beam and cartridge follow MAME's Vectrex driver by Mathis Rosenhauer and others. BSD-3-Clause. Source: https://github.com/mamedev/mame; The 6809 was written for the cart's Star Wars plugin and checked against MAME's.; How the big cartridges work comes from what their designer, Ma\u2026"
 }
