@@ -1,0 +1,85 @@
+{
+  "schema": 2,
+  "id": "parrotcart.sg1000",
+  "name": "SG-1000",
+  "version": "0.1.0",
+  "by": "Parrot Cart",
+  "description": "",
+  "repo": "plasticbugs/parrot-plugin-sg1000",
+  "repo_id": 1515925820,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/SG-1000",
+  "opens": [
+    ".sg",
+    ".sc",
+    ".zip"
+  ],
+  "uses": [
+    "usb-host"
+  ],
+  "icon": "6688884b2929c600",
+  "file_icon": "f88c86828282fe00",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-sg1000/blob/v0.1.0/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-sg1000/tree/v0.1.0",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-sg1000/blob/v0.1.0/README.md",
+  "release": {
+    "tag": "v0.1.0",
+    "url": "https://github.com/plasticbugs/parrot-plugin-sg1000/releases/tag/v0.1.0",
+    "published": "2026-12-29"
+  },
+  "download": {
+    "name": "SG1000.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-sg1000/releases/download/v0.1.0/SG1000.CVP",
+    "size": 218861,
+    "sha256": "d429ec78340ed4fa9817af5a93f8e826d95043c2ecb54288dbd591a08d401799"
+  },
+  "image": {
+    "size": 214784,
+    "sha256": "ec27063a2a122581bb85c8df5ee92bc4237200471fc4474d63338e4f097cd269",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 3565,
+      "sha256": "c8385480c4b789268ad5c58dc533ba7db25516071b27544de34da187ea371b16",
+      "lines": 166
+    },
+    "web": {
+      "file": "README.md",
+      "size": 3249,
+      "sha256": "ff47f557ee42bfe0e454ff07fee5aca49b964c271c77eec74f5ecf17d68d1d51",
+      "url": "https://github.com/plasticbugs/parrot-plugin-sg1000/blob/v0.1.0/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 1472,
+      "sha256": "0d85a448408d9627b96a30398c04c81c41f155b58630f1f18207382761b61108"
+    },
+    {
+      "file": "screenshot-2.png",
+      "size": 537,
+      "sha256": "1ca2e1be3e05f3d109886eca7631260803eb326bb3dc6c39cd73c5f99bd0b8ab"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.0",
+      "url": "https://github.com/plasticbugs/parrot-plugin-sg1000/releases/tag/v0.1.0",
+      "published": "2026-12-29",
+      "version": "0.1.0",
+      "notes": "The first version. It plays Sega SG-1000 games. The ColecoVision has the same video chip, so it draws the games itself, and sprites keep their colours over any background.\n\n- `.sg` files, `.sc` files (an SC-3000, with a USB keyboard) and zips, up to 48K. No BIOS.\n- Two players, USB pads, and Pause on # or Plus.\n- Sprite turns for lines with more than 4 sprites: both fire buttons and # held for a second. Off at first.\n- Sound changes once a frame, so some fast effects are rougher. Q*bert's are the ones you'll notice.\n- The Master System & Game Gear plugin opens `.sg` files too. With both on the card, the menu asks which one to use.\n\nThe plugin has no games in it. MIT, with parts under BSD 3-Clause. THIRD-PARTY.md has the list.\n\nSource: https://github.com/plasticbugs/parrot-plugin-sg1000/tree/v0.1.0"
+    }
+  ],
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "submission": null,
+  "credits": "The Z80 is MAME 0.288's, by Juergen Buchmueller and Andrei I. Holub, BSD 3-Clause:; The SG-1000 and SC-3000 work as MAME 0.288's do (the MAME team, BSD 3-Clause):; The video chip and the sound on the console come from the Parrot Cart MSX plugin, MIT:; TinyUSB by Ha Thach, MIT:; OGX-Mini's Xbox pad\u2026"
+}
