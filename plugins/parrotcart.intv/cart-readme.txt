@@ -118,9 +118,19 @@ WHAT'S DIFFERENT
   pixels across are 240 on the
   console, each pair of pixels
   as three. Where 8 pixels in
-  a row have more than two
-  colours, some take a colour
-  next to them.
+  a row of the background have
+  more than two colours, some
+  take a colour next to them.
+- The Intellivision's eight
+  moving objects are the
+  ColecoVision's own sprites,
+  so they keep their colours
+  over any background. The
+  ColecoVision shows four
+  sprites on a line. When a
+  game needs more, the extra
+  ones are drawn into the
+  background.
 - Tan and grey are both the
   console's grey.
 - With the ECS, its sound chip
