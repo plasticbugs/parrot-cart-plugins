@@ -31,10 +31,13 @@ controller:
   keypad * is Select.
 - Keypad 2 and 8 move the view
   up and down by 8 lines.
-  These and the next two are
+  These and the next three are
   on the controller in port 1.
 - Keypad 5 puts the view back
   where it started.
+- Keypad 3 switches between
+  192 lines at full size and
+  224 lines squeezed to fit.
 - Keypad 0 switches between
   smooth scrolling and
   scrolling by tiles.
@@ -93,7 +96,17 @@ NOTES
 
 - The TV shows 192 of the
   NES's 240 lines. Use keypad
-  2, 8 and 5 to see the rest.
+  2, 8 and 5 to see the rest,
+  or keypad 3 to squeeze 224
+  lines in. Those are the
+  lines most TVs showed.
+- Squeezing leaves out one
+  line in seven, so small text
+  looks a little rougher.
+  Games that scroll up or down
+  can update the picture less
+  often. Keypad 2, 8 and 5 do
+  nothing while it's squeezed.
 - Smooth scrolling moves the
   way the NES does. Scrolling
   by tiles moves 8 pixels at a
@@ -132,8 +145,8 @@ NOTES
   NO STATE TO LOAD, STATE NOT
   SAVED or STATE NOT LOADED.
 - A state loads only in the
-  same game and the same
-  version of this plugin. A
+  same game. States from
+  version 0.6.1 still work. A
   .state of the wrong size is
   left alone, so delete it to
   save a new one.

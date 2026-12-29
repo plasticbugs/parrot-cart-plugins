@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.mastersystem",
   "name": "SMS & Game Gear",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "by": "Parrot Cart",
   "description": "Emulator for Sega Master System and Game Gear",
   "repo": "plasticbugs/parrot-plugin-sms-gamegear",
@@ -30,45 +30,45 @@
   "license": {
     "spdx": "GPL-3.0",
     "name": "GNU General Public License v3.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/blob/v0.3.2/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/blob/v0.3.3/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/tree/v0.3.2",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/blob/v0.3.2/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/tree/v0.3.3",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/blob/v0.3.3/README.md",
   "release": {
-    "tag": "v0.3.2",
-    "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/releases/tag/v0.3.2",
-    "published": "2026-12-24"
+    "tag": "v0.3.3",
+    "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/releases/tag/v0.3.3",
+    "published": "2026-12-29"
   },
   "download": {
     "name": "SMS.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/releases/download/v0.3.2/SMS.CVP",
-    "size": 209012,
-    "sha256": "5ecab5f2224ee55ffbaf0497145da92bf45666fada61289cb1c7147920b39f32"
+    "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/releases/download/v0.3.3/SMS.CVP",
+    "size": 209582,
+    "sha256": "baf3d1ecc8103fe6f3876fa3d5486a9f02a8bd5c0092ad4e2c25bbefbc8cfbcf"
   },
   "image": {
-    "size": 205056,
-    "sha256": "c09df3489cbffa7bc1b169b5c317a3b74adc56782314c442fd7e18e922161984",
+    "size": 205312,
+    "sha256": "8bf71856777d5fc101a033bc70a5e54e80f3eb84a014198ed5597e1aa75d2141",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 3444,
-      "sha256": "aff96db592ce9b6f18c30fdea5e0e26cfbee90ba10b5983a85147f91d3168bc6",
-      "lines": 159
+      "size": 3758,
+      "sha256": "48bed86fd29b7926108c736ab0a2eb59e4ed800fae7da0fe91c6556f62c9d384",
+      "lines": 171
     },
     "web": {
       "file": "README.md",
-      "size": 4091,
-      "sha256": "c9bcb6f05f700b9cfa985d7d14faadf6344781c8b0c323fb8f1f14604e613ea7",
-      "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/blob/v0.3.2/README.md"
+      "size": 4385,
+      "sha256": "0572f6c2e30634f3cc53da75bbfe8eb5acd8fca6c006d38bec6cec874c7cb256",
+      "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/blob/v0.3.3/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1581,
-      "sha256": "8fbb921d51ec73b487d1f4ee3331ef929798f013ef420a2358ff75d78a86675d"
+      "size": 1577,
+      "sha256": "01b05ba6bb4d0bd6c545df96ccec28a3cbf01b1d3cd6718ec804a34eed712d41"
     },
     {
       "file": "screenshot-2.png",
@@ -77,6 +77,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.3.3",
+      "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/releases/tag/v0.3.3",
+      "published": "2026-12-29",
+      "version": "0.3.3",
+      "notes": "Changes since 0.3.2:\n\n- Keypad 3 squeezes the picture of the few Master System games that draw 224 lines (Micro Machines, Cosmic Spacehead and the Dizzy games), so the top and bottom aren't cut off. Press 3 again for the full size picture. Other games look the same either way.\n- Save states from 0.3.2 still load.\n\nIt's made with SMS Plus by Charles MacDonald (GPL-2.0-or-later), its Pico port pico-smsplus by Frank Hoedemakers (GPL-3.0), the SG-1000 support from SMS Plus GX (GPL-2.0), the Z80 core by Juergen Buchmueller from MAME, TinyUSB (MIT) and OGX-Mini's Xbox pad drivers (MIT). The plugin is under the GPL-3.0. The README and THIRD-PARTY.md have the full credits.\n\nSource: https://github.com/plasticbugs/parrot-plugin-sms-gamegear/tree/v0.3.3"
+    },
     {
       "tag": "v0.3.2",
       "url": "https://github.com/plasticbugs/parrot-plugin-sms-gamegear/releases/tag/v0.3.2",
@@ -135,7 +142,7 @@
     }
   ],
   "added": "2026-11-18",
-  "updated": "2026-12-24",
+  "updated": "2026-12-28",
   "submission": null,
   "credits": "SMS Plus by Charles MacDonald, under the GPL-2.0-or-later.; pico-smsplus, the Pico port by Frank Hoedemakers, under the GPL-3.0. The source used here is at https://github.com/PicoPlus-devel/pico-smsplus; SG-1000 support (tms.c) from SMS Plus GX, under the GPL-2.0.; The Z80 core by Juergen Buchmuell\u2026"
 }

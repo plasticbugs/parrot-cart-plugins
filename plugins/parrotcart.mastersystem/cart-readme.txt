@@ -38,6 +38,8 @@ controller:
   background between the
   game's colors, gray, and
   off.
+- Keypad 3 squeezes a tall
+  picture to fit, and back.
 - Hold keypad 7 for a second
   to save a state, or 9 to
   load it.
@@ -108,6 +110,16 @@ SAVES
 
 NOTES
 
+- A few Master System games by
+  Codemasters draw 224 lines:
+  Micro Machines, Cosmic
+  Spacehead and the Dizzy
+  games. The TV shows the
+  middle 192. Keypad 3
+  squeezes all 224 in, by
+  leaving out one line in
+  seven. It changes nothing in
+  other games.
 - There's no FM sound, so
   games play their regular
   music instead.

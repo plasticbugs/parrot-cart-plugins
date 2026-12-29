@@ -23,8 +23,10 @@ CONTROLS
   stick and press a key with a
   fire button. RESET starts
   the game again, STICKS swaps
-  the joysticks, and DONE or *
-  puts the keyboard away.
+  the joysticks, SPR turns the
+  console's sprites on and
+  off, and DONE or * puts the
+  keyboard away.
 - A USB keyboard: the Odyssey
   2's keyboard. The arrow keys
   are the joystick and
@@ -62,6 +64,29 @@ WHAT IT NEEDS
   USB hub between them and the
   cart, because the cart can't
   power them.
+
+THE PICTURE
+
+- The Odyssey 2's four sprites
+  are the ColecoVision's own
+  sprites, so they keep their
+  colors over a busy
+  background. Characters that
+  would lose a color, such as
+  a player standing on a line,
+  become sprites too when
+  there's room.
+- The ColecoVision shows four
+  sprites on a line. When a
+  game needs more, the extra
+  ones are drawn into the
+  background, where 8 pixels
+  in a row can only have two
+  colors.
+- SPR OFF on the on-screen
+  keyboard draws everything
+  into the background, as
+  versions before 0.1.5 did.
 
 WHAT'S MISSING
 

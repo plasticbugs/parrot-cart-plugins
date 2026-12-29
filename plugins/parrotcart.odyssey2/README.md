@@ -7,7 +7,7 @@ Plays Magnavox Odyssey 2 and Philips Videopac games on the ColecoVision.
 - Stick and either fire button: the joystick. Until controller 2 is used, both of the Odyssey 2's joysticks follow controller 1. After that, controller 1 is the left joystick and controller 2 the right one.
 - Keypad 0 to 9: the keys 0 to 9
 - Keypad #: ENTER
-- Keypad \*: the Odyssey 2's keyboard, at the bottom of the screen. Move with the stick and press a key with a fire button. RESET starts the game again, STICKS swaps the joysticks, and DONE or \* puts the keyboard away.
+- Keypad \*: the Odyssey 2's keyboard, at the bottom of the screen. Move with the stick and press a key with a fire button. RESET starts the game again, STICKS swaps the joysticks, SPR turns the console's sprites on and off, and DONE or \* puts the keyboard away.
 - A USB keyboard: the Odyssey 2's keyboard. The arrow keys are the joystick and Backspace is CLEAR.
 - A USB game pad works like controller 1. The d-pad is the stick, B and A are the fire buttons, X and Y are the keypad's \* and #, and + shows the keyboard.
 - A second USB pad is controller 2, with any face button as fire.
@@ -18,6 +18,12 @@ Plays Magnavox Odyssey 2 and Philips Videopac games on the ColecoVision.
 - The BIOS, o2rom.bin (1K), in the card's `/BIOS` or `/Odyssey2` folder. Any name works, and so does MAME's `odyssey2.zip` in either folder. The French C52 BIOS works too.
 - Games are `.bin` files. Put them in `/Odyssey2` or any folder, and press A on one in the menu.
 - For game pads and a keyboard, you need a powered USB hub between them and the cart, because the cart can't power them.
+
+## The picture
+
+- The Odyssey 2's four sprites are the ColecoVision's own sprites, so they keep their colors over a busy background. Characters that would lose a color, such as a player standing on a line, become sprites too when there's room.
+- The ColecoVision shows four sprites on a line. When a game needs more, the extra ones are drawn into the background, where 8 pixels in a row can only have two colors.
+- SPR OFF on the on-screen keyboard draws everything into the background, as versions before 0.1.5 did.
 
 ## What's missing
 
