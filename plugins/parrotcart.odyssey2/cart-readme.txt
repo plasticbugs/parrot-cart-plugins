@@ -59,6 +59,17 @@ WHAT IT NEEDS
   them in /Odyssey2 or any
   folder, and press A on one
   in the menu.
+- For the games that talk, The
+  Voice's speech ROMs: MAME's
+  o2_voice.zip in /BIOS, as it
+  is. Its files work without
+  the zip too:
+  sp0256b-019.bin,
+  spr128-003.bin and
+  spr128-004.bin (only Sid the
+  Spellbinder! needs the last
+  one). Without them, the
+  games play with no speech.
 - For game pads and a
   keyboard, you need a powered
   USB hub between them and the
@@ -88,10 +99,25 @@ THE PICTURE
   into the background, as
   versions before 0.1.5 did.
 
+THE VOICE
+
+With its ROMs on the card, The
+Voice is always plugged in.
+Nine games use it: Type &
+Tell!, K.C.'s Krazy Chase!,
+Smithereens!, Sid the
+Spellbinder!, Nimble Numbers
+Ned!, Attack of the Timelord!,
+P.T. Barnum's Acrobats!,
+Killer Bees! and Turtles! The
+games that don't talk play as
+they do without it. While a
+game talks, its other sounds
+are at half volume, so the
+words are clear.
+
 WHAT'S MISSING
 
-- The Voice: games that talk
-  play without speech.
 - Videopac+ (G7400) games,
   which need the G7400's BIOS
   and chips.
@@ -119,6 +145,13 @@ CREDITS
 - The 8244's sound follows
   MAME's i8244, by Wilbert Pol
   and hap, BSD 3-Clause:
+  https://github.com/mamedev/m
+  ame
+- The Voice is MAME's, by
+  Fabio Priuli, and its SP0256
+  speech chip is by Joseph
+  Zbiciak and Tim Lindner, BSD
+  3-Clause:
   https://github.com/mamedev/m
   ame
 - Parrot Cart plugin template
@@ -158,7 +191,8 @@ The plugin's own code is MIT
 vendor/o2em keeps the
 Clarified Artistic License
 (vendor/o2em/LICENSE.TXT), and
-src/o2snd.c is BSD 3-Clause,
+src/o2snd.c, src/o2voice.c and
+lib/sp0256 are BSD 3-Clause,
 as MAME is. THIRD-PARTY.md
 lists every part that came
 from another project.
@@ -186,6 +220,18 @@ O2_BIOS=~/o2/o2rom.bin \
 O2_GAME=~/o2/Munchkin.bin \
 test/run.sh odyssey2-game
 
+odyssey2-voice is the same for
+a game that talks, with
+O2_VOICE naming your
+o2_voice.zip and O2_VOICE_GAME
+the game.
+test/voice/compare.sh plays a
+talking game in MAME and here
+with the same keys, and
+compares what it writes to The
+Voice and the speech, sample
+by sample.
+
 test/bench.sh BIOS GAME counts
 how long each list's work
 takes on the cart's CPU
@@ -203,6 +249,7 @@ sim/run.sh src --card ~/o2card
   --define PICO_RP2350=1 \
   --src '../lib/arcade/arc*.c'
   --src ../lib/scalen/scalen.c
+  --src ../lib/sp0256/sp0256.c
 
 - docs/getting-started.md:
   installing the tools, and

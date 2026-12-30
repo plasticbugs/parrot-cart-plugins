@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.odyssey2",
   "name": "Odyssey 2",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "by": "Parrot Cart",
   "description": "Emulator for Odyssey 2 and Videopac games",
   "repo": "plasticbugs/parrot-plugin-odyssey2",
@@ -14,7 +14,8 @@
     ".bin"
   ],
   "uses": [
-    "usb-host"
+    "usb-host",
+    "psram"
   ],
   "tags": [
     "consoles"
@@ -28,38 +29,38 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/blob/v0.1.5/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/blob/v0.1.6/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/tree/v0.1.5",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/blob/v0.1.5/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/tree/v0.1.6",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/blob/v0.1.6/README.md",
   "release": {
-    "tag": "v0.1.5",
-    "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/releases/tag/v0.1.5",
-    "published": "2026-12-29"
+    "tag": "v0.1.6",
+    "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/releases/tag/v0.1.6",
+    "published": "2026-12-30"
   },
   "download": {
     "name": "ODYSSEY2.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/releases/download/v0.1.5/ODYSSEY2.CVP",
-    "size": 155213,
-    "sha256": "59c34995cfbd6aa212e54662801649826bc456b4301f24a4590796134716b1a0"
+    "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/releases/download/v0.1.6/ODYSSEY2.CVP",
+    "size": 159417,
+    "sha256": "cecbe3a07d2437ee51bcc5cd22e6bb1eae8dfbdfdc8d6e1033b0b6d492baa7cf"
   },
   "image": {
-    "size": 150016,
-    "sha256": "8de285f599e0d287fc7559c789c088382c86a0b56d63a1f92af371dd35d2d5b3",
+    "size": 153088,
+    "sha256": "eb83da5da1cb887d1fae29645ec5cdedd75168fb8409c95d0b9dfe55c0a58462",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 4685,
-      "sha256": "8d8b7f3579c87d9a4af824b6109ec18f583b8b10844c4e9fb04c6f81def9bf4a",
-      "lines": 214
+      "size": 5817,
+      "sha256": "f4fda102c10fd8b358bfdcf827d6d47520847584f03cffa2b2772a408bfebc16",
+      "lines": 261
     },
     "web": {
       "file": "README.md",
-      "size": 4586,
-      "sha256": "7eaedf77fbb82631e457bd54c620cc72d27f34eeea47c452138bba413be01247",
-      "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/blob/v0.1.5/README.md"
+      "size": 5718,
+      "sha256": "1e871a292a1349635e234c886a2f05e48e4309a5dc7d7bacc63806f2a6455dd2",
+      "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/blob/v0.1.6/README.md"
     }
   },
   "screenshots": [
@@ -75,6 +76,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.6",
+      "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/releases/tag/v0.1.6",
+      "published": "2026-12-30",
+      "version": "0.1.6",
+      "notes": "Changes since 0.1.5:\n\n- The Voice works. Type & Tell!, K.C.'s Krazy Chase!, Smithereens!, Sid the Spellbinder! and the other games made for it talk. Put MAME's `o2_voice.zip` in the card's `/BIOS` folder. Without it, everything plays as before.\n- While a game talks, its other sounds are at half volume, so the words are clear.\n- The A key works. In Type & Tell! it typed a $.\n\nIt's made with O2EM (Daniel Boris, Andre de la Rocha and Arlindo M. de Oliveira) and O2EM 2 (LABBE Corentin) under the Clarified Artistic License, as pico-pacPlus ports them to the RP2350. The 8244's sound follows MAME's i8244, The Voice is MAME's (Fabio Priuli), and so is its SP0256 speech chip (Joseph Zbiciak and Tim Lindner), all BSD 3-Clause. It also uses the Parrot Cart plugin template and SDK (MIT), TinyUSB (MIT), OGX-Mini's Xbox pad drivers (MIT) and the Raspberry Pi Pico SDK (BSD 3-Clause). The plugin's code is MIT. `vendor/o2em/VENDORED.md` lists the changes to O2EM, and the README and THIRD-PARTY.md have the full credits. The plugin has no BIOS, games or speech ROMs in it.\n\nSource: https://github.com/plasticbugs/parrot-plugin-odyssey2/tree/v0.1.6"
+    },
     {
       "tag": "v0.1.5",
       "url": "https://github.com/plasticbugs/parrot-plugin-odyssey2/releases/tag/v0.1.5",
@@ -112,7 +120,7 @@
     }
   ],
   "added": "2026-11-29",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "submission": null,
   "credits": "O2EM, by Daniel Boris, Andre de la Rocha and Arlindo M. de Oliveira, and O2EM 2, by LABBE Corentin, Clarified Artistic License:; pico-pacPlus, the RP2350 port of O2EM 2 that this copy comes from (changes listed in vendor/o2em/VENDORED.md):; The 8244's sound follows MAME's i8244, by Wilbert Pol and\u2026"
 }
