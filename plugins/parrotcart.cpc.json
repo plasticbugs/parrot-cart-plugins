@@ -1,0 +1,93 @@
+{
+  "schema": 2,
+  "id": "parrotcart.cpc",
+  "name": "Amstrad CPC",
+  "version": "0.1.0",
+  "by": "Parrot Cart",
+  "description": "Emulator for the Amstrad CPC 464 and 6128 computers",
+  "repo": "plasticbugs/parrot-plugin-cpc",
+  "repo_id": 1517621091,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/Amstrad CPC",
+  "opens": [
+    ".dsk",
+    ".sna",
+    ".zip"
+  ],
+  "uses": [
+    "usb-host",
+    "psram"
+  ],
+  "tags": [
+    "computers"
+  ],
+  "works_with": [
+    "gamepad",
+    "keyboard"
+  ],
+  "icon": "7e425a427e00ffab",
+  "file_icon": "7e7e4266667e5a7e",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-cpc/blob/v0.1.0/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-cpc/tree/v0.1.0",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-cpc/blob/v0.1.0/README.md",
+  "release": {
+    "tag": "v0.1.0",
+    "url": "https://github.com/plasticbugs/parrot-plugin-cpc/releases/tag/v0.1.0",
+    "published": "2026-12-30"
+  },
+  "download": {
+    "name": "CPC.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-cpc/releases/download/v0.1.0/CPC.CVP",
+    "size": 170027,
+    "sha256": "13f213ed60b266320de66af3372c523ffb68b984d29d8fde98c52812938c32f2"
+  },
+  "image": {
+    "size": 165632,
+    "sha256": "80a3e4e63feee6c966b28c0c4e410d89b10eced6d0fa639245cb05a4283f1767",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 3883,
+      "sha256": "c04ca149e3c7deb00ccc2bd66a44745918f0340128c2ac0c048db391a3dec8d1",
+      "lines": 177
+    },
+    "web": {
+      "file": "README.md",
+      "size": 5004,
+      "sha256": "f0d0c03a1c5abec859110a89ee59ff63383dd91a71669f1567450c6cf8e0aac6",
+      "url": "https://github.com/plasticbugs/parrot-plugin-cpc/blob/v0.1.0/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 1499,
+      "sha256": "149470a8fc09997c4dae43d2c4f4e6a3b93e213fc452f8cb389279de7dd399b4"
+    },
+    {
+      "file": "screenshot-2.png",
+      "size": 571,
+      "sha256": "c4e92d3fe01808d283f6b0576a48cff62e85bb952436f783896168d4b0151d82"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.0",
+      "url": "https://github.com/plasticbugs/parrot-plugin-cpc/releases/tag/v0.1.0",
+      "published": "2026-12-30",
+      "version": "0.1.0",
+      "notes": "The first version. It plays Amstrad CPC 464 and 6128 games from disk images.\n\n- It needs the CPC's ROMs in `/BIOS`: `cpc6128.rom` and `amsdos.rom`, and `cpc464.rom` if you want the 464. They don't come with it.\n- Put your games in `/Amstrad CPC` on the card, as `.dsk`, `.sna` or `.zip` files, and press A on one to play it. Most disks start by themselves. For the others, pick the file from the list once, and the plugin remembers it.\n- Press # for the menu: the CPC's keys, changing disks, a close-up for small text, and the sound.\n- What a game writes to its disk goes in a file next to it. Your disk images are never changed.\n- Games run at full speed, and most show about 45 to 50 pictures a second.\n- USB game pads and keyboards work, through a powered hub.\n\nWhat doesn't work: tapes (`.cdt`), the CPC Plus and cartridges, and a few games with unusual copy protection.\n\nThe plugin has no games or ROMs in it. MIT, with parts under LGPL 2.1 and BSD 3-Clause. THIRD-PARTY.md has the list.\n\nSource: https://github.com/plasticbugs/parrot-plugin-cpc/tree/v0.1.0"
+    }
+  ],
+  "added": "2026-12-29",
+  "updated": "2026-12-29",
+  "submission": null,
+  "credits": "Based on the Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; The picture's encoder, from the Parrot Cart NES plugin, LGPL 2.1:; The AY-3-8912, from MAME, by Couriersud, BSD 3-Clause:; TinyUSB, by Ha Thach and contributors, MIT:; Raspberry Pi Pico SDK, BSD 3-Clause: Amstr\u2026"
+}
