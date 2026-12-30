@@ -1,0 +1,92 @@
+{
+  "schema": 2,
+  "id": "parrotcart.wonderswan",
+  "name": "WonderSwan",
+  "version": "0.1.1",
+  "by": "Parrot Cart",
+  "description": "Emulator for the WonderSwan and WonderSwan Color handhelds",
+  "repo": "plasticbugs/parrot-plugin-wonderswan",
+  "repo_id": 1517621031,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/WonderSwan",
+  "opens": [
+    ".wsc",
+    ".ws",
+    ".zip"
+  ],
+  "uses": [
+    "usb-host",
+    "psram"
+  ],
+  "tags": [
+    "consoles"
+  ],
+  "works_with": [
+    "gamepad"
+  ],
+  "icon": "60f030667e7e3c00",
+  "file_icon": "f88cc6a2ba9afe00",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-wonderswan/blob/v0.1.1/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-wonderswan/tree/v0.1.1",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-wonderswan/blob/v0.1.1/README.md",
+  "release": {
+    "tag": "v0.1.1",
+    "url": "https://github.com/plasticbugs/parrot-plugin-wonderswan/releases/tag/v0.1.1",
+    "published": "2026-12-30"
+  },
+  "download": {
+    "name": "WSWAN.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-wonderswan/releases/download/v0.1.1/WSWAN.CVP",
+    "size": 192416,
+    "sha256": "a660c1c5d2597b960df602e09c5901e61e5ddf3f22f9538285e9ed134862227d"
+  },
+  "image": {
+    "size": 188928,
+    "sha256": "c18ef1de264059ff09ac57ef0504dc1823a8c2f8ce86d8a7ac879397edc34ba4",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 2976,
+      "sha256": "4396618b6355d1adfc47aa4181003cacb615719b6a8a314e3e93436d2e975c64",
+      "lines": 151
+    },
+    "web": {
+      "file": "README.md",
+      "size": 3831,
+      "sha256": "305489edef468b5872eeb4601320d0546804c5589169420028c1b658492b9c2d",
+      "url": "https://github.com/plasticbugs/parrot-plugin-wonderswan/blob/v0.1.1/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 1543,
+      "sha256": "983ef55065c5a5174997416280c7ad0d2775d7928382850aec69b0a7a011c3a0"
+    },
+    {
+      "file": "screenshot-2.png",
+      "size": 565,
+      "sha256": "14f046bca5c486dbdecc2c6ba9bf5a9725c7795490bba7788f4fffe03982b735"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-wonderswan/releases/tag/v0.1.1",
+      "published": "2026-12-30",
+      "version": "0.1.1",
+      "notes": "The first version. It plays WonderSwan and WonderSwan Color games.\n\n- Put your games in `/WonderSwan` on the card, as `.ws`, `.wsc` or `.zip` files, and press A on one to play it. No boot ROM is needed.\n- Games made for holding the WonderSwan on its side come up turned, and the controls turn with them. The options have two views for these: the whole picture, or a bigger one that moves.\n- Press # for the options: sound, view, reset, and saving and loading a state. The cart remembers the sound and view for each game.\n- Games save to a file next to them on the card.\n- Games run at their right speed. The picture changes 10 to 40 times a second, so quick scrolling is less smooth than on a WonderSwan.\n- USB game pads work, through a powered hub.\n\nWhat doesn't work: the link cable. Black and white games (`.ws`) have only been tried with a test program so far.\n\nThe plugin has no games in it. MIT, with parts under LGPL 2.1 and BSD 3-Clause. THIRD-PARTY.md has the list.\n\nSource: https://github.com/plasticbugs/parrot-plugin-wonderswan/tree/v0.1.1"
+    }
+  ],
+  "added": "2026-12-29",
+  "updated": "2026-12-29",
+  "submission": null,
+  "credits": "Picture encoder from the NES plugin, by the Parrot Cart contributors, LGPL 2.1; Sound chip details from MAME's WonderSwan sound, by Wilbert Pol, BSD 3-Clause:; Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by Ha Thach and contributors, MIT:; Raspberry Pi Pico\u2026"
+}
