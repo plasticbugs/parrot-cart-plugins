@@ -1,0 +1,103 @@
+{
+  "schema": 2,
+  "id": "parrotcart.zxspectrum",
+  "name": "ZX Spectrum",
+  "version": "0.1.0",
+  "by": "Parrot Cart",
+  "description": "Emulator for the ZX Spectrum 48K, 128K, +2 and +3 computers",
+  "repo": "plasticbugs/parrot-plugin-zxspectrum",
+  "repo_id": 1517771747,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/ZX Spectrum",
+  "opens": [
+    ".tap",
+    ".tzx",
+    ".z80",
+    ".sna",
+    ".dsk",
+    ".ipf",
+    ".szx",
+    ".zip"
+  ],
+  "uses": [
+    "usb-host",
+    "psram"
+  ],
+  "tags": [
+    "computers"
+  ],
+  "works_with": [
+    "gamepad",
+    "keyboard"
+  ],
+  "icon": "15152a2a5454a8a8",
+  "file_icon": "00ff81a581bdff00",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-zxspectrum/blob/v0.1.0/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-zxspectrum/tree/v0.1.0",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-zxspectrum/blob/v0.1.0/README.md",
+  "release": {
+    "tag": "v0.1.0",
+    "url": "https://github.com/plasticbugs/parrot-plugin-zxspectrum/releases/tag/v0.1.0",
+    "published": "2026-12-30"
+  },
+  "download": {
+    "name": "ZX.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-zxspectrum/releases/download/v0.1.0/ZX.CVP",
+    "size": 181228,
+    "sha256": "b344801e499da1dd1cc3b9ab885086039a4bf4c4abcde249aa76c5236b94f4c6"
+  },
+  "image": {
+    "size": 176384,
+    "sha256": "14790a916653f33b73e5537f2c80f69d4dd252c5914ce348a27863bd9cfcb69c",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 4332,
+      "sha256": "1ac822018fcd10ab0dff5b69c0c30c0aa65a8fec71074ff3e2d611d57ea0b604",
+      "lines": 197
+    },
+    "web": {
+      "file": "README.md",
+      "size": 5799,
+      "sha256": "18abb2dcc7bb6d6cf854bbdbebe35a6c9dbe45644328220086024d38d1d2b3e9",
+      "url": "https://github.com/plasticbugs/parrot-plugin-zxspectrum/blob/v0.1.0/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 961,
+      "sha256": "7d2dd8ca3bd0eae2b631dff600dda32c36b9820547a7823cc2d52e4fbc0002da"
+    },
+    {
+      "file": "screenshot-2.png",
+      "size": 1803,
+      "sha256": "25152ef2f785bb2d1d6e2ce589f6cd88692a396d98ff591f5faf60a46cce2e7d"
+    },
+    {
+      "file": "screenshot-3.png",
+      "size": 2287,
+      "sha256": "a0323b8a18315477f3716821a2015bfecfcb017f4d7899de4b1ef0a66659ef3a"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.1.0",
+      "url": "https://github.com/plasticbugs/parrot-plugin-zxspectrum/releases/tag/v0.1.0",
+      "published": "2026-12-30",
+      "version": "0.1.0",
+      "notes": "The first version. It plays ZX Spectrum games from disks, tapes and snapshots.\n\nThis is a test version. So far it has only run in a simulator on a computer, so please tell us how it does on your console.\n\n- It needs the Spectrum's ROMs in `/BIOS`: `plus3.rom` for disks, `48.rom` for most tapes and snapshots, and `128.rom` for 128K ones. They don't come with it.\n- Put your games in `/ZX Spectrum` on the card, as `.tap`, `.tzx`, `.z80`, `.sna`, `.szx`, `.dsk`, `.ipf` or `.zip` files, and press A on one to play it.\n- The picture has every dot in its place, with games' own tricks for more colors.\n- The beeper and the sound chip play as samples.\n- Press # for the menu: the Spectrum's keys, the joystick, saved states, disks and tapes.\n- What a game writes to its disk goes in a file next to it. Your files are never changed.\n- USB game pads and keyboards work, through a powered hub.\n\nThe plugin has no games or ROMs in it. MIT, with a part under BSD 3-Clause. THIRD-PARTY.md has the list.\n\nSource: https://github.com/plasticbugs/parrot-plugin-zxspectrum/tree/v0.1.0"
+    }
+  ],
+  "added": "2026-12-30",
+  "updated": "2026-12-30",
+  "submission": null,
+  "credits": "Based on the Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; The disk controller and more, from the Parrot Cart Amstrad CPC plugin, MIT:; The AY-3-8912, from MAME, by Couriersud, BSD 3-Clause:; TinyUSB, by Ha Thach and contributors, MIT:; Raspberry Pi Pico SDK, BSD 3-Cla\u2026"
+}
