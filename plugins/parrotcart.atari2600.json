@@ -4,7 +4,7 @@
   "name": "Atari 2600",
   "version": "0.1.1",
   "by": "Parrot Cart",
-  "description": "",
+  "description": "Emulator for the Atari 2600 home console",
   "repo": "plasticbugs/parrot-plugin-atari2600",
   "repo_id": 1514767223,
   "owner": "plasticbugs",
@@ -89,5 +89,13 @@
   "added": "2026-12-28",
   "updated": "2026-12-29",
   "submission": null,
-  "credits": "The TIA's drawing follows 6502.ts by Christian Speckner and contributors, MIT:; The carts follow MAME's, by Fabio Priuli and Cowering, and the colors MAME's TIA, by Wilbert Pol and Stefan Jokisch, BSD 3-Clause:; TITLES.DAT comes from MAME's software list for the 2600, CC0 1.0:; Parrot Cart plugin t\u2026"
+  "credits": "The TIA's drawing follows 6502.ts by Christian Speckner and contributors, MIT:; The carts follow MAME's, by Fabio Priuli and Cowering, and the colors MAME's TIA, by Wilbert Pol and Stefan Jokisch, BSD 3-Clause:; TITLES.DAT comes from MAME's software list for the 2600, CC0 1.0:; Parrot Cart plugin t\u2026",
+  "tags": [
+    "consoles"
+  ],
+  "works_with": [
+    "gamepad",
+    "mouse",
+    "keyboard"
+  ]
 }

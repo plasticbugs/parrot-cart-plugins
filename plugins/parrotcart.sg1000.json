@@ -4,7 +4,7 @@
   "name": "SG-1000",
   "version": "0.1.0",
   "by": "Parrot Cart",
-  "description": "",
+  "description": "Emulator for the Sega SG-1000 home console",
   "repo": "plasticbugs/parrot-plugin-sg1000",
   "repo_id": 1515925820,
   "owner": "plasticbugs",
@@ -81,5 +81,12 @@
   "added": "2026-12-28",
   "updated": "2026-12-28",
   "submission": null,
-  "credits": "The Z80 is MAME 0.288's, by Juergen Buchmueller and Andrei I. Holub, BSD 3-Clause:; The SG-1000 and SC-3000 work as MAME 0.288's do (the MAME team, BSD 3-Clause):; The video chip and the sound on the console come from the Parrot Cart MSX plugin, MIT:; TinyUSB by Ha Thach, MIT:; OGX-Mini's Xbox pad\u2026"
+  "credits": "The Z80 is MAME 0.288's, by Juergen Buchmueller and Andrei I. Holub, BSD 3-Clause:; The SG-1000 and SC-3000 work as MAME 0.288's do (the MAME team, BSD 3-Clause):; The video chip and the sound on the console come from the Parrot Cart MSX plugin, MIT:; TinyUSB by Ha Thach, MIT:; OGX-Mini's Xbox pad\u2026",
+  "tags": [
+    "consoles"
+  ],
+  "works_with": [
+    "gamepad",
+    "keyboard"
+  ]
 }
