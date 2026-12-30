@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.atari8",
   "name": "Atari 8-bit",
-  "version": "0.2.7",
+  "version": "0.2.8",
   "by": "Parrot Cart",
   "description": "Emulator for Atari 8-bit computers and the Atari 5200",
   "repo": "plasticbugs/parrot-plugin-atari8",
@@ -37,38 +37,38 @@
   "license": {
     "spdx": "GPL-3.0",
     "name": "GNU General Public License v3.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-atari8/blob/v0.2.7/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-atari8/blob/v0.2.8/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-atari8/tree/v0.2.7",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-atari8/blob/v0.2.7/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-atari8/tree/v0.2.8",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-atari8/blob/v0.2.8/README.md",
   "release": {
-    "tag": "v0.2.7",
-    "url": "https://github.com/plasticbugs/parrot-plugin-atari8/releases/tag/v0.2.7",
-    "published": "2026-12-28"
+    "tag": "v0.2.8",
+    "url": "https://github.com/plasticbugs/parrot-plugin-atari8/releases/tag/v0.2.8",
+    "published": "2026-12-30"
   },
   "download": {
     "name": "ATARI8.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-atari8/releases/download/v0.2.7/ATARI8.CVP",
-    "size": 326196,
-    "sha256": "fd74f3242c460c62a4a04fc706ed9335451428554ffc6df9263f04af04efab12"
+    "url": "https://github.com/plasticbugs/parrot-plugin-atari8/releases/download/v0.2.8/ATARI8.CVP",
+    "size": 330744,
+    "sha256": "1c2c54a12575f3d3c078579bd75b5a23a05558ee641bf317372b363703eb3dab"
   },
   "image": {
-    "size": 312576,
-    "sha256": "6ad3fa41d95cd160bf3d2cb6476b9963e74d6092099c824961b1a1c7dc75447b",
+    "size": 314368,
+    "sha256": "f5cdc3daea96cdc15c8df3c2367234f5f327e259f8bf6b86f04791fddd1fc818",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 13108,
-      "sha256": "17ae0fcf1ec554f0366682f6bb07e07632bc05ffb96047553e54d1a87903b2fd",
-      "lines": 567
+      "size": 15864,
+      "sha256": "0e9880f286b51edd6819e65752f983eff9372750faebae9f5ef02a9efd210690",
+      "lines": 682
     },
     "web": {
       "file": "README.md",
-      "size": 12732,
-      "sha256": "a2fbf171f7fd703c02cd8f5789400a47924a6722e734f9871f82a8373225d0fc",
-      "url": "https://github.com/plasticbugs/parrot-plugin-atari8/blob/v0.2.7/README.md"
+      "size": 15463,
+      "sha256": "3c9d218c06bcfbe608e33d7d9ae6c4db5e250142c3bed63e73ab1cbf78573b16",
+      "url": "https://github.com/plasticbugs/parrot-plugin-atari8/blob/v0.2.8/README.md"
     }
   },
   "screenshots": [
@@ -79,6 +79,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.2.8",
+      "url": "https://github.com/plasticbugs/parrot-plugin-atari8/releases/tag/v0.2.8",
+      "published": "2026-12-30",
+      "version": "0.2.8",
+      "notes": "Changes since 0.2.7:\n\n- The sound is now all of POKEY, played as samples: four channels, every kind of noise and buzz, bass notes, filters, speech and sampled drums. M.U.L.E.'s music sounds as it should.\n- To go back to the tones of earlier versions, hold both fire buttons and press 7. On a USB keyboard that's F12, and on a USB pad you hold the left stick in for half a second. Busy games show more pictures a second with tones.\n- The tones have the right pitch now for POKEY's buzzy notes.\n- Games with 320-pixel graphics, such as Choplifter and Ultima IV, now fill the whole width, with every 5 columns made into 4 so that thin lines stay. Text and 160-pixel games look as before.\n- Hold both fire buttons and press 4 to choose the picture yourself: AUTO, USUAL, FIT or CLOSE-UP. The close-up shows 256 of the 320 columns with every pixel as it is, and 0 and # move it left and right. On a USB keyboard it's F1, and on a USB pad press the left stick in.\n- Both choices are kept on the card for each game.\n\nSource: https://github.com/plasticbugs/parrot-plugin-atari8/tree/v0.2.8"
+    },
     {
       "tag": "v0.2.7",
       "url": "https://github.com/plasticbugs/parrot-plugin-atari8/releases/tag/v0.2.7",
@@ -102,7 +109,7 @@
     }
   ],
   "added": "2026-12-13",
-  "updated": "2026-12-27",
+  "updated": "2026-12-29",
   "submission": null,
-  "credits": "atari800, by the atari800 development team, GPL-2.0-or-later:; Pico2Atari8, the RP2350 version of atari800 this plugin started from, by alijani1, GPL-3.0:; AltirraOS and Altirra BASIC, by Avery Lee, free to copy with their notice:; The picture encoder (lib/nescv), from the NES plugin by the Parrot\u2026"
+  "credits": "atari800, by the atari800 development team, GPL-2.0-or-later:; Pico2Atari8, the RP2350 version of atari800 this plugin started from, by alijani1, GPL-3.0:; AltirraOS and Altirra BASIC, by Avery Lee, free to copy with their notice:; POKEY as samples was checked against MAME's POKEY (lib/pokey), by B\u2026"
 }
