@@ -90,9 +90,9 @@ CONTROLS IN A GAME
 - Keypad 8: turn the 2600 off
   and on. A 32 in 1 cart goes
   to its next game.
-- Keypad 9: hold flickering
-  sprites still, or show them
-  as they are.
+- Keypad 9: show flickering
+  sprites as they are, or hold
+  them still.
 - Controller 2, or a second
   USB pad: player 2.
 - Paddles: a USB mouse is the
@@ -155,9 +155,11 @@ WHAT IT NEEDS
 HOW IT DIFFERS FROM A REAL
 2600
 
-- The picture comes up to 30
-  times a second. The game
-  itself runs at full speed.
+- The picture comes up to 60
+  times a second, or 30 in
+  games that leave no time for
+  more. The game itself runs
+  at full speed.
 - The 2600's 128 colors become
   the ColecoVision's 15, two
   in each row of 8 pixels.
@@ -168,10 +170,11 @@ HOW IT DIFFERS FROM A REAL
   come out black.
 - Many games draw their
   sprites in turns, so they
-  flicker. At 30 pictures a
-  second some would never
-  show, so the plugin holds
-  them still.
+  flicker, as on a real 2600.
+  In games that run at 30
+  pictures a second the plugin
+  holds them still, since the
+  flicker would be slow there.
 - PAL games run at their own
   50 frames a second, in PAL
   colors. Games with more than

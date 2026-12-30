@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.atari2600",
   "name": "Atari 2600",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "by": "Parrot Cart",
   "description": "",
   "repo": "plasticbugs/parrot-plugin-atari2600",
@@ -24,38 +24,38 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/blob/v0.1.0/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/blob/v0.1.1/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-atari2600/tree/v0.1.0",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-atari2600/blob/v0.1.0/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-atari2600/tree/v0.1.1",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-atari2600/blob/v0.1.1/README.md",
   "release": {
-    "tag": "v0.1.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/releases/tag/v0.1.0",
-    "published": "2026-12-28"
+    "tag": "v0.1.1",
+    "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/releases/tag/v0.1.1",
+    "published": "2026-12-30"
   },
   "download": {
     "name": "A2600.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/releases/download/v0.1.0/A2600.CVP",
-    "size": 189928,
-    "sha256": "5d78343802c96ca44919acc63bd23355e7378b633692440ddca4888813b54d8d"
+    "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/releases/download/v0.1.1/A2600.CVP",
+    "size": 190796,
+    "sha256": "bb5d522039223314fdb755f9024fc173a1c1300bfcc04eca4beb8a5898b8fcf3"
   },
   "image": {
-    "size": 182784,
-    "sha256": "57acdd898b98b9fc77fe67f64d069dcf2e32f72d534d56ce8427539ba46129fe",
+    "size": 183552,
+    "sha256": "e0684fa5fe53e1d4ee103b79ef5a021525b3dc21b31c96a4f451ff8a14f8e674",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 6632,
-      "sha256": "e513251184d8f523746dccbb5ec827653a24a7e0492ea95e49bbc78465b97537",
-      "lines": 281
+      "size": 6732,
+      "sha256": "775b816252eeb99596399cfd1d9ad8984f8cbe8256d1429a4f2cd3e42a064f61",
+      "lines": 284
     },
     "web": {
       "file": "README.md",
-      "size": 6397,
-      "sha256": "0ccc9ddb2df90df4137cbf30862ab3051017c7859fd9257d3351a46add45ef6c",
-      "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/blob/v0.1.0/README.md"
+      "size": 6491,
+      "sha256": "d5ba52a61082153364f63fd48ca9ba8231e243976cb7cbc91d0fa2a73af8ccfb",
+      "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/blob/v0.1.1/README.md"
     }
   },
   "screenshots": [
@@ -72,6 +72,13 @@
   ],
   "history": [
     {
+      "tag": "v0.1.1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/releases/tag/v0.1.1",
+      "published": "2026-12-30",
+      "version": "0.1.1",
+      "notes": "The picture now comes up to 60 times a second instead of 30, so games move more smoothly.\n\n- The plugin picks the rate itself. A game that needs nearly all of the cart's time gets 30, as before.\n- Sprites that flicker now do it as fast as on a real 2600, and that's how games start. Keypad 9 holds them still instead.\n- Games at 30 start with them held still, since the flicker would be slow there.\n- The bottom line of the menu shows the rate a game ran at.\n\n`TITLES.DAT`, below, hasn't changed. If you have it from 0.1.0, keep it.\n\nThe plugin has no games in it. BSD 3-Clause, with parts under the MIT license. `TITLES.DAT` is CC0. THIRD-PARTY.md has the list."
+    },
+    {
       "tag": "v0.1.0",
       "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/releases/tag/v0.1.0",
       "published": "2026-12-28",
@@ -80,7 +87,7 @@
     }
   ],
   "added": "2026-12-28",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "submission": null,
   "credits": "The TIA's drawing follows 6502.ts by Christian Speckner and contributors, MIT:; The carts follow MAME's, by Fabio Priuli and Cowering, and the colors MAME's TIA, by Wilbert Pol and Stefan Jokisch, BSD 3-Clause:; TITLES.DAT comes from MAME's software list for the 2600, CC0 1.0:; Parrot Cart plugin t\u2026"
 }
