@@ -139,7 +139,7 @@ class UpdatePage(unittest.TestCase):
     def test_firmware_json(self):
         fw = json.loads(read(os.path.join(self.out, "firmware.json")))
         self.assertEqual(fw, build_site.load_firmware())
-        self.assertEqual((fw["version"], fw["size"]), ("1.28", 978944))
+        self.assertEqual((fw["version"], fw["size"]), ("1.30", 991232))
         self.assertEqual(fw["support"], "https://parrotcart.com/support/#firmware")
         # the file the Update page puts on a card is that firmware
         with open(os.path.join(self.out, "firmware", "PARROTCART.UF2"), "rb") as f:
