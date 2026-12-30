@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.cpc",
   "name": "Amstrad CPC",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "by": "Parrot Cart",
   "description": "Emulator for the Amstrad CPC 464 and 6128 computers",
   "repo": "plasticbugs/parrot-plugin-cpc",
@@ -31,24 +31,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-cpc/blob/v0.1.0/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-cpc/blob/v0.1.1/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-cpc/tree/v0.1.0",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-cpc/blob/v0.1.0/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-cpc/tree/v0.1.1",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-cpc/blob/v0.1.1/README.md",
   "release": {
-    "tag": "v0.1.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-cpc/releases/tag/v0.1.0",
+    "tag": "v0.1.1",
+    "url": "https://github.com/plasticbugs/parrot-plugin-cpc/releases/tag/v0.1.1",
     "published": "2026-12-30"
   },
   "download": {
     "name": "CPC.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-cpc/releases/download/v0.1.0/CPC.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-cpc/releases/download/v0.1.1/CPC.CVP",
     "size": 170027,
-    "sha256": "13f213ed60b266320de66af3372c523ffb68b984d29d8fde98c52812938c32f2"
+    "sha256": "72c4d863724fca05fb37a2be847590ce79e351f39684625c5ba465265bd6f8cd"
   },
   "image": {
     "size": 165632,
-    "sha256": "80a3e4e63feee6c966b28c0c4e410d89b10eced6d0fa639245cb05a4283f1767",
+    "sha256": "60ffcb418982eefdfb4465c0b9af4e785462f8595ed24d3387883b5bff585e8c",
     "kind": "sram"
   },
   "readme": {
@@ -62,14 +62,14 @@
       "file": "README.md",
       "size": 5004,
       "sha256": "f0d0c03a1c5abec859110a89ee59ff63383dd91a71669f1567450c6cf8e0aac6",
-      "url": "https://github.com/plasticbugs/parrot-plugin-cpc/blob/v0.1.0/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-cpc/blob/v0.1.1/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1499,
-      "sha256": "149470a8fc09997c4dae43d2c4f4e6a3b93e213fc452f8cb389279de7dd399b4"
+      "size": 1494,
+      "sha256": "10f755429078fe8e429abdab8089712f8c764e162e3401cbee9d2f3d48b00dce"
     },
     {
       "file": "screenshot-2.png",
@@ -79,6 +79,13 @@
   ],
   "history": [
     {
+      "tag": "v0.1.1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-cpc/releases/tag/v0.1.1",
+      "published": "2026-12-30",
+      "version": "0.1.1",
+      "notes": "Please update from 0.1.0. It could damage a file on your card.\n\n- In 0.1.0, if a game saved to its disk, you chose START AGAIN in the menu, and the game saved again, that save could go into the last ROM file the plugin had read, usually `amsdos.rom` in `/BIOS`. It goes in the game's save file now.\n- If you've used START AGAIN with a game that saves, copy your ROM files to `/BIOS` again.\n\nNothing else has changed.\n\nSource: https://github.com/plasticbugs/parrot-plugin-cpc/tree/v0.1.1"
+    },
+    {
       "tag": "v0.1.0",
       "url": "https://github.com/plasticbugs/parrot-plugin-cpc/releases/tag/v0.1.0",
       "published": "2026-12-30",
@@ -87,7 +94,7 @@
     }
   ],
   "added": "2026-12-29",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "submission": null,
   "credits": "Based on the Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; The picture's encoder, from the Parrot Cart NES plugin, LGPL 2.1:; The AY-3-8912, from MAME, by Couriersud, BSD 3-Clause:; TinyUSB, by Ha Thach and contributors, MIT:; Raspberry Pi Pico SDK, BSD 3-Clause: Amstr\u2026"
 }
