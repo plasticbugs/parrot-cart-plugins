@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.atari2600",
   "name": "Atari 2600",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "by": "Parrot Cart",
   "description": "Emulator for the Atari 2600 home console",
   "repo": "plasticbugs/parrot-plugin-atari2600",
@@ -32,38 +32,38 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/blob/v0.1.3/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/blob/v0.1.4/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-atari2600/tree/v0.1.3",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-atari2600/blob/v0.1.3/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-atari2600/tree/v0.1.4",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-atari2600/blob/v0.1.4/README.md",
   "release": {
-    "tag": "v0.1.3",
-    "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/releases/tag/v0.1.3",
+    "tag": "v0.1.4",
+    "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/releases/tag/v0.1.4",
     "published": "2026-12-31"
   },
   "download": {
     "name": "A2600.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/releases/download/v0.1.3/A2600.CVP",
-    "size": 191600,
-    "sha256": "47c1a5757a721039116ca8515cc952ff5d7c44e4df7f61f1fc521b8a88d6a2a8"
+    "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/releases/download/v0.1.4/A2600.CVP",
+    "size": 194014,
+    "sha256": "567eb74c37ef3409d8a5113e2740578a2411e2aae5bb3dbcbf9695f3fdf6d8c4"
   },
   "image": {
-    "size": 184064,
-    "sha256": "5a7c1c68207fbc8b2b7dfe1d11517d1215ab3a47acb036eeb34d5b6b58cd1b8c",
+    "size": 185344,
+    "sha256": "d00a7b708a74575bcf37a37dac8037d675a265e7901e89128526a09304d377b7",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 7024,
-      "sha256": "513e7ec69a04a7fcfbeddc150ef8a76cfe28833790d1d1674194a6ee5405676d",
-      "lines": 295
+      "size": 8158,
+      "sha256": "37f017731d481c9687fc021f1d3ef0bf3410c1311c13468c59e9af3f2847a4dd",
+      "lines": 337
     },
     "web": {
       "file": "README.md",
-      "size": 6763,
-      "sha256": "a02c253c0b744aefa3a451e1c9949fd3dde062477bd4d1447e547ed4eaaed332",
-      "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/blob/v0.1.3/README.md"
+      "size": 7819,
+      "sha256": "5412158e4306083a35bc132b1d87c87822508ba914562bc7e699a2bc01ec99fc",
+      "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/blob/v0.1.4/README.md"
     }
   },
   "screenshots": [
@@ -79,6 +79,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.4",
+      "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/releases/tag/v0.1.4",
+      "published": "2026-12-31",
+      "version": "0.1.4",
+      "notes": "Keypad 7 now goes through every kind of controller. It used to stop at the keypads, because a keypad game needs its 7. There, hold 7 for a second to go on. The message on the screen says so too.\n\nChoosing the keypads could also jump straight back to a joystick if you had pushed the stick up earlier. That's fixed.\n\nAtari's driving controller now works as a paddle, and steers Indy 500 with nothing to set. Give the knob a quick turn, all the way around, and the cart knows it. We haven't tried this with a real one yet, so tell us how it feels: how far a turn goes, and whether right goes right.\n\nAtari's paddles can't work in the console's ports. The README says why, and what to use.\n\nEverything else works as it did in 0.1.3.\n\n`TITLES.DAT`, below, hasn't changed. If you have it from an earlier version, keep it.\n\nThe plugin has no games in it. BSD 3-Clause, with parts under the MIT license. `TITLES.DAT` is CC0. THIRD-PARTY.md has the list."
+    },
     {
       "tag": "v0.1.3",
       "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/releases/tag/v0.1.3",

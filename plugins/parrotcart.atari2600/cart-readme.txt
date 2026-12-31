@@ -86,7 +86,9 @@ CONTROLS IN A GAME
   It goes through auto,
   joystick, paddles, keypads
   and driving. Auto picks by
-  what the game reads.
+  what the game reads. On
+  keypads, hold 7 for a second
+  to go on.
 - Keypad 8: turn the 2600 off
   and on. A 32 in 1 cart goes
   to its next game.
@@ -105,6 +107,16 @@ CONTROLS IN A GAME
   too. Player 2 has the second
   paddle. The third and fourth
   stay still.
+- Real Atari paddles don't
+  work in the console's
+  controller ports. The ports
+  only see switches that are
+  on or off, and a paddle's
+  knob isn't one. Use a mouse,
+  the roller, Atari's driving
+  controller, a pad's left
+  stick or the ColecoVision's
+  stick.
 - The Super Action
   Controller's roller turns
   the paddle too, and steers
@@ -116,12 +128,41 @@ CONTROLS IN A GAME
   roller's speed. The steering
   wheel should work too, but
   we haven't tried it.
+- Atari's driving controller
+  works as a paddle, and
+  steers Indy 500. Plug it in
+  and give the knob a quick
+  turn, all the way around, so
+  the cart knows what it is.
+  One more turn takes the
+  paddle about three quarters
+  of its way. Another one in
+  port 2 is the second paddle.
+  This is new and we haven't
+  tried it with a real one
+  yet, so tell us how it
+  feels.
+- While the driving controller
+  is in port 1, a ColecoVision
+  controller in port 2 has the
+  keys: 1 is Reset. With both
+  on a Y adapter, the keypad
+  may not work. To change the
+  knob's speed, press M on a
+  USB keyboard or press a
+  pad's stick in.
 - Games for the 2600's keypads
   use the console's keypad.
   Then the left fire button is
   Reset, the right one is
   Select, and up on the stick
-  goes back to a joystick.
+  goes back to a joystick. Key
+  7 is the game's too, until
+  you've used it to change
+  what's plugged in. After
+  that, a short press is the
+  game's and holding it for a
+  second goes on.
 - A USB pad: the d-pad or left
   stick is the stick, any face
   button is fire, + is Reset
@@ -277,7 +318,8 @@ ninja -C build
   installing the tools, and
   using the card
 - docs/testing.md: test/run.sh
-  a2600 a2600-game a2600-list
+  a2600 a2600-game a2600-types
+  a2600-drive a2600-list
   a2600-open a2600-core tries
   it on a model of the
   console, with a small
