@@ -105,6 +105,15 @@ CONTROLS IN A GAME
   too. Player 2 has the second
   paddle. The third and fourth
   stay still.
+- The Super Action
+  Controller's roller turns
+  the paddle too, and steers
+  games made for the driving
+  controller, such as Indy
+  500. So does the steering
+  wheel. This is new and
+  hasn't been tried with a
+  real one yet.
 - Games for the 2600's keypads
   use the console's keypad.
   Then the left fire button is
