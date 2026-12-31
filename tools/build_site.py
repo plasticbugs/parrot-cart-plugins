@@ -503,9 +503,21 @@ def link_or_text(url, text, live):
     return f'<a class="link" href="{e_(url)}">{text}</a>' if live else text
 
 
-def shots_section(e):
+def menu_pictures(e, root=ROOT):
+    """which of its screenshots are only the cart's menu, as tools/seed_examples.py draws them: the
+    details page, and its folder or Apps with it in. Compared as pictures, so a screenshot the author
+    took is never one. The page leaves them out"""
+    pages = [tvscreen.details_page(e), tvscreen.apps_page([e])]
+    if e["opens"] and e["home"]:
+        pages.append(tvscreen.folder_page(e["home"], ["Sample 1", "Sample 2", "Sample 3"], e["file_icon"]))
+    drawn = [png.write(*p.pixels()) for p in pages]
+    return [s["file"] for s in e["screenshots"] if registry.read_file(root, e, s["file"]) in drawn]
+
+
+def shots_section(e, leave_out=()):
     """its screenshots, each in the TV's frame at a whole number of screen pixels a pixel"""
-    n = len(e["screenshots"])
+    shots = [s for s in e["screenshots"] if s["file"] not in leave_out]
+    n = len(shots)
     if not n:
         return ""
     figs = "".join(
@@ -513,32 +525,12 @@ def shots_section(e):
         f'height="{png.HEIGHT}" alt="{T.attr("plugin.shots.alt", name=e_(e["name"]), number=i, count=n)}" '
         f'loading="lazy" decoding="async"></div><figcaption><span>{T.html("plugin.shots.caption", number=i)}</span>'
         f'<code class="code">{png.WIDTH} × {png.HEIGHT}</code></figcaption></figure>'
-        for i, s in enumerate(e["screenshots"], 1))
-    lead = T.html("plugin.shots.lead_menu") if e.get("example") else T.html("plugin.shots.lead")
+        for i, s in enumerate(shots, 1))
+    lead = T.html("plugin.shots.lead")
     return f"""<section class="section" id="screenshots" aria-labelledby="shots-title"><div class="container">
 <div class="headblock"><h2 id="shots-title">{T.html("plugin.shots.title")}</h2><p class="lead">{lead}</p></div>
 <div class="shots" data-n="{n}">{figs}</div>
 </div></section>"""
-
-
-def cart_readme_section(e, text, pre):
-    """the .CVP's README text as it is, in the menu's font, and the same text to read or copy"""
-    if text is None:
-        return f"""<section class="section" id="on-the-cart" aria-labelledby="cart-title"><div class="container">
-<div class="headblock"><h2 id="cart-title">{T.html("plugin.no_cart_readme.title")}</h2><p class="lead">{T.html("plugin.no_cart_readme.lead")}</p></div>
-<p class="warn">{T.html("plugin.no_cart_readme.author_note", readme_page=f"{pre}developers/packaging/#readme")}</p>
-</div></section>""", None
-    strip = tvscreen.readme_strip(text)
-    meta = e["readme"]["cart"]
-    return f"""<section class="section" id="on-the-cart" aria-labelledby="cart-title"><div class="container">
-<div class="headblock"><h2 id="cart-title">{T.html("plugin.cart_readme.title")}</h2><p class="lead">{T.html("plugin.cart_readme.lead", lines=meta["lines"])}</p></div>
-<div class="cartreadme">
-<figure class="card"><div class="scroll" tabindex="0" role="region" aria-label="{T.attr("plugin.cart_readme.scroll_label")}">{strip.svg()}</div>
-<figcaption><span>{T.html("plugin.cart_readme.caption")}</span><code class="code">{T.html("plugin.cart_readme.size", size=f"{meta['size']:,}")}</code></figcaption></figure>
-<div class="cartreadme__text"><h3>{T.html("plugin.cart_readme.text_title")}</h3>
-<pre class="plain">{e_(text)}</pre>
-<p><a class="link" href="{registry.CART_README}">{registry.CART_README}</a></p></div>
-</div></div></section>""", strip
 
 
 def web_readme_section(e, text, live):
@@ -603,13 +595,12 @@ def source_section(e, live):
 def plugin_page(e, entries, config, root=ROOT):
     live = not e.get("example")
     pre = "../../"
-    details = tvscreen.details_page(e)
 
     def text_of(name):
         raw = registry.read_file(root, e, name)
         return None if raw is None else raw.decode("utf-8", "replace")
-    cart_html, strip = cart_readme_section(e, text_of(registry.CART_README), pre)
-    extra = shots_section(e) + cart_html + web_readme_section(e, text_of(registry.WEB_README), live)
+    of_menu = menu_pictures(e, root)
+    extra = shots_section(e, of_menu) + web_readme_section(e, text_of(registry.WEB_README), live)
     lic = e["license"]
     if live:
         action = (f'<div class="actions"><a class="btn" href="{e_(e["download"]["name"])}" download>'
@@ -622,20 +613,29 @@ def plugin_page(e, entries, config, root=ROOT):
         action = (f'<div class="actions"><a class="btn" href="{e_(e["source_url"])}">'
                   f'{T.html("plugin.hero.source_button")}</a></div>'
                   f'<p class="note">{T.html("plugin.hero.coming_note", name=e_(e["name"]))}</p>')
+    # beside its name: its first screenshot of the plugin itself, or its icon if it only has the menu's
+    first = next((s["file"] for s in e["screenshots"] if s["file"] not in of_menu), None)
+    if first:
+        tv = (f'<img src="{first}" width="{png.WIDTH}" height="{png.HEIGHT}" '
+              f'alt="{T.attr("plugin.hero.shot_alt", name=e_(e["name"]))}" decoding="async">')
+        caption = T.html("plugin.hero.shot_caption")
+    else:
+        tv, caption = tvscreen.icon_svg(e["icon"], "m"), T.html("plugin.hero.icon_caption")
+    picture = (f'<figure class="card shot shot--hero"><div class="shot__tv">{tv}</div><figcaption><span>{caption}</span>'
+               f'<code class="code">{e_(e["download"]["name"])}</code></figcaption></figure>')
     hero = f"""<section class="hero" aria-labelledby="hero-title"><div class="container">
 <div class="hero__text">
 <h1 id="hero-title" class="titled">{tvscreen.icon_svg(e["icon"], "m")}<span>{e_(e["name"])}</span></h1>
 <p class="lead">{desc_html(e, pre)}</p>
 {action}
 </div>
-{screen_card(details, T.html("plugin.hero.card_caption"), e["download"]["name"], "details",
-             T.text("plugin.hero.card_alt", name=e["name"]))}
+{picture}
 </div></section>"""
 
     size = f'{e["image"]["size"]:,}'
     image = (T.html("plugin.details.image_ram", size=size) if e["image"]["kind"] == "sram"
              else T.html("plugin.details.image_flash", size=size))
-    # the details screen above already shows the header; these are what the check read in the release
+    # what the check read in the release
     # (one of our own entries has no release: a coming plugin's rows link its repository, and a
     # built-in's are the build's alone)
     rows = [(T.html("plugin.details.image"), image),
@@ -691,7 +691,7 @@ def plugin_page(e, entries, config, root=ROOT):
     return page(T.text("plugin.page_title", name=e["name"]), desc,
                 hero + extra + specs + source_section(e, live) + ("" if coming(e) else notes_section(e, live))
                 + install,
-                pre, "plugins", [details] + ([strip] if strip else []), entries, config)
+                pre, "plugins", [], entries, config)
 
 
 # ---- the submit page ----------------------------------------------------------------

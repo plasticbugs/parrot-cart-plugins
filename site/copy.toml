@@ -266,44 +266,21 @@ source_button = "Source code"
 coming_note = "{name} has no release yet. The first one is coming, and you'll download it here."
 # Instead of a button, for one of the plugins built into the cart
 built_in_note = "It's built into the cart, so there's nothing to download."
-# Under the TV picture beside the plugin's name
-card_caption = "The details page on the cart"
-# The TV picture's description for screen readers. Takes {name}.
-card_alt = "A TV showing the cart's details page for {name}"
+# Under the picture beside the plugin's name: its first screenshot, or its icon if it has none
+shot_caption = "Screenshot"
+icon_caption = "Icon"
+# The screenshot's description for screen readers. Takes {name}.
+shot_alt = "{name} on the TV"
 
 [plugin.shots]
 # The screenshots' heading
 title = "Screenshots"
-# Under that heading, for a listed plugin
+# Under that heading
 lead = "Author-supplied screenshots"
-# Under that heading, for one of our plugins that has no release
-lead_menu = "In the cart's menu"
 # Under each screenshot. Takes {number}.
 caption = "Picture {number}"
 # Each screenshot's description for screen readers. Takes {name}, {number} and {count}.
 alt = "{name} on the TV, picture {number} of {count}"
-
-[plugin.cart_readme]
-# The heading over the README as the cart shows it
-title = "README on the cart"
-# Under that heading. Takes {lines}.
-lead = "{lines} lines, 30 characters wide"
-# The scrolling README picture's name for screen readers
-scroll_label = "The README in the cart's font. The same text is below as plain text."
-# Under the README picture
-caption = "On the cart's details page"
-# The tag at the right under the README picture. Takes {size}.
-size = "{size} bytes"
-# The heading over the same README as text
-text_title = "Plain text"
-
-[plugin.no_cart_readme]
-# The heading when the .CVP has no README
-title = "No README on the cart"
-# Under that heading
-lead = "The .CVP has no README."
-# The yellow note under it. Takes {readme_page}, the link to the README help page.
-author_note = "**Did you write this plugin?** Add a README.md and build it with the SDK. Then your next release will show your instructions and credits on the TV. [How the README works]({readme_page})"
 
 [plugin.readme]
 # The heading over the plugin's README.md

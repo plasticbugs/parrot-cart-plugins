@@ -183,13 +183,12 @@ class Site(unittest.TestCase):
         for t, a in Tags(page).seen + Tags(pages["index.html"]).seen:
             if t in ("img", "script", "source", "video", "iframe") and "src" in a:
                 self.assertFalse(a["src"].startswith(("http", "//")), a)
-        # the cart's README: the .CVP's text as it is, and drawn in the menu's font
-        with open(os.path.join(here, "cart-readme.txt")) as f:
-            cart = f.read()
-        self.assertIn('<pre class="plain">' + build_site.e_(cart) + "</pre>", page)
-        self.assertIn("README on the cart", page)
-        self.assertEqual(page.count('<use href="#tvg'), len([c for c in cart if c not in " \n"])
-                         + sum(1 for c in "".join(tvscreen.details_page(e).lines) if c != " "))
+        # nothing drawn in the menu's font: not the cart's README, nor its details page
+        self.assertNotIn("README on the cart", page)
+        self.assertNotIn('<use href="#tvg', page)
+        # beside its name: its first screenshot
+        self.assertIn('<figure class="card shot shot--hero"><div class="shot__tv"><img src="%s"'
+                      % e["screenshots"][0]["file"], page)
         # README.md, as safe GitHub-flavoured Markdown
         self.assertIn("<table><thead><tr><th>Button</th><th>Does</th></tr></thead>", page)
         self.assertIn('<input type="checkbox" disabled checked>', page)
@@ -218,16 +217,35 @@ class Site(unittest.TestCase):
         self.assertTrue(any("NES-0.4.6.CVP" in b for b in registry.check_files(
             os.path.join(root, "plugins", "parrotcart.nes"), e)))
 
-    def test_a_plugin_without_a_readme_says_so(self):
+    def test_a_plugin_without_a_readme_on_the_cart(self):
         root = tmp()
         e = listed(root)
-        self.assertNotIn("No README on the cart", self.build(root)[1]["plugins/parrotcart.nes/index.html"])
         e["readme"]["cart"] = None              # as a plugin built before the README existed
         registry.write_json(registry.entry_path(root, e["id"]), e)
         os.remove(os.path.join(registry.files_dir(root, e["id"]), registry.CART_README))
         page = self.build(root)[1]["plugins/parrotcart.nes/index.html"]
-        self.assertIn("No README on the cart", page)
-        self.assertIn('href="../../developers/packaging/#readme"', page)
+        self.assertIn('id="readme"', page)                    # its README.md still shows
+        self.assertNotIn("README on the cart", page)
+
+    def test_the_picture_beside_the_name(self):
+        """the plugin's first screenshot that isn't the cart's menu, or its icon"""
+        import seed_examples
+        root = tmp()
+        e = listed(root)
+        at = lambda i: os.path.join(registry.files_dir(root, e["id"]), e["screenshots"][i]["file"])
+        def menu(i, data):
+            with open(at(i), "wb") as f:
+                f.write(data)
+            e["screenshots"][i].update(size=len(data), sha256=hashlib.sha256(data).hexdigest())
+            registry.write_json(registry.entry_path(root, e["id"]), e)
+            return self.build(root)[1]["plugins/parrotcart.nes/index.html"]
+        pics = [d for _, d in seed_examples.shots(e)]
+        page = menu(0, pics[0])
+        self.assertIn('shot--hero"><div class="shot__tv"><img src="screenshot-2.png"', page)
+        self.assertEqual(page.count('src="screenshot-1.png"'), 0)     # a picture of the menu
+        page = menu(1, pics[1])
+        self.assertIn('shot--hero"><div class="shot__tv"><svg class="tv-icon"', page)
+        self.assertNotIn('id="screenshots"', page)            # nothing left to show
 
     def test_the_site_needs_no_script_and_calls_nobody(self):
         out, pages, _ = self.build()
