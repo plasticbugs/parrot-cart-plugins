@@ -273,11 +273,11 @@ card_alt = "A TV showing the cart's details page for {name}"
 
 [plugin.shots]
 # The screenshots' heading
-title = "On the TV"
+title = "Screenshots"
 # Under that heading, for a listed plugin
-lead = "These are the author's screenshots, shown pixel for pixel."
+lead = "Author-supplied screenshots"
 # Under that heading, for one of our plugins that has no release
-lead_menu = "This is how it looks in the cart's menu."
+lead_menu = "In the cart's menu"
 # Under each screenshot. Takes {number}.
 caption = "Picture {number}"
 # Each screenshot's description for screen readers. Takes {name}, {number} and {count}.
@@ -287,7 +287,7 @@ alt = "{name} on the TV, picture {number} of {count}"
 # The heading over the README as the cart shows it
 title = "README on the cart"
 # Under that heading. Takes {lines}.
-lead = "This is what the cart shows for this plugin. It's {lines} lines long and 30 characters wide."
+lead = "{lines} lines, 30 characters wide"
 # The scrolling README picture's name for screen readers
 scroll_label = "The README in the cart's font. The same text is below as plain text."
 # Under the README picture
@@ -301,7 +301,7 @@ text_title = "Plain text"
 # The heading when the .CVP has no README
 title = "No README on the cart"
 # Under that heading
-lead = "This plugin's .CVP doesn't include a README, so the cart has nothing to show."
+lead = "The .CVP has no README."
 # The yellow note under it. Takes {readme_page}, the link to the README help page.
 author_note = "**Did you write this plugin?** Add a README.md and build it with the SDK. Then your next release will show your instructions and credits on the TV. [How the README works]({readme_page})"
 
@@ -309,11 +309,11 @@ author_note = "**Did you write this plugin?** Add a README.md and build it with 
 # The heading over the plugin's README.md
 title = "README"
 # Under that heading. Takes {tag}.
-lead = "This is the README.md from release `{tag}`. Images show up as links."
+lead = "From release `{tag}`"
 # Under that heading, for one of our plugins that has no release yet
-lead_repo = "This is the README.md from the plugin's repo. Images show up as links."
+lead_repo = "From the plugin's repo"
 # Under that heading, for a plugin built into the cart
-lead_built_in = "This is what the plugin does and how to use it."
+lead_built_in = "What it does and how to use it"
 # Under that heading when the README can't be shown
 lead_not_shown = "It's in the plugin's repo on GitHub."
 # The note when the README can't be shown. Takes {link}, the link below.
@@ -325,11 +325,11 @@ github_link = "Read it on GitHub"
 # The heading over the release details
 title = "Release details"
 # Under that heading
-lead = "We read these from GitHub when the plugin was listed."
+lead = "From GitHub"
 # The heading and the line under it, for one of our plugins that has no release
 title_ours = "Details"
-lead_coming = "These come from the build we're testing."
-lead_built_in = "This plugin is part of the cart's firmware."
+lead_coming = "From our test build"
+lead_built_in = "Part of the cart's firmware"
 # The labels on the left of each detail
 release = "Release"
 image = "Image"
@@ -350,8 +350,8 @@ source_value = "Code at `{tag}`"
 
 [plugin.source]
 # The section that links to the plugin's code: its heading and the line under it
-title = "The code"
-lead = "Every plugin here has a public repo on GitHub, so you can read how it works."
+title = "Source code"
+lead = "Public on GitHub"
 # The card's first line
 host = "GitHub"
 # On the card, after the license. Takes {tag}.
@@ -365,7 +365,7 @@ no_release = "No release yet"
 # The heading over the release notes
 title = "Release notes"
 # Under that heading
-lead = "The newest version is first."
+lead = "Newest first"
 # For a version with no notes
 none = "This release has no notes."
 
@@ -374,13 +374,13 @@ none = "This release has no notes."
 title = "Put it on your cart"
 # Step 1. The title takes {file}, the .CVP's name.
 download_title = "Download {file}"
-download_text = "The SHA-256 is above if you want to check the file."
+download_text = "Its SHA-256 is above."
 # Step 2
 copy_title = "Copy it to /PLUGINS"
-copy_text = "That folder is on the cart's microSD card."
+copy_text = "On the cart's microSD card"
 # Step 3, only for a plugin that opens files. The title takes {folder}, the text {types}.
 files_title = "Put your files in {folder}"
-files_text = "Your {types} files go in this folder."
+files_text = "For {types} files"
 # The last step. The texts take {name}: one for a plugin that starts on its own,
 # one for a plugin that only opens files, and one for a plugin that does both
 start_title = "Start it"
