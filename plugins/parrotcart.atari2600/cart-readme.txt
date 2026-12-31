@@ -110,10 +110,12 @@ CONTROLS IN A GAME
   the paddle too, and steers
   games made for the driving
   controller, such as Indy
-  500. So does the steering
-  wheel. This is new and
-  hasn't been tried with a
-  real one yet.
+  500. Hold one of its two
+  lower buttons for half a
+  second to change the
+  roller's speed. The steering
+  wheel should work too, but
+  we haven't tried it.
 - Games for the 2600's keypads
   use the console's keypad.
   Then the left fire button is

@@ -29,7 +29,7 @@ The cart makes the pictures itself. The first time you rest on a game it keeps a
 - Keypad 9: show flickering sprites as they are, or hold them still.
 - Controller 2, or a second USB pad: player 2.
 - Paddles: a USB mouse is the best way to turn one. Its left or right button is fire, and the wheel's button (or M on a keyboard) changes the speed. The stick and a pad's left stick turn it too. Player 2 has the second paddle. The third and fourth stay still.
-- The Super Action Controller's roller turns the paddle too, and steers games made for the driving controller, such as Indy 500. So does the steering wheel. This is new and hasn't been tried with a real one yet.
+- The Super Action Controller's roller turns the paddle too, and steers games made for the driving controller, such as Indy 500. Hold one of its two lower buttons for half a second to change the roller's speed. The steering wheel should work too, but we haven't tried it.
 - Games for the 2600's keypads use the console's keypad. Then the left fire button is Reset, the right one is Select, and up on the stick goes back to a joystick.
 - A USB pad: the d-pad or left stick is the stick, any face button is fire, + is Reset and - is Select.
 - RESET, or both fire buttons and \* held for 2 seconds: back to the cart's menu.

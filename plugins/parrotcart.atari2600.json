@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.atari2600",
   "name": "Atari 2600",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "by": "Parrot Cart",
   "description": "Emulator for the Atari 2600 home console",
   "repo": "plasticbugs/parrot-plugin-atari2600",
@@ -32,45 +32,45 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/blob/v0.1.2/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/blob/v0.1.3/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-atari2600/tree/v0.1.2",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-atari2600/blob/v0.1.2/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-atari2600/tree/v0.1.3",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-atari2600/blob/v0.1.3/README.md",
   "release": {
-    "tag": "v0.1.2",
-    "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/releases/tag/v0.1.2",
+    "tag": "v0.1.3",
+    "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/releases/tag/v0.1.3",
     "published": "2026-12-31"
   },
   "download": {
     "name": "A2600.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/releases/download/v0.1.2/A2600.CVP",
-    "size": 191280,
-    "sha256": "ef4d2be0f0e793f75a675e0bbba7f561648c292899b0f85b138a2ef142cfcd40"
+    "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/releases/download/v0.1.3/A2600.CVP",
+    "size": 191600,
+    "sha256": "47c1a5757a721039116ca8515cc952ff5d7c44e4df7f61f1fc521b8a88d6a2a8"
   },
   "image": {
-    "size": 183808,
-    "sha256": "acf9fcfc1f5d38bffaa52cdc0e4886d8bca296e7dc2d155d35f93a39d6f0f24c",
+    "size": 184064,
+    "sha256": "5a7c1c68207fbc8b2b7dfe1d11517d1215ab3a47acb036eeb34d5b6b58cd1b8c",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 6960,
-      "sha256": "c61c423e25f9ab6d26f24929d62999eb27500d496b5278a6e39c20c3bf580937",
-      "lines": 293
+      "size": 7024,
+      "sha256": "513e7ec69a04a7fcfbeddc150ef8a76cfe28833790d1d1674194a6ee5405676d",
+      "lines": 295
     },
     "web": {
       "file": "README.md",
-      "size": 6703,
-      "sha256": "10214931f4fe5d36c5f4f97192e015216ecbfb0488ecbac82f7849d652267739",
-      "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/blob/v0.1.2/README.md"
+      "size": 6763,
+      "sha256": "a02c253c0b744aefa3a451e1c9949fd3dde062477bd4d1447e547ed4eaaed332",
+      "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/blob/v0.1.3/README.md"
     }
   },
   "screenshots": [
     {
       "file": "screenshot-1.png",
-      "size": 1308,
-      "sha256": "3a410b0922597743580a447ba23b6412e4289c7dbadcb34ce316eacae15c2529"
+      "size": 1304,
+      "sha256": "a3e0ac2b294abdee5e8f82a34ffb6c0e00e626072bb55ba66d84dd41a1fac521"
     },
     {
       "file": "screenshot-2.png",
@@ -79,6 +79,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.3",
+      "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/releases/tag/v0.1.3",
+      "published": "2026-12-31",
+      "version": "0.1.3",
+      "notes": "Going back to the cart's menu is quick again on a Collectorvision Phoenix. It took about 30 seconds.\n\nThe Super Action Controller's roller has changed too, after its first try on a real one:\n\n- It turns the paddle the right way.\n- A turn goes much further.\n- It has three speeds. Hold one of the controller's two lower buttons for half a second to change it. The cart remembers which you picked.\n\nIf you have a Super Action Controller, you can help us get the speed right. Changing the speed also shows how many steps the roller made, such as `R12 L3`. Hold the button once, turn the roller one full turn to the right, hold the button again, and tell us the two numbers.\n\nA mouse, a USB pad and the joystick work as they did.\n\n`TITLES.DAT`, below, hasn't changed. If you have it from an earlier version, keep it.\n\nThe plugin has no games in it. BSD 3-Clause, with parts under the MIT license. `TITLES.DAT` is CC0. THIRD-PARTY.md has the list."
+    },
     {
       "tag": "v0.1.2",
       "url": "https://github.com/plasticbugs/parrot-plugin-atari2600/releases/tag/v0.1.2",
@@ -102,7 +109,7 @@
     }
   ],
   "added": "2026-12-28",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "submission": null,
   "credits": "The TIA's drawing follows 6502.ts by Christian Speckner and contributors, MIT:; The carts follow MAME's, by Fabio Priuli and Cowering, and the colors MAME's TIA, by Wilbert Pol and Stefan Jokisch, BSD 3-Clause:; TITLES.DAT comes from MAME's software list for the 2600, CC0 1.0:; Parrot Cart plugin t\u2026"
 }
