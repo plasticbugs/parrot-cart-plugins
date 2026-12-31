@@ -1,0 +1,101 @@
+{
+  "schema": 2,
+  "id": "craigwhitmore.yarg",
+  "name": "YARG Rhythm",
+  "version": "0.24.0",
+  "by": "Muse for Craig",
+  "description": "Five-lane rhythm game playing Rock Band RB3 and Clone Hero/YARG charts, with USB guitar, in-plugin audio conversion, SGM and F18A support",
+  "repo": "LennonNZ/parrot-yarg",
+  "repo_id": 1518907764,
+  "owner": "LennonNZ",
+  "api": 1,
+  "home": "/YARG",
+  "opens": [
+    ".rb3con",
+    ".con",
+    ".zip",
+    ".7z"
+  ],
+  "uses": [
+    "usb-host",
+    "psram",
+    "standalone"
+  ],
+  "tags": [
+    "games",
+    "music"
+  ],
+  "works_with": [
+    "gamepad",
+    "keyboard"
+  ],
+  "icon": "00663c1818244200",
+  "file_icon": "007e425a42427e00",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "url": "https://github.com/LennonNZ/parrot-yarg/blob/v0.24.0/LICENSE"
+  },
+  "source_url": "https://github.com/LennonNZ/parrot-yarg/tree/v0.24.0",
+  "credits_url": "https://github.com/LennonNZ/parrot-yarg/blob/v0.24.0/README.md",
+  "release": {
+    "tag": "v0.24.0",
+    "url": "https://github.com/LennonNZ/parrot-yarg/releases/tag/v0.24.0",
+    "published": "2026-12-31"
+  },
+  "download": {
+    "name": "YARG.CVP",
+    "url": "https://github.com/LennonNZ/parrot-yarg/releases/download/v0.24.0/YARG.CVP",
+    "size": 225299,
+    "sha256": "61efcf19d42faefe702dabf518eb460e5d71f84028df38a6c243fb0277bc9ce0"
+  },
+  "image": {
+    "size": 215296,
+    "sha256": "8cfa197f7081f35b227dee8675856e79de7dbc0a9c8e91312c2df117e4e6b62f",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 9491,
+      "sha256": "f38d650dd16aef7737fb80f319b1ea57ca3d7f57009c954edf331bd355b6ab06",
+      "lines": 380
+    },
+    "web": {
+      "file": "README.md",
+      "size": 9646,
+      "sha256": "2f504b54f5ba374055123ae5997883f8f92475fe9ea77d85dd9255aa66485699",
+      "url": "https://github.com/LennonNZ/parrot-yarg/blob/v0.24.0/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 1821,
+      "sha256": "3ed33f10c0eb075be63cab2ad51899bc0a62732b0c56edda980ca732e9c8150d"
+    },
+    {
+      "file": "screenshot-2.png",
+      "size": 2467,
+      "sha256": "3f8d7aaa45ef1c3596649962a099b195452485581c1a665719ff1fc97fda70b6"
+    },
+    {
+      "file": "screenshot-3.png",
+      "size": 1845,
+      "sha256": "d96090f14a9c6b90b94b3122746379dae9e8a8ccfc5e75a4235243508fe0712c"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.24.0",
+      "url": "https://github.com/LennonNZ/parrot-yarg/releases/tag/v0.24.0",
+      "published": "2026-12-31",
+      "version": "0.24.0",
+      "notes": "YARG rhythm game plugin for Parrot Cart. Difficulty select, 7z/zip/RB3, artwork, SGM/F18A, USB guitar."
+    }
+  ],
+  "added": "2026-12-31",
+  "updated": "2026-12-31",
+  "submission": 1,
+  "credits": "Parrot Cart SDK and frame kernel (gbkernel) by the Parrot Cart contributors, MIT; this plugin's kernel adds the SGM AY command.; Pico SDK (BSD-3-Clause) and TinyUSB (MIT), via the Parrot kit.; YARG is by YARC (LGPL-3.0); this is an independent reader of the community chart formats, no YARG code inc\u2026"
+}
