@@ -301,7 +301,11 @@ class Browse(unittest.TestCase):
 
     def test_the_filters(self):
         facets = dict(re.findall(r'<fieldset class="facet[^"]*" data-facet="(\w+)"><legend>([^<]+)</legend>', self.page))
-        self.assertEqual(facets, {"type": "Type", "works": "Works with", "opens": "Opens"})      # Made by: all ours
+        want = {"type": "Type", "works": "Works with", "opens": "Opens"}
+        config = registry.load_config(ROOT)
+        if len({build_site.made_by(e, config) for e in self.entries}) > 1:       # ours and someone else's
+            want["by"] = "Made by"
+        self.assertEqual(facets, want)
         boxes = re.findall(r'<input type="checkbox" name="(\w+)" value="([^"]+)">', self.page)
         types = [v for k, v in boxes if k == "type"]
         self.assertEqual(types, [t for t in registry.load_config(ROOT)["tags"]
