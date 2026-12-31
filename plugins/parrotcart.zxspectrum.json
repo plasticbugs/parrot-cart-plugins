@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.zxspectrum",
   "name": "ZX Spectrum",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "by": "Parrot Cart",
   "description": "Emulator for the ZX Spectrum 48K, 128K, +2 and +3 computers",
   "repo": "plasticbugs/parrot-plugin-zxspectrum",
@@ -36,24 +36,24 @@
   "license": {
     "spdx": "MIT",
     "name": "MIT License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-zxspectrum/blob/v0.1.0/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-zxspectrum/blob/v0.1.1/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-zxspectrum/tree/v0.1.0",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-zxspectrum/blob/v0.1.0/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-zxspectrum/tree/v0.1.1",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-zxspectrum/blob/v0.1.1/README.md",
   "release": {
-    "tag": "v0.1.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-zxspectrum/releases/tag/v0.1.0",
-    "published": "2026-12-30"
+    "tag": "v0.1.1",
+    "url": "https://github.com/plasticbugs/parrot-plugin-zxspectrum/releases/tag/v0.1.1",
+    "published": "2026-12-31"
   },
   "download": {
     "name": "ZX.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-zxspectrum/releases/download/v0.1.0/ZX.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-zxspectrum/releases/download/v0.1.1/ZX.CVP",
     "size": 181228,
-    "sha256": "b344801e499da1dd1cc3b9ab885086039a4bf4c4abcde249aa76c5236b94f4c6"
+    "sha256": "d4cc400aa7ab0f2f50f924b5b996b9aa36570ab1343a98e6d6f589471752bcd4"
   },
   "image": {
     "size": 176384,
-    "sha256": "14790a916653f33b73e5537f2c80f69d4dd252c5914ce348a27863bd9cfcb69c",
+    "sha256": "43bc24e9dcc0df1969ad6b47b2e79c939d4edd75438663b1706f2680b2485ccb",
     "kind": "sram"
   },
   "readme": {
@@ -67,7 +67,7 @@
       "file": "README.md",
       "size": 5799,
       "sha256": "18abb2dcc7bb6d6cf854bbdbebe35a6c9dbe45644328220086024d38d1d2b3e9",
-      "url": "https://github.com/plasticbugs/parrot-plugin-zxspectrum/blob/v0.1.0/README.md"
+      "url": "https://github.com/plasticbugs/parrot-plugin-zxspectrum/blob/v0.1.1/README.md"
     }
   },
   "screenshots": [
@@ -89,6 +89,13 @@
   ],
   "history": [
     {
+      "tag": "v0.1.1",
+      "url": "https://github.com/plasticbugs/parrot-plugin-zxspectrum/releases/tag/v0.1.1",
+      "published": "2026-12-31",
+      "version": "0.1.1",
+      "notes": "Going back to the cart's menu is quick again on a Collectorvision Phoenix. It took about 30 seconds.\n\nNothing else has changed. This is still a test version, so please tell us how it does on your console.\n\nIt needs the Spectrum's ROMs in `/BIOS`: `plus3.rom` for disks, `48.rom` for most tapes and snapshots, and `128.rom` for 128K ones. They don't come with it.\n\nThe plugin has no games or ROMs in it. MIT, with a part under BSD 3-Clause. THIRD-PARTY.md has the list.\n\nSource: https://github.com/plasticbugs/parrot-plugin-zxspectrum/tree/v0.1.1"
+    },
+    {
       "tag": "v0.1.0",
       "url": "https://github.com/plasticbugs/parrot-plugin-zxspectrum/releases/tag/v0.1.0",
       "published": "2026-12-30",
@@ -97,7 +104,7 @@
     }
   ],
   "added": "2026-12-30",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "submission": null,
   "credits": "Based on the Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; The disk controller and more, from the Parrot Cart Amstrad CPC plugin, MIT:; The AY-3-8912, from MAME, by Couriersud, BSD 3-Clause:; TinyUSB, by Ha Thach and contributors, MIT:; Raspberry Pi Pico SDK, BSD 3-Cla\u2026"
 }
