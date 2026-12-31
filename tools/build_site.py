@@ -45,7 +45,7 @@ import tvscreen  # noqa: E402
 ROOT = registry.ROOT
 ASSETS = os.path.join(ROOT, "site", "assets")
 FLASH_SLOTS = 10            # the menu's plugin cache: sdplayer.c NSLOT (keep in step with the firmware)
-HOME_LATEST = 8             # the home page's list: the newest plugins
+HOME_LATEST = 8             # the home page's list, and the footer's: the newest plugins
 PER_PAGE = 12               # All plugins: cards a page (assets/browse.js reads it from the page)
 BROWSE_FORMAT = 1           # plugins/index.json's layout
 CARD_FOLDERS = ["GAMES", "MOVIES"]      # the card's top folder in the Before picture, without the plugin's folder
@@ -141,12 +141,13 @@ def slab(pre, current, config):
 def footer(pre, entries, config):
     repo = f'\n<li><a href="https://github.com/{e_(config["registry_repo"])}">{T.html("footer.source_code")}</a></li>'
     names = "".join(f'<li><a href="{pre}plugins/{e_(e["id"])}/">{e_(e["name"])}</a></li>'
-                    for e in sorted(entries, key=lambda e: e["name"].lower()))
+                    for e in newest(entries)[:HOME_LATEST])
+    names += f'<li class="foot__all"><a href="{pre}plugins/">{T.html("footer.all_plugins")}</a></li>'
     return f"""<footer class="foot"><div class="container">
 <div class="cols">
 <div><h2>{T.html("footer.title")}</h2><p>{T.html("footer.tagline")}</p><p class="foot__shop">{shop_link(config, "link", T.html("footer.shop"))}</p></div>
 <div><h2>{T.html("footer.plugins_heading")}</h2><ul>{names}</ul></div>
-<div><h2>{T.html("footer.links_heading")}</h2><ul><li><a href="{pre}plugins/">{T.html("footer.all_plugins")}</a></li><li><a href="{pre}submit/">{T.html("footer.submit")}</a></li><li><a href="{pre}submit/#rules">{T.html("footer.rules")}</a></li>
+<div><h2>{T.html("footer.links_heading")}</h2><ul><li><a href="{pre}submit/">{T.html("footer.submit")}</a></li><li><a href="{pre}submit/#rules">{T.html("footer.rules")}</a></li>
 <li><a href="{pre}developers/">{T.html("footer.developers")}</a></li><li><a href="{pre}developers/tools/">{T.html("footer.icon_editor")}</a></li>
 <li><a href="{pre}index.html#install">{T.html("footer.install")}</a></li><li><a href="{pre}update/">{T.html("footer.update")}</a></li><li><a href="{pre}converter/">{T.html("footer.converter")}</a></li><li><a href="{pre}registry.json">{T.html("footer.registry_json")}</a></li>{repo}</ul></div>
 </div>

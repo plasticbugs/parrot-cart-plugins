@@ -227,6 +227,16 @@ class Site(unittest.TestCase):
         self.assertIn('id="readme"', page)                    # its README.md still shows
         self.assertNotIn("README on the cart", page)
 
+    def test_the_footer_has_the_newest_and_a_link_to_all(self):
+        out = os.path.join(tmp(), "site")
+        build_site.build(out)
+        with open(os.path.join(out, "plugins", "index.html"), encoding="utf-8") as f:
+            page = f.read()
+        foot = page[page.index('<footer class="foot">'):]
+        self.assertEqual(foot.count('href="../plugins/parrotcart.') + foot.count('href="../plugins/plasticbugs.')
+                         + foot.count('href="../plugins/craigwhitmore.'), build_site.HOME_LATEST)
+        self.assertIn('<li class="foot__all"><a href="../plugins/">', foot)
+
     def test_the_picture_beside_the_name(self):
         """the plugin's first screenshot that isn't the cart's menu, or its icon"""
         import seed_examples

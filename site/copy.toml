@@ -696,11 +696,11 @@ title = "Parrot Cart plugins"
 tagline = "Free plugins for Parrot Cart, the flash cartridge for the ColecoVision."
 # The link under that line, to the cart's shop
 shop = "Get a Parrot Cart"
-# The second column's heading (the plugins' names follow)
-plugins_heading = "Plugins"
+# The second column's heading (the newest plugins' names follow), and the link under them
+plugins_heading = "Most recent"
+all_plugins = "See all plugins"
 # The third column's heading and links
 links_heading = "This site"
-all_plugins = "All plugins"
 submit = "Submit a plugin"
 rules = "Requirements"
 developers = "For developers"
