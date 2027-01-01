@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.c64",
   "name": "C64",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "by": "Parrot Cart",
   "description": "Emulator for the Commodore 64 computer",
   "repo": "plasticbugs/parrot-plugin-c64",
@@ -12,7 +12,9 @@
   "home": "/C64",
   "opens": [
     ".crt",
-    ".prg"
+    ".prg",
+    ".d64",
+    ".zip"
   ],
   "uses": [
     "usb-host",
@@ -31,38 +33,38 @@
   "license": {
     "spdx": "GPL-2.0",
     "name": "GNU General Public License v2.0",
-    "url": "https://github.com/plasticbugs/parrot-plugin-c64/blob/v0.1.5/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-c64/blob/v0.1.6/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-c64/tree/v0.1.5",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-c64/blob/v0.1.5/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-c64/tree/v0.1.6",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-c64/blob/v0.1.6/README.md",
   "release": {
-    "tag": "v0.1.5",
-    "url": "https://github.com/plasticbugs/parrot-plugin-c64/releases/tag/v0.1.5",
-    "published": "2026-12-27"
+    "tag": "v0.1.6",
+    "url": "https://github.com/plasticbugs/parrot-plugin-c64/releases/tag/v0.1.6",
+    "published": "2027-01-01"
   },
   "download": {
     "name": "C64.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-c64/releases/download/v0.1.5/C64.CVP",
-    "size": 202344,
-    "sha256": "6459c14915bd0ec0b60b1e5ccfe516d3dcffa39bafadfdcbbfc4ec105564a895"
+    "url": "https://github.com/plasticbugs/parrot-plugin-c64/releases/download/v0.1.6/C64.CVP",
+    "size": 209470,
+    "sha256": "1aa079a2eb3f4ae409d45a4feb3e461f817e19f2e59ea625dc3ca5bfb0165f55"
   },
   "image": {
-    "size": 194560,
-    "sha256": "7bfcbe1f5649135b3fbbc561e4ade393693efdbcbffdd3d2ab7037e576272ffd",
+    "size": 199168,
+    "sha256": "422ed8ef27a565ee544f46343db1a32b5ce5cd6e045eeedc654ca3d1fd5ed58a",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 7272,
-      "sha256": "7c3943073e9dc75ab0973d4a026d928d8b49339c958a02e9c6a6faf81ddb02f9",
-      "lines": 325
+      "size": 9790,
+      "sha256": "0c96412e0f2ebcd96a7f8e21fec05df577bbad34a5a4178d93760d104d93f523",
+      "lines": 427
     },
     "web": {
       "file": "README.md",
-      "size": 7242,
-      "sha256": "64dc0123e5b1e4d512606cfbfea056c3f730c6f2362d39c3b2bed66c913b527e",
-      "url": "https://github.com/plasticbugs/parrot-plugin-c64/blob/v0.1.5/README.md"
+      "size": 9753,
+      "sha256": "a594c2184a774a4770cede60ab2e4f8f508e225a266ab8a08feb6dfaa8157052",
+      "url": "https://github.com/plasticbugs/parrot-plugin-c64/blob/v0.1.6/README.md"
     }
   },
   "screenshots": [
@@ -78,6 +80,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.1.6",
+      "url": "https://github.com/plasticbugs/parrot-plugin-c64/releases/tag/v0.1.6",
+      "published": "2027-01-01",
+      "version": "0.1.6",
+      "notes": "Changes since 0.1.5:\n\n- Disks. Open a `.d64` (or a `.zip` with one in it) and its first program loads and starts by itself, in a second or two.\n- Hold both fire buttons and press 0 (L, R and ZR on a USB pad, Ctrl+F9 on a keyboard) for the disk page. It changes to the game's disk 2 while you play, and lists the disk's programs so you can start another one.\n- Disks are only read. A game can't save to them.\n- Some games run a fast loader or copy protection inside the disk drive. Those don't work, and the screen says so.\n- The C64's ROMs in `/BIOS` can have any name, C64_Kernel.bin with an e too. The plugin knows them by what is in them.\n- When a ROM is missing or is the wrong file, the screen says which one and why.\n\nSource: https://github.com/plasticbugs/parrot-plugin-c64/tree/v0.1.6"
+    },
     {
       "tag": "v0.1.5",
       "url": "https://github.com/plasticbugs/parrot-plugin-c64/releases/tag/v0.1.5",
@@ -108,7 +117,7 @@
     }
   ],
   "added": "2026-12-13",
-  "updated": "2026-12-27",
+  "updated": "2026-12-31",
   "submission": null,
   "credits": "Frodo, the C64 emulator this is built on, by Christian Bauer, GPL 2.0 or later:; FRANK C64, the RP2350 port of Frodo this started from, by Mikhail Matveev and DnCraptor, GPL 2.0 or later:; reSID, the SID emulator by Dag Lem, GPL 2.0 or later. The SID here is written for this plugin, with reSID's me\u2026"
 }
