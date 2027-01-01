@@ -1,0 +1,96 @@
+{
+  "schema": 2,
+  "id": "parrotcart.livetv",
+  "name": "Live TV",
+  "version": "0.0.4",
+  "by": "Parrot Cart",
+  "description": "Plays a web page's video, sent from your computer over Wi-Fi",
+  "repo": "plasticbugs/parrot-plugin-livetv",
+  "repo_id": 1520090562,
+  "owner": "plasticbugs",
+  "api": 1,
+  "home": "/Live TV",
+  "opens": [
+    ".ptv"
+  ],
+  "uses": [
+    "usb-host",
+    "psram"
+  ],
+  "tags": [
+    "video",
+    "online"
+  ],
+  "works_with": [
+    "gamepad"
+  ],
+  "icon": "4224ff818181ff42",
+  "file_icon": "0000000000000000",
+  "license": {
+    "spdx": "MIT",
+    "name": "MIT License",
+    "url": "https://github.com/plasticbugs/parrot-plugin-livetv/blob/v0.0.4/LICENSE"
+  },
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-livetv/tree/v0.0.4",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-livetv/blob/v0.0.4/README.md",
+  "release": {
+    "tag": "v0.0.4",
+    "url": "https://github.com/plasticbugs/parrot-plugin-livetv/releases/tag/v0.0.4",
+    "published": "2027-01-01"
+  },
+  "download": {
+    "name": "LIVETV.CVP",
+    "url": "https://github.com/plasticbugs/parrot-plugin-livetv/releases/download/v0.0.4/LIVETV.CVP",
+    "size": 100386,
+    "sha256": "7e727c20620b43d9b8d8f6a59038c90b058bf8cf53a268f996e796422c07d142"
+  },
+  "image": {
+    "size": 96768,
+    "sha256": "59909b65feb26ec1bcc71517278e7da871e9178efb89266e6afd2e357f91f3cf",
+    "kind": "sram"
+  },
+  "readme": {
+    "cart": {
+      "file": "cart-readme.txt",
+      "size": 3106,
+      "sha256": "178d62df977b8cae444aa062bea952c165a94f646f49eb61ab46d7a93cf1834b",
+      "lines": 144
+    },
+    "web": {
+      "file": "README.md",
+      "size": 4621,
+      "sha256": "b63bcfc8235aaa57b3291904070a763c5d8d59470a0d5079ae95688c028e8eff",
+      "url": "https://github.com/plasticbugs/parrot-plugin-livetv/blob/v0.0.4/README.md"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "screenshot-1.png",
+      "size": 1106,
+      "sha256": "56a1af3019ceab9e5d73c556108670d6b66ff87a37073cf4b0e4095a9381aafb"
+    },
+    {
+      "file": "screenshot-2.png",
+      "size": 2573,
+      "sha256": "fddb7f75dc745b332054c141dc9243640882ecaee5021007ea155a937296e9b1"
+    },
+    {
+      "file": "screenshot-3.png",
+      "size": 753,
+      "sha256": "07142b4644b64249ee00babe7f2c69760ca1b5a245187f8d9fe5754e8c7ffaf8"
+    }
+  ],
+  "history": [
+    {
+      "tag": "v0.0.4",
+      "url": "https://github.com/plasticbugs/parrot-plugin-livetv/releases/tag/v0.0.4",
+      "published": "2027-01-01",
+      "version": "0.0.4",
+      "notes": "The first public version of Live TV. It plays a web page's video on your ColecoVision, sent by the PTV app on a Mac or a Windows PC.\n\n- Change channels with the stick or by typing a number.\n- Left changes the color, and right changes the picture size.\n- \\# opens a guide that shows the channels and what's on.\n\nYou need:\n\n- PTV on your computer: https://github.com/plasticbugs/parrot-cart-ptv\n- A Raspberry Pi Pico 2 W with Parrot Wi-Fi, on a powered USB hub. Online Updater sets it up.\n\nGood to know:\n\n- This is an early version. The guide hasn't been tried on a real console yet.\n- Don't share your .PTV file. The code in it lets others on your network watch what you send.\n\nSource: https://github.com/plasticbugs/parrot-plugin-livetv/tree/v0.0.4"
+    }
+  ],
+  "added": "2026-12-31",
+  "updated": "2026-12-31",
+  "submission": null,
+  "credits": "Parrot Cart plugin template and SDK, by the Parrot Cart contributors, MIT:; TinyUSB, by Ha Thach and contributors, MIT:; Raspberry Pi Pico SDK, BSD 3-Clause"
+}
