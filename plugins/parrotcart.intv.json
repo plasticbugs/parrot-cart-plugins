@@ -2,7 +2,7 @@
   "schema": 2,
   "id": "parrotcart.intv",
   "name": "Intellivision",
-  "version": "0.2.2",
+  "version": "0.3.0",
   "by": "Parrot Cart",
   "description": "Emulator for Mattel's Intellivision",
   "repo": "plasticbugs/parrot-plugin-intv",
@@ -17,7 +17,8 @@
     ".zip"
   ],
   "uses": [
-    "usb-host"
+    "usb-host",
+    "psram"
   ],
   "tags": [
     "consoles"
@@ -31,38 +32,38 @@
   "license": {
     "spdx": "BSD-3-Clause",
     "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "url": "https://github.com/plasticbugs/parrot-plugin-intv/blob/v0.2.2/LICENSE"
+    "url": "https://github.com/plasticbugs/parrot-plugin-intv/blob/v0.3.0/LICENSE"
   },
-  "source_url": "https://github.com/plasticbugs/parrot-plugin-intv/tree/v0.2.2",
-  "credits_url": "https://github.com/plasticbugs/parrot-plugin-intv/blob/v0.2.2/README.md",
+  "source_url": "https://github.com/plasticbugs/parrot-plugin-intv/tree/v0.3.0",
+  "credits_url": "https://github.com/plasticbugs/parrot-plugin-intv/blob/v0.3.0/README.md",
   "release": {
-    "tag": "v0.2.2",
-    "url": "https://github.com/plasticbugs/parrot-plugin-intv/releases/tag/v0.2.2",
-    "published": "2026-12-29"
+    "tag": "v0.3.0",
+    "url": "https://github.com/plasticbugs/parrot-plugin-intv/releases/tag/v0.3.0",
+    "published": "2027-01-02"
   },
   "download": {
     "name": "INTV.CVP",
-    "url": "https://github.com/plasticbugs/parrot-plugin-intv/releases/download/v0.2.2/INTV.CVP",
-    "size": 178351,
-    "sha256": "13811bbd6fbc58950c6d3cf7ea4920ec9db5f8cc1e5effa16f3c37d5d6bf2bec"
+    "url": "https://github.com/plasticbugs/parrot-plugin-intv/releases/download/v0.3.0/INTV.CVP",
+    "size": 196299,
+    "sha256": "daba171bace2c76f13a80e21c7ceb28021c56db693bd9e046ec2927eb025d759"
   },
   "image": {
-    "size": 173312,
-    "sha256": "74c38601913fd76d78d7bbe151d0baf3ad796c540b2e680d5a1dfb0e974331b1",
+    "size": 190720,
+    "sha256": "ba71523cd06b73779ea2ee30eeac5c95681cc5ff4b9084c7827a1f7bc2faa242",
     "kind": "sram"
   },
   "readme": {
     "cart": {
       "file": "cart-readme.txt",
-      "size": 4527,
-      "sha256": "6a5b18280512c7b88212c0d84f6cf94b2b7fc9e2eb3414b78872852705999491",
-      "lines": 203
+      "size": 5067,
+      "sha256": "492a75e770cbae3aba19cb82b93513930e64e9fa8dd530c220f27d2039d5a21e",
+      "lines": 223
     },
     "web": {
       "file": "README.md",
-      "size": 7352,
-      "sha256": "679f3a26be9f1cd9d2b33b2efc2fe4e28992687b096e8e24ce62699f839dac09",
-      "url": "https://github.com/plasticbugs/parrot-plugin-intv/blob/v0.2.2/README.md"
+      "size": 9991,
+      "sha256": "0ce2231687b0a34cdea2edc7a1965a7024dd18daaf0732eb6ce823868fce1908",
+      "url": "https://github.com/plasticbugs/parrot-plugin-intv/blob/v0.3.0/README.md"
     }
   },
   "screenshots": [
@@ -73,6 +74,13 @@
     }
   ],
   "history": [
+    {
+      "tag": "v0.3.0",
+      "url": "https://github.com/plasticbugs/parrot-plugin-intv/releases/tag/v0.3.0",
+      "published": "2027-01-02",
+      "version": "0.3.0",
+      "notes": "Changes since 0.2.2:\n\n- Antarctic Tales (Enhanced Edition) plays now. It used to stop with \"The game is too big\".\n- Larger games load too. Test programs up to 1.5 MB work.\n- A `.bin` game with a `.cfg` file works. Keep the two together with the same name, or in one `.zip`.\n- Games can switch ROM pages and banks, and use extra RAM on the cartridge.\n- JLP games work: the extra RAM, the fast math, and saves. Saves go to a `.sav` file next to the game.\n- If a game needs something the plugin doesn't have, such as its `.cfg` file, the screen says what.\n\nLarge games and JLP have only run in simulation, with our test programs. No real large game has been tried, and none of this has run on a console yet.\n\nSource: https://github.com/plasticbugs/parrot-plugin-intv/tree/v0.3.0"
+    },
     {
       "tag": "v0.2.2",
       "url": "https://github.com/plasticbugs/parrot-plugin-intv/releases/tag/v0.2.2",
@@ -96,7 +104,7 @@
     }
   ],
   "added": "2026-12-18",
-  "updated": "2026-12-28",
+  "updated": "2027-01-01",
   "submission": null,
   "credits": "The Intellivision, from MAME 0.288: the CP1610 by Frank Palazzolo, the console and its STIC by Nathan Woods and Frank Palazzolo, the ECS, the Intellivoice and the controllers by Fabio Priuli, the AY-3-8914 by Couriersud, the SP0256 by Joseph Zbiciak and Tim Lindner. BSD 3-Clause:; The picture encod\u2026"
 }

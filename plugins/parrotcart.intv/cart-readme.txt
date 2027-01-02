@@ -72,6 +72,22 @@ THE CARD
 - Games go in /Intellivision,
   as .int, .bin or .rom files,
   or zipped.
+- A large .bin game comes with
+  a .cfg file, which says
+  where its parts go. Keep the
+  two together with the same
+  name, as Game.bin and
+  Game.cfg, or zip them
+  together. If a game needs
+  its .cfg and it isn't there,
+  the screen says so.
+- Games that save to their own
+  cartridge (JLP flash) save
+  to the card instead, in a
+  .sav file next to the game.
+  Wait a second after a save
+  before you switch the
+  console off.
 - /BIOS/exec.bin (8K) and
   /BIOS/grom.bin (2K) are the
   Intellivision's EXEC and
@@ -140,6 +156,10 @@ WHAT'S DIFFERENT
   loudest play.
 - The ECS's music keyboard
   isn't there.
+- .luigi files, Cuttle Cart 3
+  .rom files and games made
+  for the LTO Flash's memory
+  mapper don't work.
 
 CREDITS
 
